@@ -1,0 +1,978 @@
+ville_clean,quartier,latitude,longitude,distance_centre_km,distance_route_km,pente_pct,ville_ref,vocation,geo_fallback
+agadir,Abattoirs,30.4098781,-9.5894001,2.1554842454532364,,0.79,agadir,urbain,0
+agadir,Agadir,30.4205162,-9.5838532,1.5891711421455004,,3.51,agadir,urbain,0
+agadir,Al Wifaq,30.3929571,-9.5637186,4.125673137681848,,2.48,dcheira,urbain,0
+agadir,Amicales,30.4313666,-9.5791672,1.8613169201507185,,2.99,agadir,urbain,0
+agadir,Amsernate,30.4152918,-9.5754482,2.580514283373602,,1.76,agadir,urbain,0
+agadir,Assaka,30.3783766,-9.5152871,2.16185006621594,,2.29,dcheira,urbain,0
+agadir,Autre secteur,30.4278,-9.5981,,,,agadir,inconnu,1
+agadir,Ben Serguaou,30.4278,-9.5981,,,,agadir,inconnu,1
+agadir,Centre Ville,31.504358,-9.7571743,0.5096354988408874,,3.73,essaouira,urbain,0
+agadir,Cité Adrar,30.4278,-9.5981,,,,agadir,inconnu,1
+agadir,El Houda,30.3992428,-9.5374739,3.6298960098680233,,1.57,dcheira,urbain,0
+agadir,Founti,30.4278,-9.5981,,,,agadir,inconnu,1
+agadir,Founty,30.3945833,-9.5931204,3.7133383283563575,,5.27,agadir,urbain,0
+agadir,Haut Anza,30.4550002,-9.6317217,4.418472233052025,,2.78,agadir,urbain,0
+agadir,Haut Founty,30.399291,-9.5784304,3.682463491520052,,2.36,agadir,urbain,0
+agadir,Haut-Founty,30.399291,-9.5784304,3.682463491520052,,2.36,agadir,urbain,0
+agadir,Hay Al Farah,30.4017834,-9.5730536,3.756310972925954,,2.29,agadir,urbain,0
+agadir,Hay Dakhla,30.4111874,-9.5567663,4.377510121479873,,2.83,agadir,urbain,0
+agadir,Hay Mohammadi,30.4387288,-9.5580581,4.032893182057022,,3.93,agadir,urbain,0
+agadir,Hay Najah,30.4278,-9.5981,,,,agadir,inconnu,1
+agadir,Hay Salam,30.4031734,-9.5502882,4.360622687769769,,2.29,dcheira,urbain,0
+agadir,Hay Zaytoun,30.4278,-9.5981,,,,agadir,inconnu,1
+agadir,Illigh,30.440023,-9.5901521,1.5553364127376996,,1.76,agadir,urbain,0
+agadir,Le bord de mer,30.4278,-9.5981,,,,agadir,inconnu,1
+agadir,Lekhiam,30.4278,-9.5981,,,,agadir,inconnu,1
+agadir,Secteur Touristique,30.4278,-9.5981,,,,agadir,inconnu,1
+agadir,Siusse,30.4278,-9.5981,,,,agadir,inconnu,1
+agadir,Sonaba,30.3996557,-9.5878933,3.2705577291860406,,2.48,agadir,urbain,0
+agadir,Taddart Anza,30.4301999,-9.6411585,4.145115855018587,,2.0,agadir,urbain,0
+agadir,Talborjt,30.4237254,-9.5905693,0.8529214347919837,,4.97,agadir,urbain,0
+agadir,Tamraght,30.513951,-9.677378,4.789600659941095,,4.34,taghazout,urbain,0
+agadir,Tikiouine,30.3787422,-9.5047697,3.0501054791999778,,4.34,dcheira,urbain,0
+agadir,Tilila,30.3984274,-9.516003,3.890373945276628,,3.33,dcheira,urbain,0
+agadir,non_precise,30.4205162,-9.5838532,1.5891711421455004,,3.51,agadir,urbain,0
+agadir melloul,Agadir Melloul,30.3518199,-9.5376646,0.777972556009456,,3.93,inezgane,urbain,0
+agadir melloul,non_precise,30.2321967,-7.794225,113.15989368187554,,6.76,ouarzazate,rural,0
+agafay,Agafay,31.4872129,-8.1970725,14.673386366643696,,5.27,lalla takarkoust,periurbain,0
+agafay,non_precise,31.4872129,-8.1970725,14.673386366643696,,5.27,lalla takarkoust,periurbain,0
+aguelmous,Aguelmous,33.1575774,-5.8472009,76.66821363416979,,13.9,khemisset,rural,0
+aguelmous,non_precise,33.1575774,-5.8472009,76.66821363416979,,13.9,khemisset,rural,0
+ain aouda,Ain Aouda,33.803077,-6.79413,17.532367723177995,,1.24,temara,rural,0
+ain aouda,Ain Taoujdate,,,,,,inconnu,inconnu,1
+ain aouda,non_precise,33.803077,-6.79413,17.532367723177995,,1.24,temara,rural,0
+ain harrouda,Aïn Harrouda,33.6365774,-7.4497136,8.310892362078018,,2.0,mohammedia,periurbain,0
+ain harrouda,non_precise,33.6353722,-7.4513985,8.516517486445338,,1.11,mohammedia,periurbain,0
+ait melloul,Ait Melloul,30.3385474,-9.4825134,1.4922219683844276,,1.24,ait melloul,urbain,0
+ait melloul,non_precise,30.3387947,-9.5044701,0.8649676831875414,,1.24,ait melloul,urbain,0
+ait ourir,Ait Ourir,31.5643858,-7.6639083,0.3688960044586156,,2.78,ait ourir,urbain,0
+ait ourir,non_precise,31.563898,-7.662276,0.5224198864031797,,3.93,ait ourir,urbain,0
+al hoceima,Al Hoceima,35.2463576,-3.9234251,90.99187533497384,,22.23,nador,rural,0
+al hoceima,non_precise,35.2449737,-3.9313017,91.69220520859672,,2.0,nador,rural,0
+amizmiz,Amizmiz,31.2166517,-8.2326444,1.653782775753582,,9.2,amizmiz,urbain,0
+amizmiz,non_precise,31.2171012,-8.2332754,1.5942645189810516,,7.24,amizmiz,urbain,0
+amskroud,Amskroud,30.5303232,-9.3301976,26.638126444853462,,7.22,dcheira,rural,0
+anjra,Anjra,35.6642411,-5.5110678,15.835364508620064,,3.24,tetouan,rural,0
+aourir,Aourir,30.4992488,-9.6719062,6.386191948952579,,1.57,taghazout,periurbain,0
+aousserd,non_precise,22.0724145,-14.4452432,574.5584228158211,,0.0,laayoune,rural,0
+arfoud,non_precise,31.4324061,-4.2342572,223.8891452694016,,2.78,beni mellal,rural,0
+asilah,Asilah,35.4609559,-6.035596,0.498353092727201,,1.24,asilah,urbain,0
+asilah,non_precise,35.4555716,-5.9216889,10.269943123708307,,7.86,asilah,periurbain,0
+asni,Asni,31.2462076,-7.9788749,15.446612945248503,,3.93,tahannaout,rural,0
+autre,Agafay,,,,,,inconnu,inconnu,1
+autre,Ahdil,,,,,,inconnu,inconnu,1
+autre,Ahl Angad,,,,,,inconnu,inconnu,1
+autre,Ahlaf,,,,,,inconnu,inconnu,1
+autre,Ahmar Laglalcha,,,,,,inconnu,inconnu,1
+autre,Ain Attig,,,,,,inconnu,inconnu,1
+autre,Ain Bida,,,,,,inconnu,inconnu,1
+autre,Ain Johra,,,,,,inconnu,inconnu,1
+autre,Ain Karma,,,,,,inconnu,inconnu,1
+autre,Ain Leuh,,,,,,inconnu,inconnu,1
+autre,Ain Sbit,,,,,,inconnu,inconnu,1
+autre,Ait Amira,,,,,,inconnu,inconnu,1
+autre,Ait Belkacem,,,,,,inconnu,inconnu,1
+autre,Ait Faska,,,,,,inconnu,inconnu,1
+autre,Ait Ikkou,,,,,,inconnu,inconnu,1
+autre,Ait Imour,,,,,,inconnu,inconnu,1
+autre,Ait Kamra,,,,,,inconnu,inconnu,1
+autre,Ait Malek,,,,,,inconnu,inconnu,1
+autre,Ait Sidi Daoud,,,,,,inconnu,inconnu,1
+autre,Al Aaroui,,,,,,inconnu,inconnu,1
+autre,Allyene,,,,,,inconnu,inconnu,1
+autre,Alouidane,,,,,,inconnu,inconnu,1
+autre,Aquouass Briech,,,,,,inconnu,inconnu,1
+autre,Arekmane,,,,,,inconnu,inconnu,1
+autre,Ayir,,,,,,inconnu,inconnu,1
+autre,Bab Marzouka,,,,,,inconnu,inconnu,1
+autre,Bab Taza,,,,,,inconnu,inconnu,1
+autre,Bir Ennasr,,,,,,inconnu,inconnu,1
+autre,Bir Gandouz,,,,,,inconnu,inconnu,1
+autre,Bni Bouayach,,,,,,inconnu,inconnu,1
+autre,Bni Boufrah,,,,,,inconnu,inconnu,1
+autre,Bni Drar,,,,,,inconnu,inconnu,1
+autre,Bni Sidel Louta,,,,,,inconnu,inconnu,1
+autre,Bouhmame,,,,,,inconnu,inconnu,1
+autre,Bourrous,,,,,,inconnu,inconnu,1
+autre,Brachoua,,,,,,inconnu,inconnu,1
+autre,C.R. Tah,,,,,,inconnu,inconnu,1
+autre,Dar Si Aissa,,,,,,inconnu,inconnu,1
+autre,Dcheïra El Jihadia,,,,,,inconnu,inconnu,1
+autre,Echemmaia,,,,,,inconnu,inconnu,1
+autre,Eddir,,,,,,inconnu,inconnu,1
+autre,El Majjatia Ouled Taleb,,,,,,inconnu,inconnu,1
+autre,El Menzel,,,,,,inconnu,inconnu,1
+autre,Errahma,,,,,,inconnu,inconnu,1
+autre,Farkhana,,,,,,inconnu,inconnu,1
+autre,Foum El Oued,,,,,,inconnu,inconnu,1
+autre,Ghmate,,,,,,inconnu,inconnu,1
+autre,Haouzia,,,,,,inconnu,inconnu,1
+autre,Imintanoute,,,,,,inconnu,inconnu,1
+autre,Isly,,,,,,inconnu,inconnu,1
+autre,Jaadar,,,,,,inconnu,inconnu,1
+autre,Jaidate,,,,,,inconnu,inconnu,1
+autre,Jbel Lahbib,,,,,,inconnu,inconnu,1
+autre,Kandar Sidi Khiar,,,,,,inconnu,inconnu,1
+autre,Khatazakane,,,,,,inconnu,inconnu,1
+autre,Khemis Sidi Yahya,,,,,,inconnu,inconnu,1
+autre,Khemisset Chaouia,,,,,,inconnu,inconnu,1
+autre,Lakhiaita,,,,,,inconnu,inconnu,1
+autre,M'haya,,,,,,inconnu,inconnu,1
+autre,M'nabha,,,,,,inconnu,inconnu,1
+autre,M'sick,,,,,,inconnu,inconnu,1
+autre,Madagh,,,,,,inconnu,inconnu,1
+autre,Maihta,,,,,,inconnu,inconnu,1
+autre,Majjat,,,,,,inconnu,inconnu,1
+autre,Mallalienne,,,,,,inconnu,inconnu,1
+autre,Mehdia,,,,,,inconnu,inconnu,1
+autre,Mellah,,,,,,inconnu,inconnu,1
+autre,Mellila,,,,,,inconnu,inconnu,1
+autre,Mers El Kheir,,,,,,inconnu,inconnu,1
+autre,Mettouh,,,,,,inconnu,inconnu,1
+autre,Moualine El Oued,,,,,,inconnu,inconnu,1
+autre,Moulay Bouzarqtoune,,,,,,inconnu,inconnu,1
+autre,Moulay Driss Zerhoun,,,,,,inconnu,inconnu,1
+autre,Mrija,,,,,,inconnu,inconnu,1
+autre,Oued Jdida,,,,,,inconnu,inconnu,1
+autre,Oued Rommane,,,,,,inconnu,inconnu,1
+autre,Ouislane,,,,,,inconnu,inconnu,1
+autre,Oulad Abbou,,,,,,inconnu,inconnu,1
+autre,Oulad Al Toualaa,,,,,,inconnu,inconnu,1
+autre,Oulad Frej,,,,,,inconnu,inconnu,1
+autre,Oulad Hamdane,,,,,,inconnu,inconnu,1
+autre,Oulad Rahmoune,,,,,,inconnu,inconnu,1
+autre,Oulad Said,,,,,,inconnu,inconnu,1
+autre,Oulad Settout,,,,,,inconnu,inconnu,1
+autre,Oulad Yahya Louta,,,,,,inconnu,inconnu,1
+autre,Oulad Yaich,,,,,,inconnu,inconnu,1
+autre,Oulad Zidane,,,,,,inconnu,inconnu,1
+autre,Ouled Berhil,,,,,,inconnu,inconnu,1
+autre,Ouled Teïma,,,,,,inconnu,inconnu,1
+autre,Oum Rabia,,,,,,inconnu,inconnu,1
+autre,Ounagha,,,,,,inconnu,inconnu,1
+autre,Ras El Ain Chaouia,,,,,,inconnu,inconnu,1
+autre,Ras el Ma,,,,,,inconnu,inconnu,1
+autre,Rommani,,,,,,inconnu,inconnu,1
+autre,Sabaa Aiyoun,,,,,,inconnu,inconnu,1
+autre,Sahel,,,,,,inconnu,inconnu,1
+autre,Sahel Oulad H'riz,,,,,,inconnu,inconnu,1
+autre,Sebt Gzoula,,,,,,inconnu,inconnu,1
+autre,Sfassif,,,,,,inconnu,inconnu,1
+autre,Si Hsaien Ben  Abderrahmane,,,,,,inconnu,inconnu,1
+autre,Sidi Abderrazak,,,,,,inconnu,inconnu,1
+autre,Sidi Abed,,,,,,inconnu,inconnu,1
+autre,Sidi Ali Ben  Hamdouche,,,,,,inconnu,inconnu,1
+autre,Sidi Allal El Bahraoui,,,,,,inconnu,inconnu,1
+autre,Sidi Bettache,,,,,,inconnu,inconnu,1
+autre,Sidi Dahbi,,,,,,inconnu,inconnu,1
+autre,Sidi Ishaq,,,,,,inconnu,inconnu,1
+autre,Sidi Mohamed Ben Rahal,,,,,,inconnu,inconnu,1
+autre,Sidi Moussa Lhamri,,,,,,inconnu,inconnu,1
+autre,Sidi Ouassay,,,,,,inconnu,inconnu,1
+autre,Sidi Smail,,,,,,inconnu,inconnu,1
+autre,Taddart,,,,,,inconnu,inconnu,1
+autre,Tafetachte,,,,,,inconnu,inconnu,1
+autre,Tagleft,,,,,,inconnu,inconnu,1
+autre,Tahla,,,,,,inconnu,inconnu,1
+autre,Taliouine,,,,,,inconnu,inconnu,1
+autre,Tamanar,,,,,,inconnu,inconnu,1
+autre,Tamesna,,,,,,inconnu,inconnu,1
+autre,Tifelt,,,,,,inconnu,inconnu,1
+autre,Tissa,,,,,,inconnu,inconnu,1
+autre,Tnine Aglou,,,,,,inconnu,inconnu,1
+autre,Zaouïat Cheikh,,,,,,inconnu,inconnu,1
+autre,Zaïo,,,,,,inconnu,inconnu,1
+autre,Zemrane Charqia,,,,,,inconnu,inconnu,1
+autre,non_precise,,,,,,inconnu,inconnu,1
+azemmour,Azemmour,33.2893387,-8.3435279,0.1037928523876927,,2.48,azemmour,urbain,0
+azemmour,non_precise,33.2751698,-8.3430934,1.612484889481358,,3.14,azemmour,urbain,0
+azilal,Azla,,,,,,inconnu,inconnu,1
+azilal,non_precise,31.959295,-6.570991,46.82366436297048,,0.79,beni mellal,rural,0
+azrou,Azrou,33.4415843,-5.2269528,58.26812781116721,,2.29,meknes,rural,0
+azrou,non_precise,35.13024,-3.544397,56.26058067996507,,43.33,nador,rural,0
+belfaa,Belfaa,30.0504809,-9.5630201,32.08420798722792,,0.0,ait melloul,rural,0
+ben ahmed,non_precise,33.0652251,-7.2455078,35.390972779119764,,8.7,settat,rural,0
+ben guerir,Ben Guerir,32.2327617,-7.9462065,0.7778443794826331,,0.56,ben guerir,urbain,0
+ben guerir,non_precise,32.239034,-7.958131,0.5748628088872294,,1.11,ben guerir,urbain,0
+beni mellal,Béni Mellal,32.3350712,-6.3649286,1.44559362495304,,1.24,beni mellal,urbain,0
+beni mellal,non_precise,32.334193,-6.353335,0.4790334117613824,,3.33,beni mellal,urbain,0
+benslimane,Administratif,33.6189,-7.1086,,,,benslimane,inconnu,1
+benslimane,Al Filline,33.6189,-7.1086,,,,benslimane,inconnu,1
+benslimane,Alfilline,33.6189,-7.1086,,,,benslimane,inconnu,1
+benslimane,Autre secteur,33.6189,-7.1086,,,,benslimane,inconnu,1
+benslimane,Benslimane,33.6228983,-7.1267176,1.7386968447622202,,2.0,benslimane,urbain,0
+benslimane,Entrée Sud,33.6189,-7.1086,,,,benslimane,inconnu,1
+benslimane,Golf de Benslimane,33.8152936,-7.1499003,3.0331907184254483,,3.51,bouznika,urbain,0
+benslimane,Hay Nejma,33.6189,-7.1086,,,,benslimane,inconnu,1
+benslimane,Industriel,33.6189,-7.1086,,,,benslimane,inconnu,1
+benslimane,Jradi,33.6189,-7.1086,,,,benslimane,inconnu,1
+benslimane,Les chenes,33.6493961,-7.0821238,4.180355223201119,,2.36,benslimane,urbain,0
+benslimane,Oasis,33.82216,-7.1395053,4.106349651599103,,0.0,bouznika,urbain,0
+benslimane,Quartier Soufal,33.6189,-7.1086,,,,benslimane,inconnu,1
+benslimane,non_precise,33.6228983,-7.1267176,1.7386968447622202,,2.0,benslimane,urbain,0
+bensmir,Ben Smim,,,,,,inconnu,inconnu,1
+bensmir,non_precise,,,,,,inconnu,inconnu,1
+berkane,Berkane,34.9288897,-2.3286346,47.23399522246855,,2.99,oujda,rural,0
+berkane,non_precise,34.9266755,-2.3294087,47.1498859984588,,2.78,oujda,rural,0
+berrechid,Berrechid,33.2602048,-7.5924531,0.7645092100308957,,0.56,berrechid,urbain,0
+berrechid,non_precise,33.2676746,-7.5811465,0.6134153699113779,,3.51,berrechid,urbain,0
+bhalil,Bhalil,33.852241,-4.870181,22.368470506636186,,17.92,fes,rural,0
+bhalil,non_precise,33.852241,-4.870181,22.368470506636186,,17.92,fes,rural,0
+bin el ouidane,Bin El Ouidane,32.1083546,-6.4605625,27.451022510566325,,36.05,beni mellal,rural,0
+biougra,Biougra,30.0344,-9.069,52.963819975766526,,10.38,ait melloul,rural,0
+biougra,non_precise,30.215517,-9.368543,18.06514031917398,,1.24,ait melloul,rural,0
+bir jdid,Bir Jdid,33.372,-7.992,14.856725792434634,,2.48,had soualem,periurbain,0
+bir jdid,non_precise,33.37377,-7.998016,15.270441229987483,,1.24,had soualem,rural,0
+bni yakhlef,Bni Ykhlef,,,,,,inconnu,inconnu,1
+bni yakhlef,Béni Yakhlef,32.9517715,-6.8215007,74.52444617355751,,0.56,settat,rural,0
+bni yakhlef,non_precise,33.6852601,-7.3386583,4.114198225192608,,1.24,mohammedia,urbain,0
+boufakrane,Boufkrane,,,,,,inconnu,inconnu,1
+boufakrane,non_precise,33.7571118,-5.48554,16.172401217801912,,2.0,meknes,rural,0
+bouizakarne,non_precise,29.177425,-9.711408,129.889538226199,,2.22,ait melloul,rural,0
+boujdour,non_precise,26.1263378,-14.4836537,171.92540991746722,,1.24,laayoune,rural,0
+bouskoura,Bouskoura,33.4612723,-7.6517443,1.6598432007568962,,1.57,bouskoura,urbain,0
+bouskoura,Bouskoura Ville,33.4489,-7.6417,,,,bouskoura,inconnu,1
+bouskoura,Bouskoura centre,33.4958297,-7.7679193,5.035092647826689,,0.56,dar bouazza,periurbain,0
+bouskoura,Victoria,33.4181692,-7.6726284,4.459765851847332,,2.0,bouskoura,urbain,0
+bouskoura,Ville Verte,33.474702,-7.6009654,4.746552723328922,,1.24,bouskoura,urbain,0
+bouskoura,Ville verte,33.474702,-7.6009654,4.746552723328922,,1.24,bouskoura,urbain,0
+bouskoura,non_precise,33.456443,-7.650666,1.1810186839439516,,1.67,bouskoura,urbain,0
+bouznika,Al Kawtar,33.7892,-7.1597,,,,bouznika,inconnu,1
+bouznika,Assanaouber,33.7892,-7.1597,,,,bouznika,inconnu,1
+bouznika,Autre secteur,33.7892,-7.1597,,,,bouznika,inconnu,1
+bouznika,Hamza,33.7892,-7.1597,,,,bouznika,inconnu,1
+bouznika,Hay Toummert,33.7892,-7.1597,,,,bouznika,inconnu,1
+bouznika,Plage Oued Cherrat,33.7892,-7.1597,,,,bouznika,inconnu,1
+bouznika,Quartier Industriel,33.7892,-7.1597,,,,bouznika,inconnu,1
+cabo negro,Cabo Negro,35.6536359,-5.2812082,10.293594665118173,,2.48,tetouan,periurbain,0
+casablanca,2 Mars,33.5690979,-7.6127062,2.1725907589915048,,4.58,casablanca,urbain,0
+casablanca,Ahl Loghlam (Hay Assalam),33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Ain Borja,33.5803669,-7.5919089,0.829446022323235,,1.24,casablanca,urbain,0
+casablanca,Ain Chock,33.5370603,-7.5981542,4.071908855982658,,3.51,casablanca,urbain,0
+casablanca,Ain Diab,33.5811626,-7.6843877,8.826942239509142,,1.76,casablanca,periurbain,0
+casablanca,Ain Diab Extension,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Ain Sebaa,33.6059943,-7.5387936,5.977397264326661,,0.79,casablanca,periurbain,0
+casablanca,Al Azhar,33.5497017,-7.692951,9.923636895525869,,4.44,casablanca,periurbain,0
+casablanca,Al Fida,33.5649078,-7.5965827,1.1055412317501556,,3.33,casablanca,urbain,0
+casablanca,Al Hadika,33.603,-7.531,6.386810223816703,,4.04,casablanca,periurbain,0
+casablanca,Al Qods,33.5437312,-7.5818939,3.3391320408302274,,1.67,casablanca,urbain,0
+casablanca,Almaz,33.5098921,-7.6762345,7.4876921756126045,,1.24,bouskoura,periurbain,0
+casablanca,Ancienne Medina,33.6007224,-7.6203326,4.173715535261556,,1.76,casablanca,urbain,0
+casablanca,Anfa,33.5785572,-7.690557,9.373987162245264,,3.14,casablanca,periurbain,0
+casablanca,Anfa Supérieur,33.5890411,-7.6638742,7.100404452530517,,4.04,casablanca,periurbain,0
+casablanca,Autre secteur,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Aïn Borja,33.5803751,-7.5918549,0.8291620081651704,,1.24,casablanca,urbain,0
+casablanca,Aïn Chock,33.5370603,-7.5981542,4.071908855982658,,3.51,casablanca,urbain,0
+casablanca,Aïn Diab,33.5811626,-7.6843877,8.826942239509142,,1.76,casablanca,periurbain,0
+casablanca,Aïn Sebaâ,33.6059943,-7.5387936,5.977397264326661,,0.79,casablanca,periurbain,0
+casablanca,Beausite,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Beauséjour,33.5684105,-7.6492935,5.548220041719171,,3.73,casablanca,periurbain,0
+casablanca,Belvédère,33.5854037,-7.5897702,1.3646653465031775,,7.24,casablanca,urbain,0
+casablanca,Benjdia,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Bernoussi,33.6138794,-7.5036951,6.710963037346759,,5.24,tit mellil,periurbain,0
+casablanca,Bourgogne,33.5985679,-7.6418596,5.597732747772801,,1.67,casablanca,periurbain,0
+casablanca,Bourgogne Est,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Bourgogne Ouest,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Bournazil,33.5698647,-7.5577663,2.995773210881921,,0.56,casablanca,urbain,0
+casablanca,C.I.L,33.5672889,-7.6561487,6.19393540763336,,2.29,casablanca,periurbain,0
+casablanca,CIL (Hay Salam),33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Californie,33.5411922,-7.626038,4.883518388607875,,2.22,casablanca,urbain,0
+casablanca,Casablanca Finance City,33.5631545,-7.6604232,6.64947859935699,,0.56,casablanca,periurbain,0
+casablanca,Centre Ville,33.5906153,-7.6139096,2.963733152312262,,5.12,casablanca,urbain,0
+casablanca,Dar Touzani,33.5489272,-7.5864876,2.698698924829157,,4.58,casablanca,urbain,0
+casablanca,Derb Ghalef,33.5700683,-7.6316641,3.901431631011796,,0.56,casablanca,urbain,0
+casablanca,Derb Ghallef,33.5736066,-7.6296039,3.695984143777177,,1.24,casablanca,urbain,0
+casablanca,Derb Moulay Cherif,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,El Manar El Hank,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Errahma,33.5343348,-7.7322843,8.112507246870466,,6.71,dar bouazza,periurbain,0
+casablanca,Ferme Bretone,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Ferme Bretonne (Hay Arraha),33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Florida,33.5679988,-7.6507921,5.691134152720622,,1.24,casablanca,periurbain,0
+casablanca,Franceville,33.5622952,-7.629552,3.880658840538333,,0.56,casablanca,urbain,0
+casablanca,Gauthier,33.5898333,-7.6306305,4.220502562886418,,4.71,casablanca,urbain,0
+casablanca,Habous,33.5745744,-7.5970263,0.6905581641323381,,1.11,casablanca,urbain,0
+casablanca,Hay Al Qods,33.2312928,-8.4959894,0.4403876994701342,,5.27,el jadida,urbain,0
+casablanca,Hay Arrahma,33.5314403,-7.7181929,9.318181617113128,,1.76,dar bouazza,periurbain,0
+casablanca,Hay Chrifa,33.535032,-7.6099651,4.618922422454709,,2.83,casablanca,urbain,0
+casablanca,Hay Hana,33.5773715,-7.665022,6.999818363208488,,2.83,casablanca,periurbain,0
+casablanca,Hay Hassani,33.5470387,-7.6781652,8.6996964236441,,2.99,casablanca,periurbain,0
+casablanca,Hay Lmkansa,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Hay Mohammadi,33.5841444,-7.5569559,3.286059456873276,,2.83,casablanca,urbain,0
+casablanca,Hay Rajaa,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Hay Zobir,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Hermitage,33.5666079,-7.6209496,2.9804637637619487,,0.56,casablanca,urbain,0
+casablanca,La Gironde,33.5877705,-7.6012121,1.9416890455292413,,1.11,casablanca,urbain,0
+casablanca,Laimoune,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Laymoune,33.5411878,-7.66962,8.21394731027629,,7.47,casablanca,periurbain,0
+casablanca,Les Crêtes,33.5495136,-7.624092,4.121079910695068,,6.21,casablanca,urbain,0
+casablanca,Les Hôpitaux,33.5771288,-7.6170525,2.5693384770927024,,0.56,casablanca,urbain,0
+casablanca,Les Princesses,33.5770141,-7.6480351,5.424080162524742,,2.36,casablanca,periurbain,0
+casablanca,Lissasfa,33.5314545,-7.6724261,8.95622979589135,,5.12,casablanca,periurbain,0
+casablanca,Longchamps,33.5668991,-7.6457435,5.239560557001608,,3.24,casablanca,periurbain,0
+casablanca,Longchamps (Hay Al Hanâa),33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Lusitania,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Maarif,33.5708072,-7.6282984,3.583441717513233,,1.24,casablanca,urbain,0
+casablanca,Mandarona,33.5325713,-7.6121917,4.95287502232001,,8.46,casablanca,urbain,0
+casablanca,Maârif,33.5708072,-7.6282984,3.583441717513233,,1.24,casablanca,urbain,0
+casablanca,Maârif Extension,33.5796583,-7.6420884,4.908695923105888,,5.56,casablanca,urbain,0
+casablanca,Mers Sultan,33.5697535,-7.608839,1.806246845571236,,1.57,casablanca,urbain,0
+casablanca,Moulay Youssef,33.6023382,-7.6328871,5.149224071145785,,2.83,casablanca,periurbain,0
+casablanca,Nassim,33.5425088,-7.6521545,6.711175743793583,,2.78,casablanca,periurbain,0
+casablanca,Nassim 1,33.2412212,-8.5167466,1.8372398378350687,,3.51,el jadida,urbain,0
+casablanca,Nassim 2,33.2412212,-8.5167466,1.8372398378350687,,3.51,el jadida,urbain,0
+casablanca,Oasis,33.5546945,-7.6314184,4.370514027188852,,1.24,casablanca,urbain,0
+casablanca,Oasis sud,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Oulfa,33.551296,-7.6843462,9.106187212722004,,3.38,casablanca,periurbain,0
+casablanca,Palmier,33.5810494,-7.6330145,4.107780576723021,,6.11,casablanca,urbain,0
+casablanca,Plateau (Al Batha),33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Polo,33.5587054,-7.6163969,2.9407226908456314,,2.48,casablanca,urbain,0
+casablanca,Port,33.7084618,-7.4015061,2.9704470415433195,,1.76,mohammedia,urbain,0
+casablanca,Quartier Bachkou,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Quartier des Hôpitaux,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Racine,33.5896092,-7.6407011,5.067807790688411,,5.0,casablanca,periurbain,0
+casablanca,Riviera,33.563625,-7.6421037,4.968776925073125,,2.0,casablanca,urbain,0
+casablanca,Roches Noires,33.5931914,-7.5957822,2.296592307606708,,6.48,casablanca,urbain,0
+casablanca,Route d'Azemmour,33.5706644,-7.7018928,10.41083592759368,,7.22,casablanca,periurbain,0
+casablanca,Route d'El Jadida,33.5443672,-7.6525211,6.639147639953506,,2.78,casablanca,periurbain,0
+casablanca,Sidi Belyout,33.595906,-7.619884,3.7680261102288335,,3.24,casablanca,urbain,0
+casablanca,Sidi Bernoussi,33.6190686,-7.5003234,7.203737213088065,,1.76,tit mellil,periurbain,0
+casablanca,Sidi El Khadir,33.5663457,-7.6837264,8.752994262375193,,3.33,casablanca,periurbain,0
+casablanca,Sidi Maarouf,33.5286123,-7.646462,7.213680596654482,,5.47,casablanca,periurbain,0
+casablanca,Sidi Moumen,33.5843834,-7.5072051,3.798632340049104,,3.56,tit mellil,urbain,0
+casablanca,Sidi Othmane,33.5570072,-7.5603844,3.262836459504545,,5.47,casablanca,urbain,0
+casablanca,Tantonville,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Triangle d'Or,33.5883665,-7.6381283,4.795510246206633,,6.14,casablanca,urbain,0
+casablanca,Val Fleury,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Zone Industrielle,33.6013247,-7.4994285,5.263780422420636,,6.33,tit mellil,periurbain,0
+casablanca,Zone Industrielle Moulay Rachid,33.5731,-7.5898,,,,casablanca,inconnu,1
+casablanca,Zone Industrielle Oukacha,33.6155945,-7.5517916,5.88742782005223,,2.99,casablanca,periurbain,0
+casablanca,non_precise,33.5945144,-7.6200284,3.6764334262686833,,8.26,casablanca,urbain,0
+chefchaouen,Chefchaouen,35.1700832,-5.2766583,1.1980939131610502,,18.2,chefchaouen,urbain,0
+chefchaouen,non_precise,35.1700832,-5.2766583,1.1980939131610502,,18.2,chefchaouen,urbain,0
+cherrat,Cherrat,33.8012956,-7.0615451,6.001766959017175,,7.24,skhirat,periurbain,0
+cherrat,non_precise,33.7762537,-7.0845406,7.107780382218388,,2.22,bouznika,periurbain,0
+chichaoua,Chichaoua,31.5344831,-8.7692245,0.2732889941874402,,1.24,chichaoua,urbain,0
+chichaoua,non_precise,31.5463197,-8.7602644,1.5676399513147656,,1.67,chichaoua,urbain,0
+chtouka,Chtouka,33.3322235,-8.1588331,17.742128937503963,,3.24,azemmour,rural,0
+chtouka,non_precise,33.3132865,-8.165285,16.710781149055492,,2.78,azemmour,rural,0
+dakhla,Al Ghoufrane,,,,,,inconnu,inconnu,1
+dakhla,Al Kassam,23.7356024,-15.9148744,466.5056883198215,,1.24,laayoune,rural,0
+dakhla,Al Massira,23.6874341,-15.9407288,472.3756157292901,,0.56,laayoune,rural,0
+dakhla,Blue Bay,,,,,,inconnu,inconnu,1
+dakhla,Essalam,23.6906114,-15.9403861,472.0694541893434,,1.76,laayoune,rural,0
+dakhla,Ghribilate,,,,,,inconnu,inconnu,1
+dakhla,Ryad Dakhla,,,,,,inconnu,inconnu,1
+dakhla,non_precise,23.6940663,-15.9431274,471.9221786534065,,0.0,laayoune,rural,0
+dar bouazza,Dar Bouazza,33.5161575,-7.8173622,0.0872264575293263,,1.11,dar bouazza,urbain,0
+dar bouazza,non_precise,33.5215831,-7.8164369,0.6640578815476261,,1.11,dar bouazza,urbain,0
+dayat aoua,Dayat Aoua,33.6537667,-5.0083606,40.41167437925928,,1.24,fes,rural,0
+dcheira,non_precise,27.0281512,-13.0519873,15.363243864702252,,0.79,laayoune,rural,0
+demnate,Demnate,31.7316079,-7.0046264,65.40622539117238,,2.29,ait ourir,rural,0
+demnate,non_precise,31.732224,-7.002676,65.60274574162993,,7.95,ait ourir,rural,0
+deroua,Deroua,33.3797216,-7.5331251,4.887425736018402,,0.56,nouaceur,urbain,0
+deroua,non_precise,33.3717782,-7.5358349,4.452960966973891,,0.79,nouaceur,urbain,0
+dir el ksiba,non_precise,32.5736125,-6.0923676,35.67359155217365,,25.83,beni mellal,rural,0
+drargua,Drargua,30.3820295,-9.4764214,5.666119503444529,,5.12,ait melloul,periurbain,0
+drargua,non_precise,30.4478221,-9.4832426,10.198665805634864,,6.29,dcheira,periurbain,0
+driouch,Driouch,34.9796426,-3.3920659,47.150690380854336,,3.51,nador,rural,0
+el argoub,El Argoub,23.6281932,-15.8758636,473.9307550485653,,1.11,laayoune,rural,0
+el beddouza,El Beddouza,,,,,,inconnu,inconnu,1
+el beddouza,non_precise,32.541766,-9.278065,27.150440764567747,,2.22,safi,rural,0
+el gara,El Gara,33.276361,-7.2317014,32.77849255101903,,7.24,mediouna,rural,0
+el gara,non_precise,35.0286728,-5.7467918,41.50689186455527,,4.01,larache,rural,0
+el guenfouda,non_precise,34.4834196,-2.0458701,25.317458924684097,,2.48,oujda,rural,0
+el hajeb,El hajeb,33.690156,-5.371938,27.79307259295844,,4.01,meknes,rural,0
+el hajeb,non_precise,33.6987516,-5.4928593,22.18175023874172,,1.76,meknes,rural,0
+el jadida,Al Boustane,33.232194,-8.4867703,1.3000294655551683,,1.24,el jadida,urbain,0
+el jadida,Al Kodia,33.2316,-8.5007,,,,el jadida,inconnu,1
+el jadida,Autre secteur,33.2316,-8.5007,,,,el jadida,inconnu,1
+el jadida,Centre,33.2502216,-8.4995048,2.068300124096155,,5.56,el jadida,urbain,0
+el jadida,Centre ville,33.2500229,-8.5018101,2.0458784467967286,,1.24,el jadida,urbain,0
+el jadida,Cheminoits,33.2362647,-8.5021346,0.5343555630418789,,3.93,el jadida,urbain,0
+el jadida,Cité Portugaise,33.2567967,-8.5023323,2.798673377896318,,2.99,el jadida,urbain,0
+el jadida,Corniche,33.2510341,-8.53247,3.6623391959304223,,2.48,el jadida,urbain,0
+el jadida,Hay Essalam,33.2242945,-8.4990797,0.8241983843013992,,3.93,el jadida,urbain,0
+el jadida,Hay Riad,33.2316,-8.5007,,,,el jadida,inconnu,1
+el jadida,Lot Rida,33.2316,-8.5007,,,,el jadida,inconnu,1
+el jadida,Mouilha,33.2510203,-8.5200616,2.8098556277473947,,6.5,el jadida,urbain,0
+el jadida,Najmat Al Janoub,33.2373518,-8.5321031,2.9956446668616787,,1.11,el jadida,urbain,0
+el jadida,Plateau,33.247289,-8.508932,1.9016817135859008,,0.79,el jadida,urbain,0
+el jadida,Port,33.2551514,-8.5003305,2.6122843869714,,2.78,el jadida,urbain,0
+el jadida,Quartier Aérodrome,33.2316,-8.5007,,,,el jadida,inconnu,1
+el jadida,Riad Essalam,33.2316,-8.5007,,,,el jadida,inconnu,1
+el jadida,Sidi Moussa,33.2349309,-8.4896053,1.0981050785132067,,2.0,el jadida,urbain,0
+el kelaa des sraghna,El Kelâa des Sraghna,32.0414904,-7.4048598,56.08353654809913,,1.76,ben guerir,rural,0
+el kelaa des sraghna,non_precise,32.0538921,-7.4068642,55.391579661681455,,1.76,ben guerir,rural,0
+el ksiba,non_precise,32.568902,-6.034093,39.25310682341003,,4.48,beni mellal,rural,0
+el mansouria,El Mansouria,33.7373174,-7.2809162,11.008551591065066,,2.0,mohammedia,periurbain,0
+el mansouria,non_precise,33.740396,-7.292191,10.3178022953262,,0.79,mohammedia,periurbain,0
+errachidia,Errachidia,31.929089,-4.4340807,186.3386632144662,,0.79,beni mellal,rural,0
+errachidia,non_precise,31.929089,-4.4340807,186.3386632144662,,0.79,beni mellal,rural,0
+essaouira,Argana,31.5145327,-9.768573,1.0909662229260246,,7.31,essaouira,urbain,0
+essaouira,Arrière Pays,31.5085,-9.7595,,,,essaouira,inconnu,1
+essaouira,Bab Sbaa,31.5113477,-9.7698234,1.0302224209946842,,3.93,essaouira,urbain,0
+essaouira,Bhibah,31.7985496,-9.5824067,36.28296359351461,,3.56,essaouira,rural,0
+essaouira,Centre ville,31.504358,-9.7571743,0.5096354988408874,,3.73,essaouira,urbain,0
+essaouira,Douar Laarab,31.5017935,-9.6992597,5.770764702266247,,0.56,essaouira,periurbain,0
+essaouira,Douar Lareïch,31.5085,-9.7595,,,,essaouira,inconnu,1
+essaouira,Essaouira El Jadida,31.5085,-9.7595,,,,essaouira,inconnu,1
+essaouira,Ghazoua,31.4498205,-9.7330621,6.974419894765693,,1.76,essaouira,periurbain,0
+essaouira,Idaougard,31.5085,-9.7595,,,,essaouira,inconnu,1
+essaouira,Lahrarta,31.5085,-9.7595,,,,essaouira,inconnu,1
+essaouira,Ounagha,31.53312,-9.548635,20.21340322385758,,0.56,essaouira,rural,0
+essaouira,Place Orson Welles,31.5110006,-9.7710497,1.131626388670162,,5.12,essaouira,urbain,0
+essaouira,Route d'Agadir,31.3605937,-9.7121789,17.005264851697536,,4.23,essaouira,rural,0
+essaouira,Route de Marrakech,31.5176166,-9.6468949,10.743915803654636,,1.11,essaouira,periurbain,0
+essaouira,Route de Safi,31.5016756,-9.7587161,0.760332655981381,,2.29,essaouira,urbain,0
+essaouira,Sidi Kaouki,31.3557895,-9.7993315,17.350358807889304,,2.78,essaouira,rural,0
+essaouira,Tamanar,31.003117,-9.678242,50.79819893467879,,8.62,taghazout,rural,0
+essaouira,Tidzi,31.3049246,-9.718035,22.913562343728906,,0.79,essaouira,rural,0
+essaouira,non_precise,31.5118281,-9.7620903,0.4435265548310839,,1.11,essaouira,urbain,0
+fdalate,Fdalate,33.567887,-7.305351,15.009397310861075,,2.36,mohammedia,rural,0
+fdalate,non_precise,33.567887,-7.305351,15.009397310861075,,2.36,mohammedia,rural,0
+fes,Agdal,34.0379627,-4.9997468,2.3253765956390047,,1.76,fes,urbain,0
+fes,Ain Amiyer,34.0181,-5.0078,,,,fes,inconnu,1
+fes,Autre secteur,34.0181,-5.0078,,,,fes,inconnu,1
+fes,Ben Souda,34.0068845,-5.0676692,5.66839529228646,,2.0,fes,periurbain,0
+fes,Bourmana,34.0181,-5.0078,,,,fes,inconnu,1
+fes,Centre,34.9317182,-3.8359076,86.82184420969735,,32.39,nador,rural,0
+fes,Champ de course,34.0181,-5.0078,,,,fes,inconnu,1
+fes,Fes City Center,34.0181,-5.0078,,,,fes,inconnu,1
+fes,Hay Bensouda,34.0181,-5.0078,,,,fes,inconnu,1
+fes,Hay Farah,34.0229234,-5.0132282,0.7332229853632501,,2.99,fes,urbain,0
+fes,Lido,34.0331983,-4.9893515,2.389115872537035,,6.14,fes,urbain,0
+fes,Mont Fleuri,34.0164884,-4.9900381,1.6503071802324971,,4.04,fes,urbain,0
+fes,Narjis,34.0179551,-4.9813812,2.4402323975560085,,5.5,fes,urbain,0
+fes,Nouvelle Ville,34.0343137,-4.9980042,2.013202702234909,,5.98,fes,urbain,0
+fes,Oliverie,34.0181,-5.0078,,,,fes,inconnu,1
+fes,Route Ain Chkaf,34.0181,-5.0078,,,,fes,inconnu,1
+fes,Route Immouzer,34.0196299,-4.9959536,1.1072666474084163,,0.79,fes,urbain,0
+fes,Route ain Chkaf,34.0181,-5.0078,,,,fes,inconnu,1
+fes,Route d'Aeroport,34.0181,-5.0078,,,,fes,inconnu,1
+fes,Route d'Immouzere,34.0181,-5.0078,,,,fes,inconnu,1
+fes,Route de Meknes,34.0403248,-5.0291827,3.15865190434857,,2.29,fes,urbain,0
+fes,Route de Sefrou,34.0120378,-4.9812704,2.541084885889291,,4.34,fes,urbain,0
+fes,Route se Sefrou,34.0181,-5.0078,,,,fes,inconnu,1
+fes,Zone Industrielle Ain Chkef,33.9862016,-5.0765601,7.271174749513531,,2.29,fes,periurbain,0
+fes,Zouagha,34.0174142,-5.0541572,4.282484305844561,,2.78,fes,urbain,0
+fes,non_precise,34.0346534,-5.0161926,1.993048515112815,,0.0,fes,urbain,0
+fnideq,Fnideq,35.8414108,-5.3551071,0.9513672918271596,,7.8,fnideq,urbain,0
+fnideq,non_precise,35.8392089,-5.3614246,1.2092305713490656,,8.78,fnideq,urbain,0
+fquih ben saleh,Fquih ben Saleh,32.5048547,-6.6870494,36.762527740979664,,1.11,beni mellal,rural,0
+fquih ben saleh,non_precise,32.4212148,-6.7470785,38.52546492432828,,0.0,beni mellal,rural,0
+goulmima,non_precise,31.692627,-4.953262,150.0607838902242,,0.79,beni mellal,rural,0
+guelmim,Guelmim,29.0254195,-10.0595614,154.94953574744454,,1.24,ait melloul,rural,0
+guelmim,non_precise,28.9863852,-10.0574351,158.94066739529856,,1.24,ait melloul,rural,0
+guercif,Guercif,34.229366,-3.3494017,111.04274638633416,,0.79,nador,rural,0
+guercif,non_precise,34.225576,-3.352345,111.53097719575965,,1.11,nador,rural,0
+had soualem,Had Soualem,33.4198802,-7.8152584,3.5573514299819697,,1.24,had soualem,urbain,0
+had soualem,non_precise,33.422256,-7.8534097,1.2652925363408625,,1.67,had soualem,urbain,0
+harhoura,Harhoura,33.9340486,-6.9419337,2.867473925893673,,3.73,temara,urbain,0
+hay el menzeh,El Menzeh,33.9723762,-6.8956605,5.292132979402362,,6.71,temara,periurbain,0
+hay el menzeh,non_precise,33.9721138,-6.8929124,5.343586252792338,,1.24,temara,periurbain,0
+ifrane,Autre secteur,,,,,,inconnu,inconnu,1
+ifrane,Famille-française,,,,,,inconnu,inconnu,1
+ifrane,La belle vue,,,,,,inconnu,inconnu,1
+ifrane,Les jardins d'ifrane,,,,,,inconnu,inconnu,1
+ifrane,Lotissement en phase d'amenagement,,,,,,inconnu,inconnu,1
+ifrane,Zaouiat sidi abdeslam,33.5691031,-5.1334355,51.14313164669617,,18.63,fes,rural,0
+imouzzer-kendar,Imouzzer-Kendar,,,,,,inconnu,inconnu,1
+imouzzer-kendar,non_precise,,,,,,inconnu,inconnu,1
+imsouane,Imsouane,30.8417579,-9.817314,34.35294340716604,,7.31,taghazout,rural,0
+imsouane,non_precise,30.841899,-9.819964,34.44391195768498,,14.28,taghazout,rural,0
+imzouren,Imzouren,35.1562768,-3.8496673,83.91714300719464,,11.45,nador,rural,0
+inezgane,Inzegan,30.3558,-9.531,,,,inezgane,inconnu,1
+inezgane,non_precise,30.3562929,-9.5459347,1.4368612834009835,,3.56,inezgane,urbain,0
+jemaa shaim,Jemaa Shaim,,,,,,inconnu,inconnu,1
+jemaa shaim,non_precise,32.3489166,-8.8428545,31.640319301427624,,1.11,youssoufia,rural,0
+kasba tadla,Kasba Tadla,32.602894,-6.269706,30.40025750371689,,3.73,beni mellal,rural,0
+kasba tadla,non_precise,32.602894,-6.269706,30.40025750371689,,3.73,beni mellal,rural,0
+kenitra,Al Maghrib Al Arabi,34.0199471,-6.8459595,0.4162970418488221,,2.0,rabat,urbain,0
+kenitra,Assam,34.2823932,-6.5388039,4.490439833602991,,0.56,kenitra,urbain,0
+kenitra,Autre secteur,34.261,-6.5802,,,,kenitra,inconnu,1
+kenitra,Bir Rami,34.2472614,-6.6029709,2.5926055694369543,,1.76,kenitra,urbain,0
+kenitra,Bir Rami Est,34.2461009,-6.6016561,2.5762864475375813,,3.51,kenitra,urbain,0
+kenitra,Bir Rami Ouest,34.2572443,-6.6022564,2.073746342113454,,5.98,kenitra,urbain,0
+kenitra,Centre,33.9334413,-6.9402925,2.702933801007029,,3.51,temara,urbain,0
+kenitra,El Hadadda,34.261,-6.5802,,,,kenitra,inconnu,1
+kenitra,El Haddada,34.2257251,-6.5159424,7.095831174138154,,2.0,kenitra,periurbain,0
+kenitra,El Haouzia,34.2661575,-6.6160579,3.351646115387,,0.79,kenitra,urbain,0
+kenitra,Fouarate,34.2612038,-6.5364478,4.0296919151209405,,5.12,kenitra,urbain,0
+kenitra,La Ville Haute,34.2609146,-6.5902809,0.9285125354341752,,1.76,kenitra,urbain,0
+kenitra,Ouled Oujih,34.2595543,-6.6218953,3.8435701037411376,,0.56,kenitra,urbain,0
+kenitra,Quartier Nahda,33.976323,-6.8194411,5.351623212714649,,1.24,rabat,periurbain,0
+kenitra,Saknia,34.2485522,-6.5549015,2.7085812604878123,,0.56,kenitra,urbain,0
+kenitra,Val Fleuri,34.2597718,-6.597086,1.5611894580847234,,4.75,kenitra,urbain,0
+kenitra,Village,34.2890479,-6.5069937,7.424610219750034,,1.24,kenitra,periurbain,0
+kenitra,alliance,34.2538916,-6.650492,6.522095610413415,,2.29,kenitra,periurbain,0
+kenitra,kasbat al mahdia,34.261,-6.5802,,,,kenitra,inconnu,1
+kenitra,quartier golf,34.2679741,-6.6368589,5.275176222043511,,1.67,kenitra,periurbain,0
+khemisset,CGI,33.824,-6.0663,,,,khemisset,inconnu,1
+khemisset,Diour Chouhada,33.824,-6.0663,,,,khemisset,inconnu,1
+khemisset,Hay Idari,33.824,-6.0663,,,,khemisset,inconnu,1
+khemisset,Hay Saada,33.824,-6.0663,,,,khemisset,inconnu,1
+khemisset,Lot Bassatine,33.824,-6.0663,,,,khemisset,inconnu,1
+khemisset,Lot Tadart,33.824,-6.0663,,,,khemisset,inconnu,1
+khemisset,Lot Wouroud,33.824,-6.0663,,,,khemisset,inconnu,1
+khemisset,non_precise,33.830287,-6.072605,0.909372890596292,,1.76,khemisset,urbain,0
+khenifra,Khénifra,32.9357718,-5.6696504,92.07592426306144,,2.78,beni mellal,rural,0
+khenifra,non_precise,32.9357718,-5.6696504,92.07592426306144,,2.78,beni mellal,rural,0
+khouribga,Khouribga,32.8836336,-6.9089333,67.44452911863344,,0.79,settat,rural,0
+khouribga,non_precise,32.8856482,-6.908798,67.41345277243595,,1.11,settat,rural,0
+ksar el-kebir,Ksar el-Kébir,35.0102498,-5.9074601,30.40115260500968,,2.0,larache,rural,0
+ksar el-kebir,non_precise,34.9990773,-5.8998397,31.75042365677865,,2.78,larache,rural,0
+ksar sghir,Ksar Sghir,35.828553,-5.5596769,18.389167902234067,,2.78,fnideq,rural,0
+ksar sghir,non_precise,35.8006285,-5.626159,19.337761133283664,,5.0,tanger,rural,0
+laattaouia,Laattaouia,31.8585123,-7.3134907,46.55993695894311,,1.24,ait ourir,rural,0
+laattaouia,non_precise,31.8358768,-7.3133564,44.864552039248494,,1.76,ait ourir,rural,0
+laayoune,Laäyoune,27.1406185,-13.2223239,6.168926370947705,,0.0,laayoune,periurbain,0
+laayoune,non_precise,27.154512,-13.1953921,4.594463204362309,,9.94,laayoune,urbain,0
+lahraouyine,Al Bahraoyine,,,,,,inconnu,inconnu,1
+lahraouyine,Lahraouyine,33.5425305,-7.5299367,4.354338486125772,,3.93,tit mellil,urbain,0
+lalla takarkoust,Lalla Takarkoust,31.3351624,-8.1415025,3.5827934873518306,,0.0,lalla takarkoust,urbain,0
+lamharza essahel,Lamharza Essahel,,,,,,inconnu,inconnu,1
+lamharza essahel,non_precise,33.4050419,-8.1268152,23.8063130399461,,2.0,azemmour,rural,0
+larache,Larache,35.1367846,-6.1468291,6.310889582243767,,4.58,larache,periurbain,0
+larache,non_precise,35.1950923,-6.1540287,0.2593108372580052,,8.26,larache,urbain,0
+loudaya,Loudaya,31.6448217,-8.2780466,28.220526495974507,,0.79,marrakech,rural,0
+lqliaa,Lqliaa,30.29865,-9.4620176,5.194374352146073,,1.57,ait melloul,periurbain,0
+lqliaa,non_precise,30.29865,-9.4620176,5.194374352146073,,1.57,ait melloul,periurbain,0
+malloussa,Malloussa,35.7372468,-5.6330681,18.34108983810614,,17.23,tanger,rural,0
+marrakech,Afaq,31.6485126,-8.1196827,13.314117516752374,,1.11,marrakech,periurbain,0
+marrakech,Agdal,31.5927743,-7.9987925,4.4046421366733615,,1.11,marrakech,urbain,0
+marrakech,Ain Mezouar,31.6273542,-8.0377649,5.381187638205467,,2.22,marrakech,periurbain,0
+marrakech,Allal El Fassi,31.6552583,-8.0035531,3.562803932822817,,2.29,marrakech,urbain,0
+marrakech,Amelkis,31.6119434,-7.945602,3.89015846239833,,3.14,marrakech,urbain,0
+marrakech,Amerchich,31.6695899,-8.0044112,4.964742373192655,,2.36,marrakech,urbain,0
+marrakech,Annakhil,31.6509445,-7.9592152,3.1565158841942957,,1.76,marrakech,urbain,0
+marrakech,Arset El Houta,31.6303562,-7.9844258,0.3294939896377802,,0.79,marrakech,urbain,0
+marrakech,Arset Moulay Bouaazza,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Assif,31.6543389,-8.0056702,3.607974342772764,,1.24,marrakech,urbain,0
+marrakech,Assouel,31.6361031,-7.9880496,0.985249988607126,,0.56,marrakech,urbain,0
+marrakech,Autre secteur,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Av Mohammed VI,31.577302,-7.9835621,5.7924228597208725,,1.11,marrakech,periurbain,0
+marrakech,Azli,31.6234522,-8.0540472,6.953219187274665,,0.56,marrakech,periurbain,0
+marrakech,Azzouzia,31.6886233,-8.0722124,10.84651126383997,,0.56,marrakech,periurbain,0
+marrakech,Bab Atlas,31.6600915,-7.9171412,6.950710128045911,,1.57,marrakech,periurbain,0
+marrakech,Bab Aylan,31.6303241,-7.9729172,0.7816674236578878,,3.56,marrakech,urbain,0
+marrakech,Bab Lhmar,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Bouaakkaz,31.5937554,-8.0211261,5.489390293928359,,0.0,marrakech,periurbain,0
+marrakech,Boukar,31.6392997,-7.9999706,2.094143780971944,,1.24,marrakech,urbain,0
+marrakech,Boulevard Med 6,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Centre Ville,31.504358,-9.7571743,0.5096354988408874,,3.73,essaouira,urbain,0
+marrakech,Daoudiate,31.653858,-7.9938905,2.9608361558878395,,0.56,marrakech,urbain,0
+marrakech,Ennakhil (Palmeraie),31.6832664,-7.9651582,6.150406834607076,,2.0,marrakech,periurbain,0
+marrakech,Es Saada,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Essebtiyen,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Guéliz,31.6321881,-8.0108135,2.83462674115492,,0.56,marrakech,urbain,0
+marrakech,Hay Al Haouz,31.3408879,-7.9508808,4.703218267631939,,5.8,tahannaout,urbain,0
+marrakech,Hay Al Hassani,31.6329115,-8.0443968,6.016832065889613,,2.0,marrakech,periurbain,0
+marrakech,Hay Annahda,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Hay Charaf,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Hay Chouhada,31.5947618,-7.9603063,4.327728524745423,,1.24,marrakech,urbain,0
+marrakech,Hay Firdaouss,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Hay Lalla Haya,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Hay Saada 1,32.2961833,-9.2214133,1.5290818590115192,,4.04,safi,urbain,0
+marrakech,Hay Targa,31.6349018,-8.0516982,6.724266438174235,,0.56,marrakech,periurbain,0
+marrakech,Hivernage,31.6225589,-8.0083128,2.694076795031438,,2.48,marrakech,urbain,0
+marrakech,Izdihar,31.6748384,-8.0257092,6.570729555799271,,0.0,marrakech,periurbain,0
+marrakech,Iziki,31.6138507,-8.0567211,7.381702186136158,,3.14,marrakech,periurbain,0
+marrakech,Jemaa El Fna,31.6258306,-7.9889197,0.8461217681440878,,2.0,marrakech,urbain,0
+marrakech,Ksibat Nhas,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Lac Takerkoust,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Les Portes de Marrakech,31.6491388,-8.0385605,5.8696391870161015,,0.56,marrakech,periurbain,0
+marrakech,M'Hamid,31.5912101,-8.0477137,7.614471080393935,,1.57,marrakech,periurbain,0
+marrakech,Mabrouka,31.6240284,-7.9897085,1.0174040142533989,,1.76,marrakech,urbain,0
+marrakech,Majorelle,31.6414746,-8.0029077,2.45821164246774,,2.48,marrakech,urbain,0
+marrakech,Masmoudi,31.6527663,-8.0547755,7.449745387163598,,1.24,marrakech,periurbain,0
+marrakech,Massar,31.6787272,-8.0477914,8.354911608547036,,2.22,marrakech,periurbain,0
+marrakech,Massira 1,31.6343023,-8.0675149,8.215343673727421,,1.76,marrakech,periurbain,0
+marrakech,Massira 3,31.6441587,-8.065229,8.144616681678443,,1.76,marrakech,periurbain,0
+marrakech,Mhamid,31.5776902,-8.0616416,9.561355509991866,,1.67,marrakech,periurbain,0
+marrakech,Oued Ourika,31.2021403,-7.7288185,17.19519295190444,,57.28,ourika,rural,0
+marrakech,Palmeraie,31.6747627,-7.982627,5.020851067351991,,2.78,marrakech,periurbain,0
+marrakech,Riad Al Atlas,31.7439286,-8.1248075,18.618138071909325,,1.24,marrakech,rural,0
+marrakech,Riad Zitoun,31.6213457,-7.9843265,0.954565622660166,,0.79,marrakech,urbain,0
+marrakech,Rmila,31.728185,-7.9616311,11.096942162352429,,1.57,marrakech,periurbain,0
+marrakech,Rouidat,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Route Amizmiz,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Route Casablanca,31.6518311,-8.0197459,4.42381373969088,,3.73,marrakech,urbain,0
+marrakech,Route d'Agadir - Essaouira,31.5016756,-9.7587161,0.760332655981381,,2.29,essaouira,urbain,0
+marrakech,Route d'Amezmiz,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Route d'Ourika,31.3770011,-7.8055862,3.668563262690374,,2.78,ourika,urbain,0
+marrakech,Route de Casablanca,31.6548375,-8.0187091,4.54095079987246,,4.48,marrakech,urbain,0
+marrakech,Route de Fez,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Route de Fès,31.6483761,-7.960918,2.8365310760577827,,2.0,marrakech,urbain,0
+marrakech,Route de Lalla Takerkoust,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Route de Ouarzazate,31.6323586,-7.9159739,6.1866175075601,,0.56,marrakech,periurbain,0
+marrakech,Route de Safi,31.6222094,-7.9706495,1.2792715668188344,,1.76,marrakech,urbain,0
+marrakech,Route de Sidi A. Ghiat,31.5184102,-7.8504161,17.481950134217396,,1.57,marrakech,rural,0
+marrakech,Route de Tahanaout,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Route de Tahanaoute,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Route de Tamansourt,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Route de l'Ourika,31.5779254,-7.9820599,5.719311869162452,,0.79,marrakech,periurbain,0
+marrakech,Samlalia,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,Sanaoubar,31.6686216,-8.0280919,6.2196278867023,,0.56,marrakech,periurbain,0
+marrakech,Semlalia,31.6446256,-8.0132807,3.4831304741619857,,1.24,marrakech,urbain,0
+marrakech,Sidi Abdellah Ghiat,31.5106075,-7.8332957,16.999080742484185,,1.76,ait ourir,rural,0
+marrakech,Sidi Bou Amar,31.6337782,-7.9929045,1.2162064957734886,,0.56,marrakech,urbain,0
+marrakech,Sidi Ghanem,31.684715,-8.0616679,9.791423721437685,,4.48,marrakech,periurbain,0
+marrakech,Sidi Youssef,31.6090052,-7.9679007,2.594713070528086,,3.14,marrakech,urbain,0
+marrakech,Socoma,31.6192533,-8.064403,7.984729140819747,,1.24,marrakech,periurbain,0
+marrakech,Sofia,31.6238798,-7.9879842,0.902729714944684,,1.57,marrakech,urbain,0
+marrakech,Targa,31.6443637,-8.0421632,6.022565246503064,,0.0,marrakech,periurbain,0
+marrakech,Victor Hugo,31.6414423,-8.0233207,4.218483950915116,,0.56,marrakech,urbain,0
+marrakech,Zaouia Sidi Ghalem,31.6295,-7.9811,,,,marrakech,inconnu,1
+marrakech,non_precise,31.6258257,-7.9891608,0.8665027241905258,,2.29,marrakech,urbain,0
+martil,Martil,35.6166256,-5.2778017,8.276782169722141,,2.99,tetouan,periurbain,0
+martil,non_precise,35.617441,-5.274154,8.617311032167287,,1.57,tetouan,periurbain,0
+massa,Massa,29.98,-9.636,41.47911444470009,,1.67,ait melloul,rural,0
+mdiq,M'Diq,,,,,,inconnu,inconnu,1
+mdiq,non_precise,35.6995671,-5.3294643,12.64019311956184,,2.78,tetouan,periurbain,0
+mechra bel ksiri,non_precise,34.573416,-5.956615,66.9878087849115,,1.57,kenitra,rural,0
+mediouna,Médiouna,33.4579747,-7.516905,0.8846997373486858,,0.56,mediouna,urbain,0
+mediouna,non_precise,35.7718665,-5.9089654,6.916563130430276,,9.31,tanger,periurbain,0
+meknes,Al bassatine,33.8858047,-5.4991275,4.537165323331291,,1.24,meknes,urbain,0
+meknes,Ancienne medina,33.8973751,-5.5656767,1.7533079148445327,,2.0,meknes,urbain,0
+meknes,Autre secteur,33.8935,-5.5473,,,,meknes,inconnu,1
+meknes,Bab lekhmiss,33.8935,-5.5473,,,,meknes,inconnu,1
+meknes,Bele Vue,33.8935,-5.5473,,,,meknes,inconnu,1
+meknes,Bourj Moulay Omar,33.8935,-5.5473,,,,meknes,inconnu,1
+meknes,Centre,33.8841173,-5.5767721,2.9182056409841906,,2.0,meknes,urbain,0
+meknes,El Bassatine,33.8913327,-5.5072536,3.712127917463369,,2.29,meknes,urbain,0
+meknes,Hamria,33.8904034,-5.5778999,2.851303123993402,,2.83,meknes,urbain,0
+meknes,Hay ez zaitoune,33.8935,-5.5473,,,,meknes,inconnu,1
+meknes,Marjane,33.8658205,-5.5849201,4.64107068979492,,4.01,meknes,urbain,0
+meknes,Marjane 2,33.8658205,-5.5849201,4.64107068979492,,4.01,meknes,urbain,0
+meknes,Riad Toulal,33.8960002,-5.5985156,4.745480005549836,,2.78,meknes,urbain,0
+meknes,Sidi Bouzekri,33.8588975,-5.5329894,4.0600603674712366,,1.11,meknes,urbain,0
+meknes,Toulal,33.8934365,-5.5967421,4.573397392649731,,0.56,meknes,urbain,0
+meknes,Ville Nouvelle,33.8249229,-4.8400301,26.45383015491169,,12.23,fes,rural,0
+meknes,Wislane,34.0424832,-5.0018799,2.759362490215023,,2.78,fes,urbain,0
+meknes,non_precise,33.8984131,-5.5321582,1.5028625953929535,,3.56,meknes,urbain,0
+merzouga,non_precise,31.0999166,-4.0140878,260.4380958011528,,2.22,beni mellal,rural,0
+midelt,Midelt,32.6706583,-4.740776,151.49846113767757,,9.44,fes,rural,0
+midelt,non_precise,32.680347,-4.739897,150.45197386317733,,12.13,fes,rural,0
+mirleft,Mirleft,29.5793463,-10.0337203,98.40659715383248,,2.29,ait melloul,rural,0
+mirleft,non_precise,29.579707,-10.031733,98.27170116601236,,3.93,ait melloul,rural,0
+mohammedia,Autre secteur,33.6866,-7.383,,,,mohammedia,inconnu,1
+mohammedia,Centre Ville,33.6866,-7.383,,,,mohammedia,inconnu,1
+mohammedia,Hay Al Horria,33.6866,-7.383,,,,mohammedia,inconnu,1
+mohammedia,Hay Salam,33.6866,-7.383,,,,mohammedia,inconnu,1
+mohammedia,La Siesta,33.7155202,-7.3482556,4.545854981167145,,3.73,mohammedia,urbain,0
+mohammedia,Mannesmann,33.7107794,-7.3679761,3.0220322671731337,,3.33,mohammedia,urbain,0
+mohammedia,Monica,33.7127134,-7.3567396,3.783696352381892,,0.0,mohammedia,urbain,0
+mohammedia,Quartier Du Soleil,33.707119,-7.3575802,3.2762526420699407,,3.56,mohammedia,urbain,0
+mohammedia,Rachidia,33.6863024,-7.3816424,0.1301364251251549,,0.79,mohammedia,urbain,0
+mohammedia,Riad 1,33.6866,-7.383,,,,mohammedia,inconnu,1
+mohammedia,Route de rabat,33.6280949,-7.4784721,8.101113188226783,,2.0,tit mellil,periurbain,0
+mohammedia,Wafa,33.7004178,-7.3965669,1.9827137937029868,,2.36,mohammedia,urbain,0
+mohammedia,Zone industrielle,33.6611851,-7.4108316,3.822033408246444,,4.48,mohammedia,urbain,0
+moulay abdallah,Moulay Abdallah,33.1977386,-8.5892651,9.07056533795463,,7.24,el jadida,periurbain,0
+moulay bousselham,Moulay Bousselham,34.8634067,-6.2207964,37.06674710974626,,1.11,larache,rural,0
+moulay bousselham,non_precise,34.878009,-6.294076,37.17753149071897,,8.91,larache,rural,0
+moulay brahim,Moulay Brahim,31.2858455,-7.9654578,10.90497375336002,,8.62,tahannaout,periurbain,0
+nador,Aarid,35.1681,-2.9287,,,,nador,inconnu,1
+nador,Al aroui,34.9876945,-3.0366815,22.306201528308705,,0.0,nador,rural,0
+nador,Autre secteur,35.1681,-2.9287,,,,nador,inconnu,1
+nador,Barakia,35.1681,-2.9287,,,,nador,inconnu,1
+nador,Bouchouaf,35.1595252,-2.934147,1.0729750672552854,,0.79,nador,urbain,0
+nador,Centre Ville,35.1681,-2.9287,,,,nador,inconnu,1
+nador,Ouled boutaib,35.1681,-2.9287,,,,nador,inconnu,1
+nador,non_precise,35.1736389,-2.9368384,0.962953645714908,,1.24,nador,urbain,0
+nkhila,non_precise,31.6367026,-8.0235816,4.108490234839516,,0.56,marrakech,urbain,0
+nouaceur,Nouaceur,33.3758907,-7.6206668,3.6236753034705167,,1.24,nouaceur,urbain,0
+nouaceur,non_precise,33.3678533,-7.5681451,1.416165807987214,,0.56,nouaceur,urbain,0
+oualidia,Oualidia,32.73267,-9.0384027,0.4833708695596281,,9.43,oualidia,urbain,0
+oualidia,non_precise,32.7314358,-9.0340271,0.2176835082752266,,1.24,oualidia,urbain,0
+ouarzazate,Ouarzazate,30.920193,-6.910923,2.8962831087649894,,5.56,ouarzazate,urbain,0
+ouarzazate,non_precise,30.920193,-6.910923,2.8962831087649894,,5.56,ouarzazate,urbain,0
+ouazzane,Ouazzane,34.7978847,-5.5819262,50.37916850743554,,6.69,chefchaouen,rural,0
+ouazzane,Oumazza,,,,,,inconnu,inconnu,1
+ouazzane,non_precise,34.7978847,-5.5819262,50.37916850743554,,6.69,chefchaouen,rural,0
+oued laou,Oued Laou,35.4508425,-5.0920321,28.93016869754448,,0.56,tetouan,rural,0
+oued laou,non_precise,35.450492,-5.093029,28.874205440094816,,1.67,tetouan,rural,0
+ouirgane,Ouirgane,31.17766,-8.073286,17.389434102942374,,17.86,amizmiz,rural,0
+oujda,Agdal,34.6754794,-1.857572,4.722300965719335,,0.0,oujda,urbain,0
+oujda,Andalous,34.6598343,-1.8866257,3.127247971123288,,2.29,oujda,urbain,0
+oujda,Autre secteur,34.6814,-1.9086,,,,oujda,inconnu,1
+oujda,Bd Allal el fassi,34.6814,-1.9086,,,,oujda,inconnu,1
+oujda,Boustane,34.6973399,-1.8855601,2.7539003852596964,,3.51,oujda,urbain,0
+oujda,CGI,34.7182515,-1.9238896,4.32147046521782,,3.38,oujda,urbain,0
+oujda,Centre Ville,34.680741,-1.9176354,0.8312337165458776,,4.23,oujda,urbain,0
+oujda,Centre ville,34.680741,-1.9176354,0.8312337165458776,,4.23,oujda,urbain,0
+oujda,El Qods,34.6581521,-1.8986582,2.7352332109622157,,3.51,oujda,urbain,0
+oujda,Hay Ennasr,34.7112994,-1.8916126,3.663921076550346,,2.0,oujda,urbain,0
+oujda,Hay Lazaret,34.6838082,-1.8780426,2.8129724203979585,,2.78,oujda,urbain,0
+oujda,Hay fath,34.6927712,-1.8765835,3.193513910527884,,4.44,oujda,urbain,0
+oujda,Hay massira,34.6682164,-1.908316,1.462749410230778,,2.22,oujda,urbain,0
+oujda,Hay salam,34.6809672,-1.886455,2.0299540603044006,,2.36,oujda,urbain,0
+oujda,Hay zitoune,34.6738279,-1.8866757,2.1777715419558628,,1.57,oujda,urbain,0
+oujda,Iris,34.6593936,-1.9168944,2.556894667501021,,4.58,oujda,urbain,0
+oujda,Jawhara,34.6690093,-1.9321003,2.5549976308695017,,1.11,oujda,urbain,0
+oujda,Lazaret,34.6838082,-1.8780426,2.8129724203979585,,2.78,oujda,urbain,0
+oujda,Najd,34.6581898,-1.8723508,4.203301929716762,,2.78,oujda,urbain,0
+oujda,Riad isli,34.6814,-1.9086,,,,oujda,inconnu,1
+oujda,Route Jerada,34.6599894,-1.9506922,4.530393821475918,,2.0,oujda,urbain,0
+oujda,Route Tayret,34.6814,-1.9086,,,,oujda,inconnu,1
+oujda,Sidi Yahya,34.6650293,-1.8638028,4.489372276225618,,1.24,oujda,urbain,0
+oukaimden,Oukaimden,,,,,,inconnu,inconnu,1
+ouled hassoune,Oulad Hassoune,,,,,,inconnu,inconnu,1
+ouled saleh,Oulad Salah,32.308718,-6.902587,52.14698233947621,,0.79,beni mellal,rural,0
+ouled saleh,non_precise,33.4275887,-7.6501927,2.492121382581664,,2.48,bouskoura,urbain,0
+ourika,Ourika,31.3753011,-7.7994154,3.196934360416575,,2.36,ourika,urbain,0
+ourika,non_precise,31.3780274,-7.8048323,3.722039003343628,,21.23,ourika,urbain,0
+rabat,Agdal,33.9983119,-6.8542908,2.7662209848595225,,3.51,rabat,urbain,0
+rabat,Al Irfane,33.9816535,-6.8646296,4.845394069588487,,0.56,rabat,urbain,0
+rabat,Al Kamra,34.0209,-6.8416,,,,rabat,inconnu,1
+rabat,Autre secteur,34.0209,-6.8416,,,,rabat,inconnu,1
+rabat,Aviation,33.9918378,-6.8227657,3.663207502452205,,2.0,rabat,urbain,0
+rabat,Aviation - Mabella,33.981449,-6.8289995,4.528184358252451,,2.36,rabat,urbain,0
+rabat,Diour Jamaa,34.0171407,-6.8477306,0.7032203520505643,,4.04,rabat,urbain,0
+rabat,Guich Oudaya,33.9394209,-6.8862954,2.7798045134952,,0.56,temara,urbain,0
+rabat,Hassan,34.0182282,-6.8307603,1.0441360674364424,,4.78,rabat,urbain,0
+rabat,Hassan - Centre Ville,34.0209,-6.8416,,,,rabat,inconnu,1
+rabat,Haut Agdal,33.9931706,-6.857981,3.427900587228544,,5.5,rabat,urbain,0
+rabat,Hay Nahda,33.9779476,-6.8161983,5.310984515297759,,0.79,rabat,periurbain,0
+rabat,Hay Riad,33.9641567,-6.8829417,4.95758120454509,,1.24,temara,urbain,0
+rabat,Hay el Fath,33.8334274,-7.0547693,2.706966818951809,,4.48,skhirat,urbain,0
+rabat,Les Ambassadeurs,33.9600404,-6.8192378,7.059795216240336,,2.29,rabat,periurbain,0
+rabat,Massira,33.9722609,-6.8887293,5.499722441253326,,4.71,temara,periurbain,0
+rabat,Médina,34.025912,-6.8367722,0.7126678429018384,,1.24,rabat,urbain,0
+rabat,Médina de Rabat,34.0165254,-6.8337107,0.875472178352153,,11.68,rabat,urbain,0
+rabat,Quartier Administratif,34.013428,-6.8263102,1.6375022613540944,,2.48,rabat,urbain,0
+rabat,Quartier Des Ambassades,34.0209,-6.8416,,,,rabat,inconnu,1
+rabat,Riyad,33.951829,-6.884073,3.8119699678503287,,1.11,temara,urbain,0
+rabat,Riyad Extension,34.0209,-6.8416,,,,rabat,inconnu,1
+rabat,Souissi,33.9688418,-6.8348164,5.808327612533489,,1.24,rabat,periurbain,0
+rabat,Yacoub El Mansour,33.9738778,-6.8926131,5.537403659567128,,4.71,temara,periurbain,0
+rabat,Zone Industrielle,33.9902383,-6.8062624,4.714221228003432,,4.58,rabat,urbain,0
+rabat,non_precise,34.0218454,-6.8408929,0.1235403340722408,,1.24,rabat,urbain,0
+saada,Saada,31.6302638,-8.1089297,12.127594485653908,,0.79,marrakech,periurbain,0
+safi,Autre secteur,32.2994,-9.2372,,,,safi,inconnu,1
+safi,Biyada,32.3047623,-9.2350339,0.628658896241546,,7.86,safi,urbain,0
+safi,Bled Eljed,32.2994,-9.2372,,,,safi,inconnu,1
+safi,Chenguite,32.2994,-9.2372,,,,safi,inconnu,1
+safi,El Massira,31.5159833,-9.7648725,0.9741157540187518,,4.48,essaouira,urbain,0
+safi,El Matar,32.2686197,-9.2401931,3.424908060324317,,1.24,safi,urbain,0
+safi,El Matar (Cité Aviation),32.2994,-9.2372,,,,safi,inconnu,1
+safi,El majd,32.3098464,-9.2323172,1.2463611547816058,,3.93,safi,urbain,0
+safi,Hay Anas,32.2823611,-9.2372705,1.889487877625764,,1.67,safi,urbain,0
+safi,Jawhara,31.6555163,-8.017901,4.528538116144,,6.21,marrakech,urbain,0
+safi,Jerifat,32.2994,-9.2372,,,,safi,inconnu,1
+safi,Karyat ech-chams,32.2994,-9.2372,,,,safi,inconnu,1
+safi,Kawki,32.2994,-9.2372,,,,safi,inconnu,1
+safi,Plateau,32.2938486,-9.2294047,0.958149931459658,,1.24,safi,urbain,0
+safi,Safi 1,32.2886467,-9.2294546,1.3979196899983692,,2.0,safi,urbain,0
+safi,Saâida 1 et 2,32.2994,-9.2372,,,,safi,inconnu,1
+safi,Sidi Bouzid,32.3219157,-9.2551614,3.015825671722695,,11.12,safi,urbain,0
+safi,Ville Nouvelle,31.5106032,-9.7579112,0.2777769012991926,,0.56,essaouira,urbain,0
+safi,Ville nouvelle,31.5106032,-9.7579112,0.2777769012991926,,0.56,essaouira,urbain,0
+safi,Wad El Bacha,32.3091149,-9.235227,1.093213763318289,,2.48,safi,urbain,0
+saidia,Saïdia,35.0822208,-2.2245756,53.02517427315594,,1.11,oujda,rural,0
+sale,Abouab Sala,33.9267824,-6.9291602,1.5682348815116016,,7.56,temara,urbain,0
+sale,Bettana,34.0313433,-6.8108383,2.668734110136951,,3.24,sale,urbain,0
+sale,Bled El Gharbi,34.0531,-6.7985,,,,sale,inconnu,1
+sale,Cité Militaire,34.0531,-6.7985,,,,sale,inconnu,1
+sale,El Qods,34.2235141,-5.7143553,39.72255971831711,,2.29,meknes,rural,0
+sale,Ghrablia,34.0531,-6.7985,,,,sale,inconnu,1
+sale,Hay Chmaou,34.0665274,-6.8007033,1.5032393054851354,,1.24,sale,urbain,0
+sale,Hay Inbiat,34.0581039,-6.7779803,1.974108494878871,,4.34,sale,urbain,0
+sale,Pépinière,33.9470544,-6.8592044,5.394766324348447,,4.97,temara,periurbain,0
+sale,Said Hajji,34.0745936,-6.7933421,2.431229390582601,,2.0,sale,urbain,0
+sale,Sakani,34.0531,-6.7985,,,,sale,inconnu,1
+sale,Sala El Jadida,33.9998595,-6.7409213,7.946973148860215,,3.56,sale,periurbain,0
+sale,Sala el Jadida,33.9998595,-6.7409213,7.946973148860215,,3.56,sale,periurbain,0
+sale,Sidi Abdellah,34.0778754,-6.7676225,3.959465334047197,,1.57,sale,urbain,0
+sale,Sidi Moussa,34.0496167,-6.8168297,1.7359119311598863,,2.29,sale,urbain,0
+sale,Tabriquet,34.0554847,-6.7887259,0.9403732811140404,,1.76,sale,urbain,0
+sale,Technopolis,33.9906417,-6.7194086,10.067790687324798,,2.99,sale,periurbain,0
+sale,Zone Industrielle Saniat Sbihi,34.0531,-6.7985,,,,sale,inconnu,1
+sale,non_precise,34.044889,-6.814017,1.6977047770768592,,2.0,sale,urbain,0
+sefrou,Sefrou,33.824898,-4.833336,26.823731858878173,,4.58,fes,rural,0
+settat,Alouane,33.009776,-7.605038,1.4541874434383115,,9.89,settat,urbain,0
+settat,Centre Ville,33.5906153,-7.6139096,2.963733152312262,,5.12,casablanca,urbain,0
+settat,Facultés (quartier des facultes),33.001,-7.6166,,,,settat,inconnu,1
+settat,Hay Al Kamal,33.0040261,-7.637797,2.009100599092678,,0.56,settat,urbain,0
+settat,Hay Mabrouka,32.9974165,-7.6152106,0.4180995346972006,,7.72,settat,urbain,0
+settat,Hay salam,32.9991058,-7.6335427,1.5972241960189169,,1.76,settat,urbain,0
+settat,Sidi Abdelkarim,32.9978257,-7.6064292,1.013600362766877,,8.33,settat,urbain,0
+settat,Smaâla,32.9987691,-7.6214313,0.5148478365018754,,3.93,settat,urbain,0
+settat,Tanmiya,33.001,-7.6166,,,,settat,inconnu,1
+settat,non_precise,33.002397,-7.619867,0.3423682867412762,,4.44,settat,urbain,0
+sidi abdallah ghiat,Sidi Abdallah Ghiat,31.5183282,-7.8494843,17.55121708242331,,0.56,marrakech,rural,0
+sidi aissa ben slimane,non_precise,31.9053254,-7.2145806,56.968611946546936,,0.79,ait ourir,rural,0
+sidi bennour,Sidi Bennour,32.6503336,-8.4249237,45.869525060359486,,2.29,youssoufia,rural,0
+sidi bennour,non_precise,32.6507792,-8.4242087,45.932221465766894,,0.0,youssoufia,rural,0
+sidi bibi,Sidi Bibi,30.2396299,-9.5250177,10.819989838081078,,0.56,ait melloul,periurbain,0
+sidi bibi,Sidi Taibi,,,,,,inconnu,inconnu,1
+sidi bibi,non_precise,30.237084,-9.526828,11.136977397154132,,0.79,ait melloul,periurbain,0
+sidi bouknadel,Sidi Bouknadel,34.1201849,-6.7370938,9.35365117585692,,9.46,sale,periurbain,0
+sidi bouknadel,non_precise,34.123948,-6.733029,9.913047962346685,,6.96,sale,periurbain,0
+sidi el aidi,Sidi El Aidi,33.1272171,-7.6263358,14.027677677198346,,0.0,settat,periurbain,0
+sidi el aidi,non_precise,33.1225681,-7.6242148,13.501318918120532,,0.56,settat,periurbain,0
+sidi hajjaj,non_precise,32.889705,-7.2501726,36.42021400453941,,1.76,settat,rural,0
+sidi hajjaj oued hassar,Sidi Hajjaj Oued Hassar,33.5396554,-7.4135671,6.911200497470536,,1.24,tit mellil,periurbain,0
+sidi hajjaj oued hassar,non_precise,33.5385332,-7.4189473,6.463506182575368,,1.24,tit mellil,periurbain,0
+sidi ifni,Sidi Ifni,29.3882958,-10.1715817,123.4494058532342,,4.23,ait melloul,rural,0
+sidi ifni,non_precise,29.3791253,-10.1715632,124.31453336518976,,8.98,ait melloul,rural,0
+sidi kacem,Sidi Kacem,34.2309805,-5.7188349,40.64614884724002,,0.56,meknes,rural,0
+sidi kacem,non_precise,34.226412,-5.711434,39.91573002133144,,4.23,meknes,rural,0
+sidi moussa ben ali,Sidi Moussa Ben Ali,33.559081,-7.3820408,9.625790771249935,,4.01,tit mellil,periurbain,0
+sidi moussa el majdoub,Sidi Moussa El Majdoub,33.6055743,-7.3854836,8.990000081468445,,8.68,mohammedia,periurbain,0
+sidi othmane,Sidi Bou Othmane,31.901685,-7.941499,30.41287781487141,,3.24,marrakech,rural,0
+sidi othmane,non_precise,33.5570072,-7.5603844,3.262836459504545,,5.47,casablanca,urbain,0
+sidi rahal,Sidi Rahal,33.4406279,-7.9655641,10.776977265781248,,1.11,had soualem,periurbain,0
+sidi rahal,Sidi Rahhal,32.7766189,-7.7724921,28.84458957246661,,0.0,settat,rural,0
+sidi rahal,non_precise,32.8479833,-7.9346203,34.24563355290662,,3.38,settat,rural,0
+sidi rahal chatai,Sidi Rahal Chatai,33.471596,-7.956963,10.813808399597104,,5.03,had soualem,periurbain,0
+sidi slimane,Sidi Slimane,34.2695549,-5.9044841,51.63145587909984,,1.67,khemisset,rural,0
+sidi slimane,non_precise,34.259878,-5.927253,50.024723482523,,2.0,khemisset,rural,0
+sidi yahya,Sidi Yahya,36.7383296,3.043529,502.8028773261707,,9.46,oujda,rural,0
+sidi yahya,Sidi Yahya Zaer,33.8262331,-6.9039822,11.169710172463615,,5.8,temara,periurbain,0
+sidi yahya,non_precise,35.04276,-3.646297,66.88526352109953,,50.45,nador,rural,0
+sidi yahya el gharb,non_precise,34.3078687,-6.3039061,25.96576689278705,,0.56,kenitra,rural,0
+skhirat,Ain Errouz,33.85,-7.0333,,,,skhirat,inconnu,1
+skhirat,Ain el Hayat,33.85,-7.0333,,,,skhirat,inconnu,1
+skhirat,Al fath,33.9000669,-6.9340574,3.579511409090664,,5.47,temara,urbain,0
+skhirat,Autre secteur,33.85,-7.0333,,,,skhirat,inconnu,1
+skhirat,Belkhir,33.85,-7.0333,,,,skhirat,inconnu,1
+skhirat,Imarat,33.85,-7.0333,,,,skhirat,inconnu,1
+skhirat,Kasbah,33.8880039,-7.0128085,4.622160987902101,,1.67,skhirat,urbain,0
+skhirat,Plage rose marae,33.85,-7.0333,,,,skhirat,inconnu,1
+skhirat,Plage rose marée,33.8885563,-7.0153806,4.586815083529977,,0.0,skhirat,urbain,0
+souihla,Souihla,31.6309505,-8.1645994,17.409402563166037,,0.79,marrakech,rural,0
+souk el arbaa,non_precise,35.107098,-2.746927,17.895007630273543,,1.57,nador,rural,0
+souk sebt ouled nemma,Souk Sebt Ouled Nemma,32.2949053,-6.6987178,33.19133806541563,,2.78,beni mellal,rural,0
+souk sebt ouled nemma,non_precise,32.2921711,-6.5935279,23.49084893380398,,0.79,beni mellal,rural,0
+taghazout,Taghazout,30.544722,-9.709128,0.2238021606437362,,19.16,taghazout,urbain,0
+taghazout,Taghzout,30.5458,-9.7111,,,,taghazout,inconnu,1
+taghazout,non_precise,30.5846695,-9.6784988,5.324528352851098,,7.07,taghazout,periurbain,0
+tahannaout,Tahannaout,31.3582727,-7.9436293,2.840336432187215,,2.48,tahannaout,urbain,0
+tahannaout,non_precise,31.3672735,-7.9447676,1.8453499751834572,,5.12,tahannaout,urbain,0
+talmest,non_precise,35.045326,-4.66893,55.91924324960191,,19.83,chefchaouen,rural,0
+tamaris,non_precise,34.2494415,-6.6808775,9.361378125374058,,7.78,kenitra,periurbain,0
+tamazouzte,Tamazouzte,,,,,,inconnu,inconnu,1
+tamazouzte,non_precise,31.4464804,-7.7672473,10.805785921871488,,3.24,ourika,periurbain,0
+tamellalt,Tamallalt,,,,,,inconnu,inconnu,1
+tamensourt,non_precise,31.7193977,-8.2350112,26.059045278251503,,1.57,marrakech,rural,0
+tameslohte,Tameslohte,,,,,,inconnu,inconnu,1
+tameslohte,non_precise,,,,,,inconnu,inconnu,1
+tamri,Tamri,30.7000937,-9.8254895,20.319481056343783,,2.0,taghazout,rural,0
+tan-tan,Tan Tan,28.4347456,-11.0886496,250.66198408330467,,1.11,laayoune,rural,0
+tanger,Achakar,35.7772094,-5.9299426,8.895499135324453,,0.0,tanger,periurbain,0
+tanger,Aharrarine,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Ahlane,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Al Amal,35.7549491,-5.8595931,2.369057610530532,,19.25,tanger,urbain,0
+tanger,Al Mandar Al Jamil,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Aouama Gharbia,35.7261824,-5.8038898,4.591729830274527,,6.71,tanger,urbain,0
+tanger,Autre secteur,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Azib Haj Kaddour,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Bella Vista,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Beni Makada Lakdima,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Beni Touzine,35.739823,-5.846676,2.465983724832109,,4.75,tanger,urbain,0
+tanger,Boukhalef,35.7337667,-5.8831334,5.282327104197332,,1.11,tanger,periurbain,0
+tanger,Branes 2,35.7470171,-5.8673859,3.3220426852157736,,16.81,tanger,urbain,0
+tanger,Castilla,35.7674075,-5.8147553,1.94899162605252,,5.27,tanger,urbain,0
+tanger,Centre,34.998,-4.891,38.90577114389748,,12.34,chefchaouen,rural,0
+tanger,Centre ville,35.196734,-6.1521045,0.5108278327229359,,1.76,larache,urbain,0
+tanger,Charf,35.7718355,-5.7932623,3.9299343760340193,,2.0,tanger,urbain,0
+tanger,De La Plage,35.7830026,-5.8105044,3.3636213548971328,,9.84,tanger,urbain,0
+tanger,Drissia,35.754,-5.8,3.134921769787149,,3.33,tanger,urbain,0
+tanger,Du Golf,35.775918,-5.8548297,2.620358436763184,,5.8,tanger,urbain,0
+tanger,El Mers 2,35.655743,-5.7237723,15.232642223051007,,43.64,tanger,rural,0
+tanger,El Mrabet,35.4143684,-5.3844659,19.46559964753446,,12.34,tetouan,rural,0
+tanger,El Oued,34.9065108,-3.8907366,92.45500036663113,,39.92,nador,rural,0
+tanger,Ennasr,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Gourziana,35.742325,-5.8127852,2.7043057884788886,,8.89,tanger,urbain,0
+tanger,Haddad,35.7384367,-5.8050053,3.5127668554780147,,6.5,tanger,urbain,0
+tanger,Hay Hassani,35.7462879,-5.8498403,2.049756984118434,,2.0,tanger,urbain,0
+tanger,Iberie,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Jbel Kbir,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Jirrari,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,M'nar,35.8165259,-5.7476463,10.048893180677297,,7.03,tanger,periurbain,0
+tanger,Malabata,35.7735159,-5.7905272,4.227609319163494,,1.67,tanger,urbain,0
+tanger,Manar,35.8110041,-5.7481436,9.638811983410765,,24.83,tanger,periurbain,0
+tanger,Marchan,35.7873434,-5.8189344,3.376366505703281,,9.94,tanger,urbain,0
+tanger,Marjane,35.7460341,-5.8427806,1.692046232800983,,3.33,tanger,urbain,0
+tanger,Mediouna,35.7718665,-5.9089654,6.916563130430276,,9.31,tanger,periurbain,0
+tanger,Mesnana,35.7564316,-5.8583,2.2238673973239798,,23.99,tanger,urbain,0
+tanger,Mghayer,35.7508484,-5.8897233,5.130308304020953,,7.9,tanger,periurbain,0
+tanger,Mghogha,35.7487231,-5.7794545,5.076092203302442,,18.03,tanger,periurbain,0
+tanger,Mister Khouch,35.7738241,-5.8327767,1.5931710595020188,,7.07,tanger,urbain,0
+tanger,Moujahidine,35.7712561,-5.8442361,1.5994601346467043,,10.91,tanger,urbain,0
+tanger,Nzaha,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Port Tanger ville,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Rmilat,35.6819137,-5.5205337,17.639187676705266,,10.54,tetouan,rural,0
+tanger,Route Nationale Assilah (N1),35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Sania,35.7787383,-5.7551633,7.441586002103373,,9.49,tanger,periurbain,0
+tanger,Souani,35.7700104,-5.8236111,1.4975262146582784,,2.0,tanger,urbain,0
+tanger,Star Hill,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,Tanger City Center,35.7723135,-5.7831992,4.808853151956008,,3.73,tanger,urbain,0
+tanger,Tanja Balia,35.7643529,-5.7599345,6.719640450002286,,7.56,tanger,periurbain,0
+tanger,Val Fleuri,35.769499,-5.8358982,1.122636563157685,,7.9,tanger,urbain,0
+tanger,Zemmouri,35.7358704,-5.8739598,4.465142896544908,,3.56,tanger,urbain,0
+tanger,Ziaten,35.7453537,-5.8611534,2.9146137012874984,,3.33,tanger,urbain,0
+tanger,Ziatene,35.741594,-5.876068,4.29238305045116,,19.29,tanger,urbain,0
+tanger,Zone Industrielle Mghogha,35.7418519,-5.7818354,5.108314348571258,,1.24,tanger,periurbain,0
+tanger,la Nouvelle Ville Ibn Battouta,35.7595,-5.834,,,,tanger,inconnu,1
+tanger,manar,35.8110041,-5.7481436,9.638811983410765,,24.83,tanger,periurbain,0
+tanger,non_precise,35.7694908,-5.8044679,2.891543851490257,,2.36,tanger,urbain,0
+tanger,nouinouich,35.7942857,-5.7251807,10.569055262613066,,0.56,tanger,periurbain,0
+taourirt,Taourirt,34.4086931,-2.8982733,84.29211377587464,,1.11,nador,rural,0
+tassoultante,Tassoultante,,,,,,inconnu,inconnu,1
+tata,non_precise,29.746392,-7.9696051,161.09622648828173,,2.48,ait melloul,rural,0
+taza,Taza,34.2333287,-4.0072669,95.33488059838751,,6.21,fes,rural,0
+taza,non_precise,34.230155,-4.010104,94.99541242574634,,11.93,fes,rural,0
+temara,Abbadi,33.9267,-6.9122,,,,temara,inconnu,1
+temara,Ain Atig,33.9267,-6.9122,,,,temara,inconnu,1
+temara,Al Moustakbal,33.9267,-6.9122,,,,temara,inconnu,1
+temara,Andalousse,33.9267,-6.9122,,,,temara,inconnu,1
+temara,Autre secteur,33.9267,-6.9122,,,,temara,inconnu,1
+temara,Centre Ville,33.9267,-6.9122,,,,temara,inconnu,1
+temara,Comatrav,33.9267,-6.9122,,,,temara,inconnu,1
+temara,Harhoura,33.914435,-6.9702597,5.538505567407807,,6.29,temara,periurbain,0
+temara,Khalota,33.9267,-6.9122,,,,temara,inconnu,1
+temara,Madwaz,33.9267,-6.9122,,,,temara,inconnu,1
+temara,Massira 1,33.9265542,-6.8999464,1.1331340214910195,,2.22,temara,urbain,0
+temara,Massira 2,33.9265542,-6.8999464,1.1331340214910195,,2.22,temara,urbain,0
+temara,Nemsia,33.9267,-6.9122,,,,temara,inconnu,1
+temara,Oued Eddahab,33.9267,-6.9122,,,,temara,inconnu,1
+temara,Skikina,33.9107361,-6.9322297,2.562446441700424,,4.01,temara,urbain,0
+temara,Temara,33.9174789,-6.9307933,2.0005389085220053,,2.29,temara,urbain,0
+temara,Temara Plage,33.8655988,-7.0121832,2.610022270818185,,1.24,skhirat,urbain,0
+temara,Val d'or,33.9006456,-6.9884357,6.984766213365949,,1.24,skhirat,periurbain,0
+temara,Wifak,33.919,-6.935,2.2747083367529912,,8.33,temara,urbain,0
+temsia,Temsia,30.3652567,-9.4150466,8.616468353233081,,2.83,ait melloul,periurbain,0
+temsia,non_precise,30.363795,-9.417027,8.377539833656959,,0.56,ait melloul,periurbain,0
+tetouan,Aeroport,35.5938571,-5.3219498,3.7248156043626808,,0.56,tetouan,urbain,0
+tetouan,Al Mallalienne,35.611775,-5.3355004,3.5315499118409583,,8.2,tetouan,urbain,0
+tetouan,Autre secteur,35.5889,-5.3626,,,,tetouan,inconnu,1
+tetouan,Bled,35.1687988,-5.2629296,0.0610737886979801,,11.45,chefchaouen,urbain,0
+tetouan,Boujdade,35.5889,-5.3626,,,,tetouan,inconnu,1
+tetouan,Centre ville,35.196734,-6.1521045,0.5108278327229359,,1.76,larache,urbain,0
+tetouan,Ennakata,35.5889,-5.3626,,,,tetouan,inconnu,1
+tetouan,Inara,35.5790837,-5.3344173,2.7768385757775333,,1.67,tetouan,urbain,0
+tetouan,Korat Essba,35.5889,-5.3626,,,,tetouan,inconnu,1
+tetouan,Kouilma,35.5623742,-5.3495173,3.173001954206455,,1.24,tetouan,urbain,0
+tetouan,Laayoune,35.7527272,-5.8085446,2.421741091581916,,5.47,tanger,urbain,0
+tetouan,Laouziyine,35.5889,-5.3626,,,,tetouan,inconnu,1
+tetouan,Medina,35.5710625,-5.3664659,2.0098730589924894,,2.48,tetouan,urbain,0
+tetouan,Route de Ceuta,35.5889,-5.3626,,,,tetouan,inconnu,1
+tetouan,Slaoui,35.5740919,-5.361785,1.6446371635347012,,12.22,tetouan,urbain,0
+tetouan,Taboula,35.5685697,-5.4013725,4.175984178124964,,2.99,tetouan,urbain,0
+tetouan,Tamouda,35.555954,-5.409543,5.609754387547656,,5.27,tetouan,periurbain,0
+tetouan,Touabel,35.5806121,-5.345647,1.7906607466591702,,2.0,tetouan,urbain,0
+tetouan,Wilaya,35.5895827,-5.3408916,1.9688666572970528,,4.71,tetouan,urbain,0
+tinejdad,non_precise,31.510201,-5.03382,154.59405181852358,,0.56,beni mellal,rural,0
+tinghir,Tinghir,31.52133,-5.531164,119.07688485375748,,7.72,beni mellal,rural,0
+tinghir,non_precise,31.52133,-5.531164,119.07688485375748,,7.72,beni mellal,rural,0
+tit mellil,Tit Mellil,33.556,-7.484,0.1676432346969798,,2.36,tit mellil,urbain,0
+tit mellil,non_precise,33.551412,-7.483552,0.4713122959275191,,4.34,tit mellil,urbain,0
+tiznit,Tiznit,29.6947,-9.733,74.45067058538991,,1.67,ait melloul,rural,0
+tiznit,non_precise,29.698624,-9.7312815,73.98572106865755,,0.79,ait melloul,rural,0
+youssoufia,non_precise,32.245801,-8.532439,0.2916917928292273,,1.11,youssoufia,urbain,0
+zagora,Zagora,30.3207607,-5.8187301,126.92037008770112,,37.03,ouarzazate,rural,0
+zagora,non_precise,30.3279053,-5.8369957,125.01427364678904,,5.24,ouarzazate,rural,0
+zenata,Zenata,33.6426959,-7.4907686,9.70539427884113,,0.79,tit mellil,periurbain,0

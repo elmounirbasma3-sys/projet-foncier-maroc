@@ -1,0 +1,11 @@
+﻿etape,action,lignes_avant,lignes_apres,lignes_perdues,justification
+SELECT,Colonnes pertinentes,11291,11291,0,15 colonnes conservées (toutes liées à la question)
+CLEAN,Conversion hectares→m²,11291,11291,0,31 annonces : unité erronée détectée par mention 'ha' dans le texte
+CLEAN,Surfaces <50 m² aberrantes → NaN,11291,11291,0,18 cas : erreurs de saisie ou non-terrains (locaux)
+CLEAN,Drop prix manquant (MNAR),11291,8188,3103,prix='sur demande' dépend de la valeur; imputer la target = non-sens
+CLEAN,Drop surface manquante (post-regex),8188,7801,387,surface irrécupérable; MCAR résiduel <3% → biais négligeable
+CLEAN,Quartier → 'non_precise' + flag,7801,7801,0,MAR; flag conservé pour le modèle (was_missing)
+CLEAN,Doublons exacts (source+id),7801,7801,0,même annonce réapparue en pagination
+CLEAN,Doublons inter-sources (ville+surface+prix),7801,7186,615,même terrain cross-posté; prix arrondi à 1k pour tolérance
+CLEAN,Exclusion villas & demandes,7186,6888,298,villas mal catégorisées + annonces 'recherche'
+CLEAN,Exclusion hors scope (seuils assouplis),6888,5557,1331,"prix_m2∈[20,80,000] MAD/m² — inclut rural 20-50 MAD/m² et prestige jusqu'à 80k (Anfa)"

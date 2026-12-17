@@ -1,0 +1,14 @@
+﻿feature,formule,raison
+prix_m2,prix_total / superficie_m2,TARGET : normalise par la taille
+log_prix_m2,log1p(prix_m2),corrige skewness (2.2 → ~0)
+latitude/longitude,"Nominatim(lieu_geo, Maroc)",géocodage 68% de succès
+geo_fallback,1 si géocodage dégradé (centroïde ville),1757 annonces marquées
+distance_centre_km,"geodesic(point, centroïde ville la plus proche)",accessibilité = driver majeur du prix foncier
+ville_ref,argmin distance,marché de rattachement
+vocation,seuils 5/15 km sur distance_centre_km,classification experte urbain<périurbain<rural (ORDINAL réel)
+desc_length,regex keywords / str.len sur titre+description,"signal qualité terrain (NLP léger, cours)"
+kw_route,regex keywords / str.len sur titre+description,"signal qualité terrain (NLP léger, cours)"
+kw_viabilise,regex keywords / str.len sur titre+description,"signal qualité terrain (NLP léger, cours)"
+kw_vue,regex keywords / str.len sur titre+description,"signal qualité terrain (NLP léger, cours)"
+kw_lot,regex keywords / str.len sur titre+description,"signal qualité terrain (NLP léger, cours)"
+superficie_bin,"cut seuils [200,500,1k,5k,20k]",segments de marché reconnus (lot villa / promoteur / ferme)

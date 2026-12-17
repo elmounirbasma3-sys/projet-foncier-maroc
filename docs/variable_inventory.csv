@@ -1,0 +1,20 @@
+﻿variable,role,type,unite,note
+superficie_m2,Feature,Continuous,m²,50–100 000
+distance_centre_km,Feature,Continuous,km,"0–~150, géodésique"
+latitude,Feature,Geographic,degrés,Nominatim+fallback
+longitude,Feature,Geographic,degrés,Nominatim+fallback
+titre_foncier,Feature,Binary,0/1,"NLP keywords, 27% de 1"
+kw_route,Feature,Binary,0/1,accès routier mentionné
+kw_viabilise,Feature,Binary,0/1,eau/électricité mentionnée
+kw_vue,Feature,Binary,0/1,vue mer/montagne
+kw_lot,Feature,Binary,0/1,dans un lotissement
+desc_length,Feature,Discrete,caractères,longueur description
+quartier_missing,Feature,Binary,0/1,missing indicator (cours)
+geo_fallback,Feature,Binary,0/1,géocodage dégradé (centroïde)
+ville_clean,Feature,Nominal,—,178 niveaux
+ville_ref,Feature,Nominal,—,ville de rattachement
+vocation,Feature,Ordinal,—,urbain<périurbain<rural (ordre RÉEL)
+superficie_bin,Feature,Ordinal,—,bins experts
+type_vendeur,Feature,Nominal,—,PRIVATE/PRO
+prix_m2,TARGET,Continuous,MAD/m²,50–60 000 — JAMAIS un input
+log_prix_m2,TARGET*,Continuous,log(MAD/m²),variante transformée
