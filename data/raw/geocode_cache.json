@@ -1,0 +1,3514 @@
+{
+  "Ain Atig, temara": {
+    "lat": null,
+    "lon": null
+  },
+  "benslimane": {
+    "lat": 33.6228983,
+    "lon": -7.1267176
+  },
+  "Aïn Diab, casablanca": {
+    "lat": 33.5811626,
+    "lon": -7.6843877
+  },
+  "el jadida": {
+    "lat": 33.2433309,
+    "lon": -8.49884
+  },
+  "Route d'Amezmiz, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "agadir": {
+    "lat": 30.4205162,
+    "lon": -9.5838532
+  },
+  "autre": {
+    "lat": null,
+    "lon": null
+  },
+  "meknes": {
+    "lat": 33.8984131,
+    "lon": -5.5321582
+  },
+  "Almaz, casablanca": {
+    "lat": 33.5098921,
+    "lon": -7.6762345
+  },
+  "Maarif, casablanca": {
+    "lat": 33.5708072,
+    "lon": -7.6282984
+  },
+  "Hay Hassani, casablanca": {
+    "lat": 33.5470387,
+    "lon": -7.6781652
+  },
+  "bouznika": {
+    "lat": 33.781005,
+    "lon": -7.1610294
+  },
+  "Bir Rami, kenitra": {
+    "lat": 34.2472614,
+    "lon": -6.6029709
+  },
+  "Hay Mohammadi, casablanca": {
+    "lat": 33.5841444,
+    "lon": -7.5569559
+  },
+  "Hay Riad, rabat": {
+    "lat": 33.9569197,
+    "lon": -6.8776131
+  },
+  "Alouane, settat": {
+    "lat": 33.009776,
+    "lon": -7.605038
+  },
+  "asilah": {
+    "lat": 35.4555716,
+    "lon": -5.9216889
+  },
+  "sale": {
+    "lat": 34.044889,
+    "lon": -6.814017
+  },
+  "Aïn Borja, casablanca": {
+    "lat": 33.5803669,
+    "lon": -7.5919089
+  },
+  "Aouama Gharbia, tanger": {
+    "lat": 35.7261824,
+    "lon": -5.8038898
+  },
+  "temara": {
+    "lat": 33.917166,
+    "lon": -6.923804
+  },
+  "Hay Kassam, settat": {
+    "lat": 33.0071381,
+    "lon": -7.6311501
+  },
+  "Route de Casablanca, marrakech": {
+    "lat": 31.6548375,
+    "lon": -8.0187091
+  },
+  "Wifak, temara": {
+    "lat": 33.919,
+    "lon": -6.935
+  },
+  "Route de Fès, marrakech": {
+    "lat": 31.6483761,
+    "lon": -7.960918
+  },
+  "Ville Nouvelle, meknes": {
+    "lat": 33.8249229,
+    "lon": -4.8400301
+  },
+  "Agadir Oufella, agadir": {
+    "lat": 30.4244851,
+    "lon": -9.6114672
+  },
+  "Californie, casablanca": {
+    "lat": 33.5411922,
+    "lon": -7.626038
+  },
+  "safi": {
+    "lat": 32.299424,
+    "lon": -9.239533
+  },
+  "Souissi, rabat": {
+    "lat": 33.9688418,
+    "lon": -6.8348164
+  },
+  "Hay Chmaou, sale": {
+    "lat": 34.0665274,
+    "lon": -6.8007033
+  },
+  "rabat": {
+    "lat": 34.0218454,
+    "lon": -6.8408929
+  },
+  "Harhoura, temara": {
+    "lat": 33.914435,
+    "lon": -6.9702597
+  },
+  "Rouidat, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "ben guerir": {
+    "lat": 32.239034,
+    "lon": -7.958131
+  },
+  "mohammedia": {
+    "lat": 33.6958383,
+    "lon": -7.3893292
+  },
+  "Hay Targa, marrakech": {
+    "lat": 31.6349018,
+    "lon": -8.0516982
+  },
+  "marrakech": {
+    "lat": 31.6258257,
+    "lon": -7.9891608
+  },
+  "Oued Eddahab, temara": {
+    "lat": null,
+    "lon": null
+  },
+  "Route de Lalla Takerkoust, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "settat": {
+    "lat": 33.002397,
+    "lon": -7.619867
+  },
+  "Al Wifaq, agadir": {
+    "lat": 30.3929571,
+    "lon": -9.5637186
+  },
+  "Malabata, tanger": {
+    "lat": 35.7735159,
+    "lon": -5.7905272
+  },
+  "had soualem": {
+    "lat": 33.422256,
+    "lon": -7.8534097
+  },
+  "Ahlane, tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "Afaq, marrakech": {
+    "lat": 31.6485126,
+    "lon": -8.1196827
+  },
+  "Tamraght, agadir": {
+    "lat": 30.513951,
+    "lon": -9.677378
+  },
+  "ouarzazate": {
+    "lat": 30.920193,
+    "lon": -6.910923
+  },
+  "Route d'Ourika, marrakech": {
+    "lat": 31.3770011,
+    "lon": -7.8055862
+  },
+  "Hay Mohammadi, agadir": {
+    "lat": 30.4387288,
+    "lon": -9.5580581
+  },
+  "alliance, kenitra": {
+    "lat": 34.2538916,
+    "lon": -6.650492
+  },
+  "Massar, marrakech": {
+    "lat": 31.6788336,
+    "lon": -8.0476272
+  },
+  "Yacoub El Mansour, rabat": {
+    "lat": 33.9738778,
+    "lon": -6.8926131
+  },
+  "Beni Touzine, tanger": {
+    "lat": 35.739823,
+    "lon": -5.846676
+  },
+  "Targa, marrakech": {
+    "lat": 31.640878,
+    "lon": -8.0280941
+  },
+  "Massira, rabat": {
+    "lat": 33.9722609,
+    "lon": -6.8887293
+  },
+  "Narjis, fes": {
+    "lat": 34.014497,
+    "lon": -4.981959
+  },
+  "Route Ain Chkaf, fes": {
+    "lat": null,
+    "lon": null
+  },
+  "Route d'Agadir - Essaouira, marrakech": {
+    "lat": 31.5016756,
+    "lon": -9.7587161
+  },
+  "skhirat": {
+    "lat": 33.850672,
+    "lon": -7.028026
+  },
+  "Centre ville, essaouira": {
+    "lat": 31.504358,
+    "lon": -9.7571743
+  },
+  "tanger": {
+    "lat": 35.7694908,
+    "lon": -5.8044679
+  },
+  "Hermitage, casablanca": {
+    "lat": 33.5666079,
+    "lon": -7.6209496
+  },
+  "Anfa, casablanca": {
+    "lat": 33.5785572,
+    "lon": -7.690557
+  },
+  "Al Fida, casablanca": {
+    "lat": 33.5649078,
+    "lon": -7.5965827
+  },
+  "Tantonville, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Derb Ghallef, casablanca": {
+    "lat": 33.5736066,
+    "lon": -7.6296039
+  },
+  "Abouab Sala, sale": {
+    "lat": 33.9267824,
+    "lon": -6.9291602
+  },
+  "khemisset": {
+    "lat": 33.830287,
+    "lon": -6.072605
+  },
+  "casablanca": {
+    "lat": 33.5945144,
+    "lon": -7.6200284
+  },
+  "Bouskoura centre, bouskoura": {
+    "lat": 33.4958297,
+    "lon": -7.7679193
+  },
+  "bouskoura": {
+    "lat": 33.456443,
+    "lon": -7.650666
+  },
+  "Roches Noires, casablanca": {
+    "lat": 33.5931914,
+    "lon": -7.5957822
+  },
+  "Hay salam, settat": {
+    "lat": 32.9991058,
+    "lon": -7.6335427
+  },
+  "ait melloul": {
+    "lat": 30.3387947,
+    "lon": -9.5044701
+  },
+  "Bourgogne, casablanca": {
+    "lat": 33.5985679,
+    "lon": -7.6418596
+  },
+  "Semlalia, marrakech": {
+    "lat": 31.6446256,
+    "lon": -8.0132807
+  },
+  "Victor Hugo, marrakech": {
+    "lat": 31.6414423,
+    "lon": -8.0233207
+  },
+  "Al Filline, benslimane": {
+    "lat": null,
+    "lon": null
+  },
+  "Route d'Azemmour, casablanca": {
+    "lat": 33.5706644,
+    "lon": -7.7018928
+  },
+  "Corniche, el jadida": {
+    "lat": 33.2510341,
+    "lon": -8.53247
+  },
+  "Quartier des Hôpitaux, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Sala El Jadida, sale": {
+    "lat": 34.0015565,
+    "lon": -6.74659
+  },
+  "Agdal, rabat": {
+    "lat": 33.9983119,
+    "lon": -6.8542908
+  },
+  "dar bouazza": {
+    "lat": 33.5215831,
+    "lon": -7.8164369
+  },
+  "Route Jerada, oujda": {
+    "lat": 34.6599894,
+    "lon": -1.9506922
+  },
+  "Haddad, tanger": {
+    "lat": 35.7384367,
+    "lon": -5.8050053
+  },
+  "El Haddada, kenitra": {
+    "lat": 34.2257251,
+    "lon": -6.5159424
+  },
+  "kenitra": {
+    "lat": 34.26457,
+    "lon": -6.570169
+  },
+  "azemmour": {
+    "lat": 33.2751698,
+    "lon": -8.3430934
+  },
+  "Centre Ville, casablanca": {
+    "lat": 33.5906153,
+    "lon": -7.6139096
+  },
+  "M'Hamid, marrakech": {
+    "lat": 31.5912101,
+    "lon": -8.0477137
+  },
+  "Bele Vue, meknes": {
+    "lat": null,
+    "lon": null
+  },
+  "Victoria, bouskoura": {
+    "lat": 33.4181692,
+    "lon": -7.6726284
+  },
+  "berrechid": {
+    "lat": 33.2676746,
+    "lon": -7.5811465
+  },
+  "Riviera, casablanca": {
+    "lat": 33.563625,
+    "lon": -7.6421037
+  },
+  "Les Portes de Marrakech, marrakech": {
+    "lat": 31.6491388,
+    "lon": -8.0385605
+  },
+  "Rmilat, tanger": {
+    "lat": 35.6819137,
+    "lon": -5.5205337
+  },
+  "quartier golf, kenitra": {
+    "lat": 34.2679741,
+    "lon": -6.6368589
+  },
+  "Haut-Founty, agadir": {
+    "lat": 30.399291,
+    "lon": -9.5784304
+  },
+  "kasbat al mahdia, kenitra": {
+    "lat": null,
+    "lon": null
+  },
+  "Centre Ville, temara": {
+    "lat": null,
+    "lon": null
+  },
+  "Errahma, casablanca": {
+    "lat": 33.5343348,
+    "lon": -7.7322843
+  },
+  "Azzouzia, marrakech": {
+    "lat": 31.6886233,
+    "lon": -8.0722124
+  },
+  "Aarid, nador": {
+    "lat": null,
+    "lon": null
+  },
+  "Guéliz, marrakech": {
+    "lat": 31.6321881,
+    "lon": -8.0108135
+  },
+  "oujda": {
+    "lat": 34.677874,
+    "lon": -1.929306
+  },
+  "Ville verte, bouskoura": {
+    "lat": 33.474702,
+    "lon": -7.6009654
+  },
+  "Mesnana, tanger": {
+    "lat": 35.7564316,
+    "lon": -5.8583
+  },
+  "Centre Ville, marrakech": {
+    "lat": 31.504358,
+    "lon": -9.7571743
+  },
+  "Belvédère, casablanca": {
+    "lat": 33.5852692,
+    "lon": -7.590132
+  },
+  "Ancienne Médina, marrakech": {
+    "lat": 32.2988678,
+    "lon": -9.2406558
+  },
+  "Achakar, tanger": {
+    "lat": 35.7772094,
+    "lon": -5.9299426
+  },
+  "Centre ville, tanger": {
+    "lat": 35.196734,
+    "lon": -6.1521045
+  },
+  "Al Mallalienne, tetouan": {
+    "lat": 35.611775,
+    "lon": -5.3355004
+  },
+  "Route de Tahanaoute, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Hamza, bouznika": {
+    "lat": null,
+    "lon": null
+  },
+  "Tanja Balia, tanger": {
+    "lat": 35.7643529,
+    "lon": -5.7599345
+  },
+  "Route de Ouarzazate, marrakech": {
+    "lat": 31.6323586,
+    "lon": -7.9159739
+  },
+  "Hay el Fath, rabat": {
+    "lat": 33.8334274,
+    "lon": -7.0547693
+  },
+  "dakhla": {
+    "lat": 23.6940663,
+    "lon": -15.9431274
+  },
+  "Oued Ourika, marrakech": {
+    "lat": 31.2021403,
+    "lon": -7.7288185
+  },
+  "Essaouira El Jadida, essaouira": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Abdellah Ghiat, marrakech": {
+    "lat": 31.5106075,
+    "lon": -7.8332957
+  },
+  "aourir": {
+    "lat": 30.498085,
+    "lon": -9.671097
+  },
+  "chichaoua": {
+    "lat": 31.5463197,
+    "lon": -8.7602644
+  },
+  "Sidi Maarouf, casablanca": {
+    "lat": 33.5286123,
+    "lon": -7.646462
+  },
+  "laayoune": {
+    "lat": 27.154512,
+    "lon": -13.1953921
+  },
+  "tetouan": {
+    "lat": 35.5696561,
+    "lon": -5.3758075
+  },
+  "Centre Ville, agadir": {
+    "lat": 31.504358,
+    "lon": -9.7571743
+  },
+  "Route de Sidi A. Ghiat, marrakech": {
+    "lat": 31.5288717,
+    "lon": -7.8377098
+  },
+  "fes": {
+    "lat": 34.0346534,
+    "lon": -5.0161926
+  },
+  "Ouled Oujih, kenitra": {
+    "lat": 34.2595543,
+    "lon": -6.6218953
+  },
+  "taghazout": {
+    "lat": 30.5846695,
+    "lon": -9.6784988
+  },
+  "amizmiz": {
+    "lat": 31.2171012,
+    "lon": -8.2332754
+  },
+  "Hay Salam, agadir": {
+    "lat": 30.4031734,
+    "lon": -9.5502882
+  },
+  "Beauséjour, casablanca": {
+    "lat": 33.5684105,
+    "lon": -7.6492935
+  },
+  "Agdal, fes": {
+    "lat": 34.0379627,
+    "lon": -4.9997468
+  },
+  "Route de Safi, marrakech": {
+    "lat": 31.6455543,
+    "lon": -7.9787512
+  },
+  "Sidi Kaouki, essaouira": {
+    "lat": 31.3557895,
+    "lon": -9.7993315
+  },
+  "Centre Ville, mohammedia": {
+    "lat": null,
+    "lon": null
+  },
+  "Polo, casablanca": {
+    "lat": 33.5587054,
+    "lon": -7.6163969
+  },
+  "2 Mars, casablanca": {
+    "lat": 33.5690979,
+    "lon": -7.6127062
+  },
+  "Agdal, marrakech": {
+    "lat": 31.5927743,
+    "lon": -7.9987925
+  },
+  "Aïn Chock, casablanca": {
+    "lat": 33.5370603,
+    "lon": -7.5981542
+  },
+  "Route de Tamansourt, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Industriel, benslimane": {
+    "lat": null,
+    "lon": null
+  },
+  "Route d'El Jadida, casablanca": {
+    "lat": 33.5443672,
+    "lon": -7.6525211
+  },
+  "ourika": {
+    "lat": 31.3780274,
+    "lon": -7.8048323
+  },
+  "Jemaa El Fna, marrakech": {
+    "lat": 31.6258306,
+    "lon": -7.9889197
+  },
+  "Route d'Agadir, essaouira": {
+    "lat": 31.3605937,
+    "lon": -9.7121789
+  },
+  "Centre Ville, oujda": {
+    "lat": 34.680741,
+    "lon": -1.9176354
+  },
+  "Atlas, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Tilila, agadir": {
+    "lat": 30.3984274,
+    "lon": -9.516003
+  },
+  "Les Orangers, rabat": {
+    "lat": 34.0180305,
+    "lon": -6.838908
+  },
+  "manar, tanger": {
+    "lat": 35.8110041,
+    "lon": -5.7481436
+  },
+  "Al Mandar Al Jamil, tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "La belle vue, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Bouzid, safi": {
+    "lat": 32.3219157,
+    "lon": -9.2551614
+  },
+  "Bd Moulay Abdellah, marrakech": {
+    "lat": 31.627102,
+    "lon": -7.9923047
+  },
+  "El Houda, agadir": {
+    "lat": 30.3992428,
+    "lon": -9.5374739
+  },
+  "Plage Oued Cherrat, bouznika": {
+    "lat": null,
+    "lon": null
+  },
+  "Centre, kenitra": {
+    "lat": 33.9334413,
+    "lon": -6.9402925
+  },
+  "Al Boustane, el jadida": {
+    "lat": 33.232194,
+    "lon": -8.4867703
+  },
+  "Hay Hana, casablanca": {
+    "lat": 33.5773715,
+    "lon": -7.665022
+  },
+  "Ain Sebaa, casablanca": {
+    "lat": 33.6059943,
+    "lon": -7.5387936
+  },
+  "Centre, el jadida": {
+    "lat": 33.2502216,
+    "lon": -8.4995048
+  },
+  "Hay Salam, meknes": {
+    "lat": 33.8940706,
+    "lon": -5.5816543
+  },
+  "Route de Sefrou, fes": {
+    "lat": 34.0120378,
+    "lon": -4.9812704
+  },
+  "Riad Toulal, meknes": {
+    "lat": 33.8960002,
+    "lon": -5.5985156
+  },
+  "nouaceur": {
+    "lat": 33.3678533,
+    "lon": -7.5681451
+  },
+  "Marjane 2, meknes": {
+    "lat": 33.8658205,
+    "lon": -5.5849201
+  },
+  "tahannaout": {
+    "lat": 31.3672735,
+    "lon": -7.9447676
+  },
+  "Mediouna, tanger": {
+    "lat": 35.7718665,
+    "lon": -5.9089654
+  },
+  "Tamouda, tetouan": {
+    "lat": 35.555954,
+    "lon": -5.409543
+  },
+  "Amelkis, marrakech": {
+    "lat": 31.6121174,
+    "lon": -7.9453707
+  },
+  "Ben Souda, fes": {
+    "lat": 34.0068845,
+    "lon": -5.0676692
+  },
+  "Av Mohammed VI, marrakech": {
+    "lat": 31.577302,
+    "lon": -7.9835621
+  },
+  "Hassan, rabat": {
+    "lat": 34.0182282,
+    "lon": -6.8307603
+  },
+  "Route d'Immouzere, fes": {
+    "lat": null,
+    "lon": null
+  },
+  "Haut Anza, agadir": {
+    "lat": 30.4550002,
+    "lon": -9.6317217
+  },
+  "Hay Oued Dahab, sale": {
+    "lat": null,
+    "lon": null
+  },
+  "Najd, oujda": {
+    "lat": 34.6581898,
+    "lon": -1.8723508
+  },
+  "Route de Ceuta, tetouan": {
+    "lat": null,
+    "lon": null
+  },
+  "nador": {
+    "lat": 35.1736389,
+    "lon": -2.9368384
+  },
+  "Al aroui, nador": {
+    "lat": 34.9876945,
+    "lon": -3.0366815
+  },
+  "larache": {
+    "lat": 35.1950923,
+    "lon": -6.1540287
+  },
+  "Zone Industrielle, casablanca": {
+    "lat": 33.5708191,
+    "lon": -7.524116
+  },
+  "Maârif Extension, casablanca": {
+    "lat": 33.5796583,
+    "lon": -7.6420884
+  },
+  "Bab Atlas, marrakech": {
+    "lat": 31.6600915,
+    "lon": -7.9171412
+  },
+  "Hay Dakhla, agadir": {
+    "lat": 30.4111874,
+    "lon": -9.5567663
+  },
+  "Palmeraie, marrakech": {
+    "lat": 31.6747627,
+    "lon": -7.982627
+  },
+  "Karyat ech-chams, safi": {
+    "lat": null,
+    "lon": null
+  },
+  "youssoufia": {
+    "lat": 32.245801,
+    "lon": -8.532439
+  },
+  "Oasis, casablanca": {
+    "lat": 33.5546622,
+    "lon": -7.6313839
+  },
+  "Franceville, casablanca": {
+    "lat": 33.5622952,
+    "lon": -7.629552
+  },
+  "Route de Marrakech, essaouira": {
+    "lat": 31.5176166,
+    "lon": -9.6468949
+  },
+  "Zouagha, fes": {
+    "lat": 34.0174142,
+    "lon": -5.0541572
+  },
+  "Les jardins d'ifrane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "oualidia": {
+    "lat": 32.7314358,
+    "lon": -9.0340271
+  },
+  "Wislane, meknes": {
+    "lat": 34.0424832,
+    "lon": -5.0018799
+  },
+  "Hay Charaf, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Centre ville, tetouan": {
+    "lat": 35.196734,
+    "lon": -6.1521045
+  },
+  "Cité Adrar, agadir": {
+    "lat": null,
+    "lon": null
+  },
+  "Plage rose marae, skhirat": {
+    "lat": null,
+    "lon": null
+  },
+  "Bhibah, essaouira": {
+    "lat": 31.7985496,
+    "lon": -9.5824067
+  },
+  "Laimoune, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Jerifat, safi": {
+    "lat": null,
+    "lon": null
+  },
+  "nouinouich, tanger": {
+    "lat": 35.7942857,
+    "lon": -5.7251807
+  },
+  "Daoudiate, marrakech": {
+    "lat": 31.653858,
+    "lon": -7.9938905
+  },
+  "Lissasfa, casablanca": {
+    "lat": 33.5314545,
+    "lon": -7.6724261
+  },
+  "M'nar, tanger": {
+    "lat": 35.8165259,
+    "lon": -5.7476463
+  },
+  "Ferme Bretone, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Iberie, tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "Socoma, marrakech": {
+    "lat": 31.6192533,
+    "lon": -8.064403
+  },
+  "Ouled boutaib, nador": {
+    "lat": null,
+    "lon": null
+  },
+  "Boukhalef, tanger": {
+    "lat": 35.7337667,
+    "lon": -5.8831334
+  },
+  "Lahrarta, essaouira": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Essalam, el jadida": {
+    "lat": 33.2242945,
+    "lon": -8.4990797
+  },
+  "Iris, oujda": {
+    "lat": 34.6593936,
+    "lon": -1.9168944
+  },
+  "Jirrari, tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "chefchaouen": {
+    "lat": 35.1700832,
+    "lon": -5.2766583
+  },
+  "Taddart Anza, agadir": {
+    "lat": 30.4301999,
+    "lon": -9.6411585
+  },
+  "Assaka, agadir": {
+    "lat": 30.3783766,
+    "lon": -9.5152871
+  },
+  "Al Maghrib Al Arabi, kenitra": {
+    "lat": 34.0198326,
+    "lon": -6.8458958
+  },
+  "Safi 1, safi": {
+    "lat": 32.2886467,
+    "lon": -9.2294546
+  },
+  "Ghazoua, essaouira": {
+    "lat": 31.4498205,
+    "lon": -9.7330621
+  },
+  "Hay Zaytoun, agadir": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay fath, oujda": {
+    "lat": 34.6927712,
+    "lon": -1.8765835
+  },
+  "Al Moustakbal, temara": {
+    "lat": null,
+    "lon": null
+  },
+  "Plateau, safi": {
+    "lat": 32.2938486,
+    "lon": -9.2294047
+  },
+  "Sidi Bouzekri, meknes": {
+    "lat": 33.8588975,
+    "lon": -5.5329894
+  },
+  "mediouna": {
+    "lat": 35.7718665,
+    "lon": -5.9089654
+  },
+  "Lac Takerkoust, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Médina de Rabat, rabat": {
+    "lat": 34.0200412,
+    "lon": -6.8348572
+  },
+  "Tamanar, essaouira": {
+    "lat": 31.003117,
+    "lon": -9.678242
+  },
+  "Le bord de mer, agadir": {
+    "lat": null,
+    "lon": null
+  },
+  "Boustane, oujda": {
+    "lat": 34.6973399,
+    "lon": -1.8855601
+  },
+  "Azli, marrakech": {
+    "lat": 31.6234522,
+    "lon": -8.0540472
+  },
+  "Massira 1, temara": {
+    "lat": 33.9265542,
+    "lon": -6.8999464
+  },
+  "Bourj Moulay Omar, meknes": {
+    "lat": null,
+    "lon": null
+  },
+  "Racine, casablanca": {
+    "lat": 33.5896092,
+    "lon": -7.6407011
+  },
+  "Agdal, oujda": {
+    "lat": 34.6754794,
+    "lon": -1.857572
+  },
+  "tit mellil": {
+    "lat": 33.551412,
+    "lon": -7.483552
+  },
+  "Technopolis, sale": {
+    "lat": 33.9906417,
+    "lon": -6.7194086
+  },
+  "Aviation, rabat": {
+    "lat": 33.9918378,
+    "lon": -6.8227657
+  },
+  "Secteur Touristique, agadir": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Bernoussi, casablanca": {
+    "lat": 33.6190686,
+    "lon": -7.5003234
+  },
+  "Sidi Moumen, casablanca": {
+    "lat": 33.5843834,
+    "lon": -7.5072051
+  },
+  "Hay Rajaa, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "CGI, oujda": {
+    "lat": 34.7182515,
+    "lon": -1.9238896
+  },
+  "Haut Agdal, rabat": {
+    "lat": 33.9931706,
+    "lon": -6.857981
+  },
+  "Hay Al Hassani, marrakech": {
+    "lat": 31.6329115,
+    "lon": -8.0443968
+  },
+  "Gourziana, tanger": {
+    "lat": 35.742325,
+    "lon": -5.8127852
+  },
+  "Khalota, temara": {
+    "lat": null,
+    "lon": null
+  },
+  "Temara Plage, temara": {
+    "lat": 33.8655988,
+    "lon": -7.0121832
+  },
+  "Tanger City Center, tanger": {
+    "lat": 35.7723135,
+    "lon": -5.7831992
+  },
+  "Du Golf, tanger": {
+    "lat": 35.775918,
+    "lon": -5.8548297
+  },
+  "El Matar, safi": {
+    "lat": 32.2686197,
+    "lon": -9.2401931
+  },
+  "Ennakata, tetouan": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Abdelkarim, settat": {
+    "lat": 32.9978257,
+    "lon": -7.6064292
+  },
+  "essaouira": {
+    "lat": 31.5118281,
+    "lon": -9.7620903
+  },
+  "Majorelle, marrakech": {
+    "lat": 31.6414746,
+    "lon": -8.0029077
+  },
+  "Zaouiat sidi abdeslam, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Centre, tanger": {
+    "lat": 34.998,
+    "lon": -4.891
+  },
+  "Les chenes, benslimane": {
+    "lat": 33.6493961,
+    "lon": -7.0821238
+  },
+  "Sidi Moussa, el jadida": {
+    "lat": 33.2349309,
+    "lon": -8.4896053
+  },
+  "Zone industrielle, mohammedia": {
+    "lat": 33.6640599,
+    "lon": -7.4068291
+  },
+  "Saknia, kenitra": {
+    "lat": 34.2485522,
+    "lon": -6.5549015
+  },
+  "Arrière Pays, essaouira": {
+    "lat": null,
+    "lon": null
+  },
+  "Amicales, agadir": {
+    "lat": 30.4313666,
+    "lon": -9.5791672
+  },
+  "Sonaba, agadir": {
+    "lat": 30.3996557,
+    "lon": -9.5878933
+  },
+  "Centre Ville, nador": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Othmane, casablanca": {
+    "lat": 33.5570072,
+    "lon": -7.5603844
+  },
+  "Sofia, marrakech": {
+    "lat": 31.6238798,
+    "lon": -7.9879842
+  },
+  "El Bassatine, meknes": {
+    "lat": 33.8913327,
+    "lon": -5.5072536
+  },
+  "Said Hajji, sale": {
+    "lat": 34.0745936,
+    "lon": -6.7933421
+  },
+  "De La Plage, tanger": {
+    "lat": 35.7830026,
+    "lon": -5.8105044
+  },
+  "Mabrouka, marrakech": {
+    "lat": 31.6240284,
+    "lon": -7.9897085
+  },
+  "dcheira": {
+    "lat": 27.0281512,
+    "lon": -13.0519873
+  },
+  "Fouarate, kenitra": {
+    "lat": 34.2612038,
+    "lon": -6.5364478
+  },
+  "Route de Meknes, fes": {
+    "lat": 34.0389263,
+    "lon": -5.0245822
+  },
+  "Gauthier, casablanca": {
+    "lat": 33.5898333,
+    "lon": -7.6306305
+  },
+  "El Massira, safi": {
+    "lat": 31.5159833,
+    "lon": -9.7648725
+  },
+  "Laayoune, tetouan": {
+    "lat": 35.7527272,
+    "lon": -5.8085446
+  },
+  "Port Tanger ville, tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "Tan Tan, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Diour Jamaa, rabat": {
+    "lat": 34.0171407,
+    "lon": -6.8477306
+  },
+  "Nemsia, temara": {
+    "lat": null,
+    "lon": null
+  },
+  "Slaoui, tetouan": {
+    "lat": 35.5740919,
+    "lon": -5.361785
+  },
+  "Barakia, nador": {
+    "lat": null,
+    "lon": null
+  },
+  "Assam, kenitra": {
+    "lat": 34.2823932,
+    "lon": -6.5388039
+  },
+  "Es Saada, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Marchan, tanger": {
+    "lat": 35.7873434,
+    "lon": -5.8189344
+  },
+  "Les Ambassadeurs, rabat": {
+    "lat": 33.9600404,
+    "lon": -6.8192378
+  },
+  "Amerchich, marrakech": {
+    "lat": 31.6695899,
+    "lon": -8.0044112
+  },
+  "Hay zitoune, oujda": {
+    "lat": 34.6738279,
+    "lon": -1.8866757
+  },
+  "Drissia, tanger": {
+    "lat": 35.754,
+    "lon": -5.8
+  },
+  "Nzaha, tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Lazaret, oujda": {
+    "lat": 34.6838082,
+    "lon": -1.8780426
+  },
+  "Sidi Youssef Ben Ali, marrakech": {
+    "lat": 31.6090052,
+    "lon": -7.9679007
+  },
+  "Bir Rami Est, kenitra": {
+    "lat": 34.2461009,
+    "lon": -6.6016561
+  },
+  "La Ville Haute, kenitra": {
+    "lat": 34.2609146,
+    "lon": -6.5902809
+  },
+  "Monica, mohammedia": {
+    "lat": 33.7127134,
+    "lon": -7.3567396
+  },
+  "El Haouzia, kenitra": {
+    "lat": 34.2661575,
+    "lon": -6.6160579
+  },
+  "Oulfa, casablanca": {
+    "lat": 33.5512304,
+    "lon": -7.6845634
+  },
+  "Oued Fès, fes": {
+    "lat": 34.0348249,
+    "lon": -5.0684141
+  },
+  "Branes 1, tanger": {
+    "lat": 35.7470171,
+    "lon": -5.8673859
+  },
+  "Andalousse, temara": {
+    "lat": null,
+    "lon": null
+  },
+  "Wafa, mohammedia": {
+    "lat": 33.7004178,
+    "lon": -7.3965669
+  },
+  "Riad Oulad Mtaa, temara": {
+    "lat": 33.9337026,
+    "lon": -6.88742
+  },
+  "Nassim, casablanca": {
+    "lat": 33.5425088,
+    "lon": -7.6521545
+  },
+  "Founty, agadir": {
+    "lat": 30.3945833,
+    "lon": -9.5931204
+  },
+  "Skikina, temara": {
+    "lat": 33.9107361,
+    "lon": -6.9322297
+  },
+  "Village, kenitra": {
+    "lat": 34.2890479,
+    "lon": -6.5069937
+  },
+  "Hay massira, oujda": {
+    "lat": 34.6682164,
+    "lon": -1.908316
+  },
+  "Bournazil, casablanca": {
+    "lat": 33.5699904,
+    "lon": -7.557857
+  },
+  "Argana, essaouira": {
+    "lat": 31.5145327,
+    "lon": -9.768573
+  },
+  "Hay Salam, mohammedia": {
+    "lat": null,
+    "lon": null
+  },
+  "tamri": {
+    "lat": 30.6966311,
+    "lon": -9.8250377
+  },
+  "Assif, marrakech": {
+    "lat": 31.6543389,
+    "lon": -8.0056702
+  },
+  "Douar Laarab, essaouira": {
+    "lat": 31.5017935,
+    "lon": -9.6992597
+  },
+  "Hay Nahda, rabat": {
+    "lat": 33.9779476,
+    "lon": -6.8161983
+  },
+  "C.I.L, casablanca": {
+    "lat": 33.5673558,
+    "lon": -7.6562059
+  },
+  "Bachkou, casablanca": {
+    "lat": 33.5570776,
+    "lon": -7.6274253
+  },
+  "Sanaoubar, marrakech": {
+    "lat": 31.6686216,
+    "lon": -8.0280919
+  },
+  "Jradi, benslimane": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Al Farah, agadir": {
+    "lat": 30.4017834,
+    "lon": -9.5730536
+  },
+  "Abbadi, temara": {
+    "lat": null,
+    "lon": null
+  },
+  "La Siesta, mohammedia": {
+    "lat": 33.7155202,
+    "lon": -7.3482556
+  },
+  "Jbel Kbir, tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "Annakhil, marrakech": {
+    "lat": 31.6509445,
+    "lon": -7.9592152
+  },
+  "Mers Sultan, casablanca": {
+    "lat": 33.5697535,
+    "lon": -7.608839
+  },
+  "Illigh, agadir": {
+    "lat": 30.440023,
+    "lon": -9.5901521
+  },
+  "Longchamps, casablanca": {
+    "lat": 33.5668991,
+    "lon": -7.6457435
+  },
+  "Val Fleuri, tanger": {
+    "lat": 35.769499,
+    "lon": -5.8358982
+  },
+  "Ville Nouvelle, safi": {
+    "lat": 31.5106032,
+    "lon": -9.7579112
+  },
+  "Imarat, skhirat": {
+    "lat": null,
+    "lon": null
+  },
+  "Allal El Fassi, marrakech": {
+    "lat": 31.6552583,
+    "lon": -8.0035531
+  },
+  "Massira 3, marrakech": {
+    "lat": 31.6441587,
+    "lon": -8.065229
+  },
+  "Charf, tanger": {
+    "lat": 35.7718355,
+    "lon": -5.7932623
+  },
+  "Aviation - Mabella, rabat": {
+    "lat": 33.981449,
+    "lon": -6.8289995
+  },
+  "Massira 1, marrakech": {
+    "lat": 31.6343023,
+    "lon": -8.0675149
+  },
+  "Quartier Industriel, bouznika": {
+    "lat": null,
+    "lon": null
+  },
+  "Star Hill, tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "Champ de course, fes": {
+    "lat": null,
+    "lon": null
+  },
+  "Habous, casablanca": {
+    "lat": 33.5745744,
+    "lon": -7.5970263
+  },
+  "la Nouvelle Ville Ibn Battouta, tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "Al Amal, tanger": {
+    "lat": 35.7549491,
+    "lon": -5.8595931
+  },
+  "Les Princesses, casablanca": {
+    "lat": 33.5770141,
+    "lon": -7.6480351
+  },
+  "Plateau, el jadida": {
+    "lat": 33.247289,
+    "lon": -8.508932
+  },
+  "Tabriquet, sale": {
+    "lat": 34.0554847,
+    "lon": -6.7887259
+  },
+  "Rachidia, mohammedia": {
+    "lat": 33.686649,
+    "lon": -7.3815825
+  },
+  "Al Ghoufrane, dakhla": {
+    "lat": null,
+    "lon": null
+  },
+  "Cité Militaire, sale": {
+    "lat": null,
+    "lon": null
+  },
+  "Hamria, meknes": {
+    "lat": 33.8904034,
+    "lon": -5.5778999
+  },
+  "Souani, tanger": {
+    "lat": 35.7700104,
+    "lon": -5.8236111
+  },
+  "Ghrablia, sale": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Nejma, benslimane": {
+    "lat": null,
+    "lon": null
+  },
+  "Mister Khouch, tanger": {
+    "lat": 35.7738241,
+    "lon": -5.8327767
+  },
+  "Bettana, sale": {
+    "lat": 34.0313433,
+    "lon": -6.8108383
+  },
+  "Ain el Hayat, skhirat": {
+    "lat": null,
+    "lon": null
+  },
+  "Route d'Aeroport, fes": {
+    "lat": null,
+    "lon": null
+  },
+  "Casablanca Finance City, casablanca": {
+    "lat": 33.5631545,
+    "lon": -7.6604232
+  },
+  "Famille-française, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Talborjt, agadir": {
+    "lat": 30.4237254,
+    "lon": -9.5905693
+  },
+  "Facultés (quartier des facultes), settat": {
+    "lat": null,
+    "lon": null
+  },
+  "Bouaakkaz, marrakech": {
+    "lat": 31.5937554,
+    "lon": -8.0211261
+  },
+  "Route de Tahanaout, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Route Immouzer, fes": {
+    "lat": 34.0196299,
+    "lon": -4.9959536
+  },
+  "Route de Fez, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Route de l'Ourika, marrakech": {
+    "lat": 31.5258289,
+    "lon": -7.9595246
+  },
+  "Asilah, asilah": {
+    "lat": 35.4609559,
+    "lon": -6.035596
+  },
+  "Entrée Sud, benslimane": {
+    "lat": null,
+    "lon": null
+  },
+  "Route Amizmiz, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Ennakhil (Palmeraie), marrakech": {
+    "lat": 31.6832664,
+    "lon": -7.9651582
+  },
+  "Larache, larache": {
+    "lat": 35.1451443,
+    "lon": -6.1429075
+  },
+  "Sidi Abdallah Ghiat, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Laäyoune, laayoune": {
+    "lat": 27.1406185,
+    "lon": -13.2223239
+  },
+  "Boulevard Med 6, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Manar, tanger": {
+    "lat": 35.8110041,
+    "lon": -5.7481436
+  },
+  "Ziaten, tanger": {
+    "lat": 35.7453537,
+    "lon": -5.8611534
+  },
+  "Sidi Allal El Bahraoui, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sania, tanger": {
+    "lat": 35.7787383,
+    "lon": -5.7551633
+  },
+  "Aeroport, tetouan": {
+    "lat": 35.5938571,
+    "lon": -5.3219498
+  },
+  "Route ain Chkaf, fes": {
+    "lat": null,
+    "lon": null
+  },
+  "Route Casablanca, marrakech": {
+    "lat": 31.6518311,
+    "lon": -8.0197459
+  },
+  "Maamora, kenitra": {
+    "lat": 34.2583411,
+    "lon": -6.5830166
+  },
+  "Siusse, agadir": {
+    "lat": null,
+    "lon": null
+  },
+  "Bella Vista, tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "Al Kamra, rabat": {
+    "lat": null,
+    "lon": null
+  },
+  "Mhamid, marrakech": {
+    "lat": 31.5856369,
+    "lon": -8.0439407
+  },
+  "Kasba Tadla, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Bensouda, fes": {
+    "lat": null,
+    "lon": null
+  },
+  "Maârif, casablanca": {
+    "lat": 33.5708072,
+    "lon": -7.6282984
+  },
+  "Ain Diab, casablanca": {
+    "lat": 33.5811626,
+    "lon": -7.6843877
+  },
+  "Errahma, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Agafay, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Chichaoua, chichaoua": {
+    "lat": 31.5344831,
+    "lon": -8.7692245
+  },
+  "Deroua, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Drargua, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Mabrouka, settat": {
+    "lat": 32.9974165,
+    "lon": -7.6152106
+  },
+  "Ahl Loghlam (Hay Assalam), casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Golf de Benslimane, benslimane": {
+    "lat": 33.8152936,
+    "lon": -7.1499003
+  },
+  "Administratif, benslimane": {
+    "lat": null,
+    "lon": null
+  },
+  "Had Soualem, had soualem": {
+    "lat": 33.4198802,
+    "lon": -7.8152584
+  },
+  "Nouaceur, nouaceur": {
+    "lat": 33.3758907,
+    "lon": -7.6206668
+  },
+  "Oulad Salah, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Oulad Sghir, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Yahya, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Tiznit, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Bouskoura Ville, bouskoura": {
+    "lat": null,
+    "lon": null
+  },
+  "Bourrous, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "El Menzeh, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sala el Jadida, sale": {
+    "lat": 34.0015565,
+    "lon": -6.74659
+  },
+  "Ville Verte, bouskoura": {
+    "lat": 33.4745776,
+    "lon": -7.6011566
+  },
+  "Quartier Des Ambassades, rabat": {
+    "lat": null,
+    "lon": null
+  },
+  "Centre, fes": {
+    "lat": 34.9317182,
+    "lon": -3.8359076
+  },
+  "Tamesna, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Berkane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Mghayer, tanger": {
+    "lat": 35.7508484,
+    "lon": -5.8897233
+  },
+  "Al Hoceima, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Zone Industrielle Mghogha, tanger": {
+    "lat": 35.7418519,
+    "lon": -5.7818354
+  },
+  "Tamazouzte, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Mannesmann, mohammedia": {
+    "lat": 33.7107794,
+    "lon": -7.3679761
+  },
+  "Oued Jdida, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Moulay Abdallah, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ait Ourir, aourir": {
+    "lat": null,
+    "lon": null
+  },
+  "Chefchaouen, chefchaouen": {
+    "lat": 35.1700832,
+    "lon": -5.2766583
+  },
+  "Bernoussi, casablanca": {
+    "lat": 33.6138794,
+    "lon": -7.5036951
+  },
+  "Moulay Bouzarqtoune, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Route Nationale Assilah (N1), tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "Inara, tetouan": {
+    "lat": 35.5790837,
+    "lon": -5.3344173
+  },
+  "Tifelt, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ait Faska, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Béni Mellal, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ancienne medina, meknes": {
+    "lat": 33.8973751,
+    "lon": -5.5656767
+  },
+  "CIL (Hay Salam), casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Bejaad, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Oulad Hamdane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ourika, ourika": {
+    "lat": 31.3753011,
+    "lon": -7.7994154
+  },
+  "Tassoultante, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Moussa El Majdoub, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "El Mansouria, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ben Taieb, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ahfir, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Riad Al Atlas, marrakech": {
+    "lat": 31.7439286,
+    "lon": -8.1248075
+  },
+  "Toulal, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sahel Chamali, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Dar Bouazza, dar bouazza": {
+    "lat": 33.5161575,
+    "lon": -7.8173622
+  },
+  "Ain Chock, casablanca": {
+    "lat": 33.5370603,
+    "lon": -7.5981542
+  },
+  "Ouarzazate, ouarzazate": {
+    "lat": 30.920193,
+    "lon": -6.910923
+  },
+  "Azilal, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay el madani, nador": {
+    "lat": null,
+    "lon": null
+  },
+  "Ain Aouda, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Blue Bay, dakhla": {
+    "lat": null,
+    "lon": null
+  },
+  "Echemmaia, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ben Guerir, ben guerir": {
+    "lat": 32.2327617,
+    "lon": -7.9462065
+  },
+  "Riyad, rabat": {
+    "lat": 33.951829,
+    "lon": -6.884073
+  },
+  "Hay Farah, benslimane": {
+    "lat": null,
+    "lon": null
+  },
+  "Souk Tlet El Gharb, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Samlalia, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Bab lekhmiss, meknes": {
+    "lat": null,
+    "lon": null
+  },
+  "Ain Attig, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Centre, meknes": {
+    "lat": 33.8545604,
+    "lon": -5.5809571
+  },
+  "Berrechid, berrechid": {
+    "lat": 33.2602048,
+    "lon": -7.5924531
+  },
+  "Oulad El Garne, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Route de rabat, mohammedia": {
+    "lat": 33.6280949,
+    "lon": -7.4784721
+  },
+  "El Ghiate, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Guich Oudaya, rabat": {
+    "lat": 33.9394209,
+    "lon": -6.8862954
+  },
+  "Guercif, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "El Maader El Kabir, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Barkine, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Eddir, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ksar Sghir, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "La Colline, mohammedia": {
+    "lat": 33.6950989,
+    "lon": -7.372396
+  },
+  "Lakhiaita, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Azemmour, azemmour": {
+    "lat": 33.2893387,
+    "lon": -8.3435279
+  },
+  "Route de Safi, essaouira": {
+    "lat": 31.5016756,
+    "lon": -9.7587161
+  },
+  "Taounate, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ville nouvelle, safi": {
+    "lat": 31.5106032,
+    "lon": -9.7579112
+  },
+  "Ait Belkacem, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Centre ville, oujda": {
+    "lat": 34.680741,
+    "lon": -1.9176354
+  },
+  "Anfa Supérieur, casablanca": {
+    "lat": 33.5890411,
+    "lon": -7.6638742
+  },
+  "Sebt Gzoula, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hivernage, marrakech": {
+    "lat": 31.6225589,
+    "lon": -8.0083128
+  },
+  "Bin El Ouidane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ryad Dakhla, dakhla": {
+    "lat": null,
+    "lon": null
+  },
+  "Lalla Takarkoust, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Belyout, casablanca": {
+    "lat": 33.595906,
+    "lon": -7.619884
+  },
+  "Harhoura, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Tameslohte, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Dahbi, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Oumazza, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Zaouia Sidi Ghalem, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Cabo Negro, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Oulad Yahya Louta, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Moulay Driss Zerhoun, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Fdalate, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Taibi, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "La Gironde, casablanca": {
+    "lat": 33.5877705,
+    "lon": -7.6012121
+  },
+  "Imintanoute, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ain Karma, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Temsia, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Cheminoits, el jadida": {
+    "lat": 33.2362647,
+    "lon": -8.5021346
+  },
+  "Bouskoura, bouskoura": {
+    "lat": 33.4613152,
+    "lon": -7.6516631
+  },
+  "Tahannaout, tahannaout": {
+    "lat": 31.3582727,
+    "lon": -7.9436293
+  },
+  "Sidi Hajjaj Oued Hassar, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Tinghir, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Kacem, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Derb Ghalef, casablanca": {
+    "lat": 33.5699704,
+    "lon": -7.6318585
+  },
+  "Hay Annahda, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Allyene, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Mohamed Ben Rahal, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Oulad Said, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Khemisset Chaouia, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Smaâla, settat": {
+    "lat": 32.9994622,
+    "lon": -7.6224239
+  },
+  "El Menzel, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Bir Jdid, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Bettache, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Zaouïat Cheikh, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Abed, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Idaougard, essaouira": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Lmkansa, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Moulay Youssef, casablanca": {
+    "lat": 33.6023382,
+    "lon": -7.6328871
+  },
+  "Longchamps (Hay Al Hanâa), casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Mandarona, casablanca": {
+    "lat": 33.5325713,
+    "lon": -7.6121917
+  },
+  "Laymoune, casablanca": {
+    "lat": 33.5411878,
+    "lon": -7.66962
+  },
+  "Imouzzer-Kendar, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Bouhmame, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Rahal Chatai, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Moualine El Oued, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ancienne Medina, casablanca": {
+    "lat": 33.6007224,
+    "lon": -7.6203326
+  },
+  "Nassim 1, casablanca": {
+    "lat": 33.2285553,
+    "lon": -8.5394893
+  },
+  "Sidi Rahal, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ferme Bretonne (Hay Arraha), casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi El Aidi, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Taza, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Bab Taza, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sahel, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Tahla, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Pépinière, sale": {
+    "lat": 33.9470544,
+    "lon": -6.8592044
+  },
+  "Al Kawtar, bouznika": {
+    "lat": null,
+    "lon": null
+  },
+  "Bhalil, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Plage rose marée, skhirat": {
+    "lat": 33.8885563,
+    "lon": -7.0153806
+  },
+  "Sidi Abdellah, sale": {
+    "lat": 34.0780634,
+    "lon": -6.7677144
+  },
+  "Ounagha, essaouira": {
+    "lat": 31.53312,
+    "lon": -9.548635
+  },
+  "Ouled Teïma, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Plateau (Al Batha), casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Lamharza Essahel, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Ali Ben  Hamdouche, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ain Diab Extension, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Centre Ville, settat": {
+    "lat": 33.5906153,
+    "lon": -7.6139096
+  },
+  "Bir El Ghazi, tanger": {
+    "lat": 35.7148101,
+    "lon": -5.8099652
+  },
+  "Aïn Sebaâ, casablanca": {
+    "lat": 33.6059943,
+    "lon": -7.5387936
+  },
+  "Zenata, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi El Khadir, casablanca": {
+    "lat": 33.5663457,
+    "lon": -7.6837264
+  },
+  "Massa, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Moulay Bousselham, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Guelmim, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Taghazout, taghazout": {
+    "lat": 30.544722,
+    "lon": -9.709128
+  },
+  "Sidi Yahya Zaer, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Médina, rabat": {
+    "lat": 34.025912,
+    "lon": -6.8367722
+  },
+  "Ghmate, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Aourir, aourir": {
+    "lat": 30.4992488,
+    "lon": -9.6719062
+  },
+  "Les Hôpitaux, casablanca": {
+    "lat": 33.5771288,
+    "lon": -7.6170525
+  },
+  "Ounagha, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "El hajeb, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ksar el-Kébir, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Lalla Haya, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Ain Taoujdate, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Jawhara, oujda": {
+    "lat": 34.6690093,
+    "lon": -1.9321003
+  },
+  "Madagh, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ain Bida, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Quartier Du Soleil, mohammedia": {
+    "lat": 33.707119,
+    "lon": -7.3575802
+  },
+  "Ait Malek, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Saada, khemisset": {
+    "lat": null,
+    "lon": null
+  },
+  "Hassan - Centre Ville, rabat": {
+    "lat": null,
+    "lon": null
+  },
+  "Si Hsaien Ben  Abderrahmane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sefrou, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Hassani, tanger": {
+    "lat": 35.7462879,
+    "lon": -5.8498403
+  },
+  "Mers El Kheir, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Bouknadel, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Zone Industrielle, rabat": {
+    "lat": 33.9902383,
+    "lon": -6.8062624
+  },
+  "Hay Toummert, bouznika": {
+    "lat": null,
+    "lon": null
+  },
+  "Port, casablanca": {
+    "lat": 33.7083348,
+    "lon": -7.4015728
+  },
+  "Tnine Aglou, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Lot Rida, el jadida": {
+    "lat": null,
+    "lon": null
+  },
+  "Boukar, marrakech": {
+    "lat": 31.6392997,
+    "lon": -7.9999706
+  },
+  "Riad Zitoun, marrakech": {
+    "lat": 31.6213457,
+    "lon": -7.9843265
+  },
+  "Beni Makada Lakdima, tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "Place Orson Welles, essaouira": {
+    "lat": 31.5110006,
+    "lon": -9.7710497
+  },
+  "Farkhana, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Al bassatine, meknes": {
+    "lat": 33.8858047,
+    "lon": -5.4991275
+  },
+  "Sidi Yahya, oujda": {
+    "lat": 34.6650293,
+    "lon": -1.8638028
+  },
+  "Tafetachte, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Tamallalt, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Amizmiz, amizmiz": {
+    "lat": 31.2166517,
+    "lon": -8.2326444
+  },
+  "Tit Mellil, tit mellil": {
+    "lat": 33.556,
+    "lon": -7.484
+  },
+  "Assouel, marrakech": {
+    "lat": 31.6361031,
+    "lon": -7.9880496
+  },
+  "Sidi Bou Amar, marrakech": {
+    "lat": 31.6337782,
+    "lon": -7.9929045
+  },
+  "Ait Melloul, ait melloul": {
+    "lat": 30.3385474,
+    "lon": -9.4825134
+  },
+  "Bir Gandouz, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Cherrat, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Tikiouine, agadir": {
+    "lat": 30.3787422,
+    "lon": -9.5047697
+  },
+  "Medina, tetouan": {
+    "lat": 35.5710625,
+    "lon": -5.3664659
+  },
+  "Lahraouyine, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "C.R. Tah, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sakani, sale": {
+    "lat": null,
+    "lon": null
+  },
+  "Oualidia, oualidia": {
+    "lat": 32.73267,
+    "lon": -9.0384027
+  },
+  "Lotissement en phase d'amenagement, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Asni, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Moujahidine, tanger": {
+    "lat": 35.7712561,
+    "lon": -5.8442361
+  },
+  "Biougra, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Chtouka, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Al Kamal, settat": {
+    "lat": 33.0040261,
+    "lon": -7.637797
+  },
+  "Sidi Ishaq, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Taliouine, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ait Imour, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ben Serguaou, agadir": {
+    "lat": null,
+    "lon": null
+  },
+  "Toulal, meknes": {
+    "lat": 33.8934365,
+    "lon": -5.5967421
+  },
+  "Sfassif, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Lot Bassatine, khemisset": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Firdaouss, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Bourgogne Ouest, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "El Gara, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Derb Moulay Cherif, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Masmoudi, marrakech": {
+    "lat": 31.6527663,
+    "lon": -8.0547755
+  },
+  "Zone Industrielle Oukacha, casablanca": {
+    "lat": 33.6155945,
+    "lon": -7.5517916
+  },
+  "Ben Smim, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ain Johra, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Riad, el jadida": {
+    "lat": null,
+    "lon": null
+  },
+  "El Hadadda, kenitra": {
+    "lat": null,
+    "lon": null
+  },
+  "Massira 2, temara": {
+    "lat": 33.9265542,
+    "lon": -6.8999464
+  },
+  "El Mers 2, tanger": {
+    "lat": 35.655743,
+    "lon": -5.7237723
+  },
+  "Sidi Slimane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Route Tayret, oujda": {
+    "lat": null,
+    "lon": null
+  },
+  "Tamanar, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Najah, agadir": {
+    "lat": null,
+    "lon": null
+  },
+  "Oulad Yaich, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ayir, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Tanmiya, settat": {
+    "lat": null,
+    "lon": null
+  },
+  "Kandar Sidi Khiar, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Marjane, meknes": {
+    "lat": 33.8658205,
+    "lon": -5.5849201
+  },
+  "Bab Lhmar, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "M'Diq, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Palmier, casablanca": {
+    "lat": 33.5810494,
+    "lon": -7.6330145
+  },
+  "Oulad Rahmoune, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "El Argoub, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Bou Othmane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Issil, marrakech": {
+    "lat": 31.6610771,
+    "lon": -8.0103468
+  },
+  "Alfilline, benslimane": {
+    "lat": null,
+    "lon": null
+  },
+  "Laouziyine, tetouan": {
+    "lat": null,
+    "lon": null
+  },
+  "Oasis sud, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Ismalia, kenitra": {
+    "lat": null,
+    "lon": null
+  },
+  "Khénifra, kenitra": {
+    "lat": 34.0146402,
+    "lon": -6.8233615
+  },
+  "Khouribga, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Tidzi, essaouira": {
+    "lat": 31.3049246,
+    "lon": -9.718035
+  },
+  "Madwaz, temara": {
+    "lat": null,
+    "lon": null
+  },
+  "Saada, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Bouarfa, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Laattaouia, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Abderrazak, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ras el Ma, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Belkhir, skhirat": {
+    "lat": null,
+    "lon": null
+  },
+  "Touabel, tetouan": {
+    "lat": 35.5806121,
+    "lon": -5.345647
+  },
+  "Dar Si Aissa, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Mellah, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ahl Angad, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Oulad Hassoune, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "El Qods, oujda": {
+    "lat": 34.6581521,
+    "lon": -1.8986582
+  },
+  "Hay Ennasr, oujda": {
+    "lat": 34.7112994,
+    "lon": -1.8916126
+  },
+  "Ait Sidi Daoud, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Fes City Center, fes": {
+    "lat": null,
+    "lon": null
+  },
+  "Zemmouri, tanger": {
+    "lat": 35.7358704,
+    "lon": -5.8739598
+  },
+  "Bni Boufrah, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Haouzia, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Beausite, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Arset Moulay Bouaazza, marrakech": {
+    "lat": null,
+    "lon": null
+  },
+  "Ouislane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Oulad Frej, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Al Hadika, casablanca": {
+    "lat": 33.603,
+    "lon": -7.531
+  },
+  "M'nabha, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Anjra, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Arset El Houta, marrakech": {
+    "lat": 31.6303562,
+    "lon": -7.9844258
+  },
+  "El Mrabet, tanger": {
+    "lat": 35.4142296,
+    "lon": -5.3846125
+  },
+  "Douar Lareïch, essaouira": {
+    "lat": null,
+    "lon": null
+  },
+  "Amsernate, agadir": {
+    "lat": 30.4152918,
+    "lon": -9.5754482
+  },
+  "Val Fleury, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Nouvelle Ville, fes": {
+    "lat": 34.0343137,
+    "lon": -4.9980042
+  },
+  "Riad Essalam, el jadida": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Smail, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Taourirt, aourir": {
+    "lat": null,
+    "lon": null
+  },
+  "Mehdia, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Aharrarine, tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "Diour Chouhada, khemisset": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay ez zaitoune, meknes": {
+    "lat": null,
+    "lon": null
+  },
+  "Rommani, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Martil, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Oasis, benslimane": {
+    "lat": 33.8222757,
+    "lon": -7.1400608
+  },
+  "Aïn Harrouda, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Zone Industrielle Ain Chkef, fes": {
+    "lat": 33.9862016,
+    "lon": -5.0765601
+  },
+  "Al Azhar, casablanca": {
+    "lat": 33.5497017,
+    "lon": -7.692951
+  },
+  "Agadir, agadir": {
+    "lat": 30.4205162,
+    "lon": -9.5838532
+  },
+  "Benslimane, benslimane": {
+    "lat": 33.6228983,
+    "lon": -7.1267176
+  },
+  "Zone Industrielle Moulay Rachid, casablanca": {
+    "lat": 33.5708191,
+    "lon": -7.524116
+  },
+  "Taghzout, taghazout": {
+    "lat": null,
+    "lon": null
+  },
+  "Zagora, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ahmar Laglalcha, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Agadir Melloul, ait melloul": {
+    "lat": 30.3518199,
+    "lon": -9.5376646
+  },
+  "Sidi Lyamani, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Mrija, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ain Mezouar, marrakech": {
+    "lat": 31.6273542,
+    "lon": -8.0377649
+  },
+  "Centre ville, el jadida": {
+    "lat": 33.2500229,
+    "lon": -8.5018101
+  },
+  "Hay Al Qods, casablanca": {
+    "lat": 33.2312928,
+    "lon": -8.4959894
+  },
+  "Al Kodia, el jadida": {
+    "lat": null,
+    "lon": null
+  },
+  "Ville Nouvelle, agadir": {
+    "lat": 31.5016756,
+    "lon": -9.7587161
+  },
+  "Foum El Oued, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Azla, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Al Kassam, dakhla": {
+    "lat": 23.7356024,
+    "lon": -15.9148744
+  },
+  "Zone Industrielle Saniat Sbihi, sale": {
+    "lat": null,
+    "lon": null
+  },
+  "Riad 1, mohammedia": {
+    "lat": null,
+    "lon": null
+  },
+  "Oulad Settout, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Zaïo, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Souk Sebt Ouled Nemma, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "El Oued, tanger": {
+    "lat": 34.9065108,
+    "lon": -3.8907366
+  },
+  "Tagleft, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Oum Rabia, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Val Fleuri, kenitra": {
+    "lat": 34.2597718,
+    "lon": -6.597086
+  },
+  "Sidi Rahhal, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Béni Yakhlef, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Lot Wouroud, khemisset": {
+    "lat": null,
+    "lon": null
+  },
+  "Ouirgane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Bir Rami Ouest, kenitra": {
+    "lat": 34.2568965,
+    "lon": -6.6049541
+  },
+  "CGI, khemisset": {
+    "lat": null,
+    "lon": null
+  },
+  "Lot Tadart, khemisset": {
+    "lat": null,
+    "lon": null
+  },
+  "Bled, tetouan": {
+    "lat": 35.1687988,
+    "lon": -5.2629296
+  },
+  "Sabaa Aiyoun, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Mghogha, tanger": {
+    "lat": 35.7487231,
+    "lon": -5.7794545
+  },
+  "Oued Rommane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sahel Oulad H'riz, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Essalam, dakhla": {
+    "lat": 23.6992023,
+    "lon": -15.9311493
+  },
+  "Jbel Lahbib, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Imsouane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Zemrane Charqia, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay salam, oujda": {
+    "lat": 34.6809672,
+    "lon": -1.886455
+  },
+  "Azrou, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Farah, fes": {
+    "lat": 34.0229234,
+    "lon": -5.0132282
+  },
+  "Hay Zobir, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Rmila, marrakech": {
+    "lat": 31.728185,
+    "lon": -7.9616311
+  },
+  "Inzegan, inezgane": {
+    "lat": null,
+    "lon": null
+  },
+  "Mont Fleuri, fes": {
+    "lat": 34.0164884,
+    "lon": -4.9900381
+  },
+  "Ahdil, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "El Beddouza, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Maihta, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Nassim 2, casablanca": {
+    "lat": 33.2378558,
+    "lon": -8.5226331
+  },
+  "Ait Ikkou, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Idari, khemisset": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Moussa Ben Ali, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Arekmane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Port, el jadida": {
+    "lat": 33.2551514,
+    "lon": -8.5003305
+  },
+  "Mirleft, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Saïdia, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Kouilma, tetouan": {
+    "lat": 35.5623742,
+    "lon": -5.3495173
+  },
+  "Driouch, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Les Crêtes, casablanca": {
+    "lat": 33.5495136,
+    "lon": -7.624092
+  },
+  "Val d'or, temara": {
+    "lat": 33.9006456,
+    "lon": -6.9884357
+  },
+  "Bab Marzouka, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Bni Ykhlef, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "M'haya, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ain Sbit, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Médiouna, mediouna": {
+    "lat": 33.4579747,
+    "lon": -7.516905
+  },
+  "Lusitania, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Mallalienne, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Youssef, marrakech": {
+    "lat": 31.6090052,
+    "lon": -7.9679007
+  },
+  "Imzouren, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "La Vilette, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Ain Errouz, skhirat": {
+    "lat": null,
+    "lon": null
+  },
+  "Quartier Aérodrome, el jadida": {
+    "lat": null,
+    "lon": null
+  },
+  "Bourgogne Est, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Ain Amiyer, fes": {
+    "lat": null,
+    "lon": null
+  },
+  "Midelt, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "El Kelâa des Sraghna, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Aquouass Briech, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Belfaa, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Ghanem, marrakech": {
+    "lat": 31.6688969,
+    "lon": -8.0420239
+  },
+  "Jaidate, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ain Borja, casablanca": {
+    "lat": 33.5803751,
+    "lon": -7.5918549
+  },
+  "Branes 2, tanger": {
+    "lat": 35.7470171,
+    "lon": -5.8673859
+  },
+  "Azib Haj Kaddour, tanger": {
+    "lat": null,
+    "lon": null
+  },
+  "Mellila, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Kasbah, skhirat": {
+    "lat": 33.8878599,
+    "lon": -7.0127349
+  },
+  "Benjdia, casablanca": {
+    "lat": null,
+    "lon": null
+  },
+  "Wad El Bacha, safi": {
+    "lat": 32.3091149,
+    "lon": -9.235227
+  },
+  "Sidi Ouassay, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Riad isli, oujda": {
+    "lat": null,
+    "lon": null
+  },
+  "Quartier Administratif, rabat": {
+    "lat": 34.013428,
+    "lon": -6.8263102
+  },
+  "El Jadida, el jadida": {
+    "lat": 33.2293229,
+    "lon": -8.4993567
+  },
+  "Al Irfane, rabat": {
+    "lat": 33.9816535,
+    "lon": -6.8646296
+  },
+  "Al Bahraoyine, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Bibi, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Jemaa Shaim, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Saada 1, marrakech": {
+    "lat": 32.2961833,
+    "lon": -9.2214133
+  },
+  "Wilaya, tetouan": {
+    "lat": 35.5895827,
+    "lon": -5.3408916
+  },
+  "Majjat, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Bni Sidel Louta, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Assanaouber, bouznika": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay salam, meknes": {
+    "lat": 33.8940706,
+    "lon": -5.5816543
+  },
+  "Sidi Bennour, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Andalous, oujda": {
+    "lat": 34.6598343,
+    "lon": -1.8866257
+  },
+  "Route se Sefrou, fes": {
+    "lat": 33.8970824,
+    "lon": -4.9846771
+  },
+  "Ait Kamra, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ain Leuh, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Demnate, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Malloussa, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Boujdade, tetouan": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Ifni, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Oued Laou, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Inbiat, sale": {
+    "lat": 34.0581039,
+    "lon": -6.7779803
+  },
+  "Isly, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Taboula, tetouan": {
+    "lat": 35.5685697,
+    "lon": -5.4013725
+  },
+  "Ouazzane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Founti, agadir": {
+    "lat": null,
+    "lon": null
+  },
+  "Bouchouaf, nador": {
+    "lat": 35.1595252,
+    "lon": -2.934147
+  },
+  "Kawki, safi": {
+    "lat": null,
+    "lon": null
+  },
+  "Al Aaroui, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Iziki, marrakech": {
+    "lat": 31.6277712,
+    "lon": -8.0594287
+  },
+  "Lazaret, oujda": {
+    "lat": 34.6838082,
+    "lon": -1.8780426
+  },
+  "Bourmana, fes": {
+    "lat": null,
+    "lon": null
+  },
+  "Quartier Soufal, benslimane": {
+    "lat": null,
+    "lon": null
+  },
+  "Alouidane, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Al Massira, dakhla": {
+    "lat": 23.6874341,
+    "lon": -15.9407288
+  },
+  "Hay Anas, safi": {
+    "lat": 32.2823611,
+    "lon": -9.2372705
+  },
+  "Tamri, tamri": {
+    "lat": 30.7000937,
+    "lon": -9.8254895
+  },
+  "Zitoune, oujda": {
+    "lat": 34.6738279,
+    "lon": -1.8866757
+  },
+  "Abattoirs, agadir": {
+    "lat": 30.4098781,
+    "lon": -9.5894001
+  },
+  "Errachidia, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Dayat Aoua, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Chenguite, safi": {
+    "lat": null,
+    "lon": null
+  },
+  "Goulmima, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "El Matar (Cité Aviation), safi": {
+    "lat": null,
+    "lon": null
+  },
+  "Najmat Al Janoub, el jadida": {
+    "lat": 33.2373518,
+    "lon": -8.5321031
+  },
+  "Tissa, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Ouled Berhil, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Saâida 1 et 2, safi": {
+    "lat": null,
+    "lon": null
+  },
+  "Korat Essba, tetouan": {
+    "lat": null,
+    "lon": null
+  },
+  "Jaadar, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Temara plage, temara": {
+    "lat": 33.8655988,
+    "lon": -7.0121832
+  },
+  "Amskroud, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Mettouh, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Bir Ennasr, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Temara, temara": {
+    "lat": 33.9174789,
+    "lon": -6.9307933
+  },
+  "Hay Chrifa, casablanca": {
+    "lat": 33.5349779,
+    "lon": -7.609844
+  },
+  "Oukaimden, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Izdihar, marrakech": {
+    "lat": 31.6748384,
+    "lon": -8.0257092
+  },
+  "Ait Amira, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Riyad Extension, rabat": {
+    "lat": null,
+    "lon": null
+  },
+  "Mouilha, el jadida": {
+    "lat": 33.2510203,
+    "lon": -8.5200616
+  },
+  "Bni Drar, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Comatrav, temara": {
+    "lat": null,
+    "lon": null
+  },
+  "Al fath, skhirat": {
+    "lat": 33.9000669,
+    "lon": -6.9340574
+  },
+  "Bled El Gharbi, sale": {
+    "lat": null,
+    "lon": null
+  },
+  "Brachoua, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Derb Ghalef, el jadida": {
+    "lat": null,
+    "lon": null
+  },
+  "Bled Eljed, safi": {
+    "lat": null,
+    "lon": null
+  },
+  "Haut Founty, agadir": {
+    "lat": 30.399291,
+    "lon": -9.5784304
+  },
+  "Jawhara, safi": {
+    "lat": 31.6555163,
+    "lon": -8.017901
+  },
+  "Moulay Brahim, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Moussa Lhamri, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Lekhiam, agadir": {
+    "lat": null,
+    "lon": null
+  },
+  "Sidi Bouzid, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Dar Touzani, casablanca": {
+    "lat": 33.5489272,
+    "lon": -7.5864876
+  },
+  "Hay Al Horria, mohammedia": {
+    "lat": null,
+    "lon": null
+  },
+  "Bab Sbaa, essaouira": {
+    "lat": 31.5113477,
+    "lon": -9.7698234
+  },
+  "Hay Chouhada, marrakech": {
+    "lat": 31.5947618,
+    "lon": -7.9603063
+  },
+  "Fquih ben Saleh, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "M'sick, autre": {
+    "lat": null,
+    "lon": null
+  },
+  "Hay Arrahma, casablanca": {
+    "lat": 33.5314403,
+    "lon": -7.7181929
+  }
+}
