@@ -15,6 +15,9 @@ projet-foncier-maroc/
 │   ├── 02_data_preparation.ipynb         # Préparation anti-fuite (5 037 × 34, encodage/imputation/RFECV)
 │   ├── 04_modelisation_4_modeles.ipynb   # Modélisation (Ridge, Arbre, RF, HistGB) + CV + Permutation + SHAP
 │   └── 05_sentinel2_tache_urbaine.ipynb  # Sentinel-2 L2A (2019 vs 2026) : 12 pôles urbains du Maroc (+ grille nationale)
+├── src/
+│   ├── scraper_avito_complet.py          # Script autonome Avito (multithreadé, référence hors notebook)
+│   └── scraper_mubawab.py                # Script autonome Mubawab (anti-détection, référence hors notebook)
 ├── app/
 │   ├── app.py                            # Application web Streamlit + Folium (4 onglets)
 │   ├── modele.joblib                     # Pipeline Random Forest final sérialisé

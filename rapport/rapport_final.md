@@ -203,7 +203,7 @@ streamlit run app/app.py
 ## 8. Organisation finale du dépôt
 
 - **`notebooks/`** : pipeline complet numéroté (`01_scraping`, `02_eda`, `02_data_preparation`, `04_modelisation_4_modeles`, `05_sentinel2_tache_urbaine`).
-- **`src/`** : scripts Python de scraping et de fusion.
+- **`src/`** : scripts autonomes de collecte (`scraper_avito_complet.py`, `scraper_mubawab.py`).
 - **`data/raw/`** & **`data/processed/`** : données actives (caches UTF-8 `geocode_cache.json` et `pente_cache.json`, dataset final `5 037 × 34`).
 - **`docs/`** & **`docs/images/`** : rapports CSV reproductibles et figures finales actives.
 - **`models/`** : fiche modèle (`fiche_modele.md`).
