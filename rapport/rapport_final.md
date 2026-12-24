@@ -1,8 +1,8 @@
-# Rapport Final — Projet Data Science & SIG (Sujet 10)
+# Rapport Final — Projet Data Science (Sujet 10)
 ## Prix du foncier et des terrains en périphérie urbaine au Maroc
 
 **Équipe (binôme)** : EL MOUNIR Basma & ABERGHAZ Fatima Zahra  
-**Institution** : EHTP — 2ᵉ année Génie Informatique et Systèmes (GIS)  
+**Institution** : EHTP — 2ᵉ année Systèmes Informatiques et géomatiques  (GIS)  
 **Date** : 24 décembre 2026  
 **Méthodologie** : CRISP-DM (6 phases)  
 
