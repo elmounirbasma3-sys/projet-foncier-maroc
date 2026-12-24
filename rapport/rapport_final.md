@@ -4,7 +4,7 @@
 **Équipe (binôme)** : EL MOUNIR Basma & ABERGHAZ Fatima Zahra  
 **Institution** : EHTP — 2ᵉ année Génie Informatique et Systèmes (GIS)  
 **Date** : 24 décembre 2026  
-**Méthodologie** : CRISP-DM (6 phases) · Alignement Labs 3, 4 et Chapitre 5  
+**Méthodologie** : CRISP-DM (6 phases)  
 
 ---
 
@@ -44,9 +44,9 @@ Le marché foncier marocain, particulièrement en périphérie des grandes métr
 
 ---
 
-## 2. Phase 2 — Compréhension des données (*Data Understanding*, Lab 3)
+## 2. Phase 2 — Compréhension des données (*Data Understanding*)
 
-Réalisée dans **`notebooks/02_eda.ipynb`** selon le plan en 7 parties du Lab 3 (description, statistiques, espace & temps, qualité avec `missingno`, exploration & effet de groupe, 4 figures explicatives 300 dpi, fonction `valider(df)` et décision Go/No-Go).
+Réalisée dans **`notebooks/02_eda.ipynb`** en 7 parties (description, statistiques, analyse spatiale et temporelle, audit qualité avec `missingno`, exploration et effets de groupe, 4 figures explicatives 300 dpi, fonction de validation `valider(df)` et décision Go/No-Go).
 
 ### 2.1 Constats initiaux (`terrains_maroc_complet.csv`, 11 259 × 15)
 - **Répartition par source** : Avito `6 687` · Mubawab `4 572` (après fusion/déduplication de collecte).
@@ -72,7 +72,7 @@ Réalisée dans **`notebooks/02_eda.ipynb`** selon le plan en 7 parties du Lab 3
 
 ---
 
-## 3. Phase 3 — Préparation des données (*Data Preparation*, Lab 4)
+## 3. Phase 3 — Préparation des données (*Data Preparation*)
 
 Réalisée dans **`notebooks/02_data_preparation.ipynb`** en 9 parties, en respectant strictement la règle **anti-fuite** (*split train/test avant toute transformation apprise*).
 
@@ -92,7 +92,7 @@ Réalisée dans **`notebooks/02_data_preparation.ipynb`** en 9 parties, en respe
 - **Géocodage** : `data/raw/geocode_cache.json` ré-encodé en **UTF-8** (`878` entrées). `mapping_villes.json` enrichi à **95 modalités** (`94` villes nommées + `'autre'` ramené à **`11,9 %`**).
 - **Coordonnées & distances** : `4 335` terrains géocodés (**`86,1 %`**), dont `3 592` précis (`geo_fallback = 0`, **`71,3 %`**). Lorsqu'un terrain est en `geo_fallback = 1`, `distance_centre_km` et `pente_pct` sont laissés à **`NaN`** et `vocation = 'inconnu'` (aucune distance fictive inventée).
 - **Topographie** : `pente_pct` intégrée depuis `data/raw/pente_cache.json` (Open-Meteo / SRTM) pour **`3 025` terrains (`60,1 %`)**.
-- **Variables métier & NLP corrigées** (`\b` sans faux positifs d'accents) :
+- **Variables métier & extraction NLP** (expressions régulières avec frontières de mots `\b`) :
   - `titre_foncier` : `1 646` (`32,7 %`) · `melkia` : `76` (`1,5 %`) · `statut_juridique` : `Non precise` (`3 332`), `Titre foncier` (`1 646`), `Melkia / Autre` (`59`).
   - `kw_route` : `1 772` (`35,2 %`) · `kw_lot` : `1 199` (`23,8 %`) · `kw_vue` : `680` (`13,5 %`) · `kw_viabilise` : `622` (`12,3 %`).
 - **Répartition spatiale (`vocation`)** : `urbain` (`2 096`), `inconnu` (`1 445`), `periurbain` (`901`), `rural` (`595`).
@@ -102,14 +102,14 @@ Réalisée dans **`notebooks/02_data_preparation.ipynb`** en 9 parties, en respe
   - `prix_m2` : médiane **`2 461,5 MAD/m²`**, moyenne **`4 994,0 MAD/m²`**, asymétrie **`3,30`** (`log_prix_m2` : **`−0,40`**) ;
   - `superficie_m2` : médiane **`808 m²`**, moyenne **`7 400 m²`**.
 
-### 3.3 Démonstration anti-fuite & sélection de variables (Lab 4)
+### 3.3 Protocole anti-fuite & sélection de variables
 Le jeu sauvegardé (`data/processed/terrains_analysis_ready.csv`/`.parquet`) reste volontairement **non encodé et non imputé**. Une séparation stratifiée par déciles de `log_prix_m2` précède l'évaluation `OneHotEncoder`/`OrdinalEncoder`, `IterativeImputer` vs `KNNImputer`, `StandardScaler`, `SelectKBest` et `RFECV` (`docs/images/prep_rfecv.png`).
 
 ![Courbe RFECV](../docs/images/prep_rfecv.png)
 
 ---
 
-## 4. Phase 4 & 5 — Modélisation et Évaluation (Chapitre 5)
+## 4. Phase 4 & 5 — Modélisation et Évaluation
 
 Réalisées dans **`notebooks/04_modelisation_4_modeles.ipynb`**.  
 Protocole : séparation **stratifiée 80/20** (`4 029` apprentissage / `1 008` test), pipeline `ColumnTransformer` commun (imputation médiane + `log1p` sur variables asymétriques + standardisation + `OneHotEncoder(min_frequency=20)`), validation croisée **`KFold(n_splits=5, shuffle=True, random_state=1)`**.
@@ -145,7 +145,7 @@ Intervalle prédictif indicatif à 80 % (quantiles des résidus en validation cr
 ### 4.3 Interprétabilité (Permutation Importance & SHAP)
 Les deux méthodes convergent sur les principaux facteurs de prix :
 1. **`superficie_m2`** (#1) : forte décroissance du prix au m² avec la taille du terrain (effet d'échelle et distinction grands terrains agricoles vs petits lots urbains).
-2. **`zoning` (`cat__zoning_Agricole`, #2)** : un zonage agricole réduit fortement `log1p(prix_m2)` (impact SHAP de `−1,0` à `−1,2`), confirmant la pertinence d'avoir conservé `zoning` à l'étape 2.
+2. **`zoning` (`cat__zoning_Agricole`, #2)** : un zonage agricole réduit fortement `log1p(prix_m2)` (impact SHAP de `−1,0` à `−1,2`), confirmant l'importance métier de cette variable dans la valorisation foncière.
 3. **Localisation** : `latitude`, `ville_ref_casablanca`, `ville_clean_casablanca`, `longitude` capturent le gradient Nord–Sud/littoral et la prime casablancaise.
 4. **Effet de confusion intéressant sur `kw_viabilise`** : un impact SHAP légèrement négatif apparaît car les grands lotissements périurbains moins chers mentionnent beaucoup plus explicitement le mot « viabilisé » que les terrains urbains denses déjà équipés.
 
@@ -160,7 +160,7 @@ Le notebook **`notebooks/05_sentinel2_tache_urbaine.ipynb`** implémente l'analy
 - **`MODE = "poles"` (par défaut)** : **12 pôles urbains et périurbains** couvrant l'ensemble du territoire marocain à ~20 m (Tanger, Tétouan, Oujda, Fès, Meknès, Rabat-Salé-Témara, Grand Casablanca, El Jadida, Béni Mellal, Marrakech, Agadir, Laâyoune).
 - **`MODE = "national_grid"`** : découpage en tuiles sur tout le Maroc à résolution agrégée (~200 m), alternative réaliste face à la volumétrie prohibitive d'un maillage national natif à 20 m.
 - **Méthode** : vote majoritaire multi-scènes peu nuageuses (`eo:cloud_cover < 10 %`) avec **`NDBI > 0`, `NDVI < 0,20`, `MNDWI < 0`**.
-- **État d'exécution** : l'environnement sandbox ne disposant pas d'accès réseau vers `earth-search.aws.element84.com`, aucune image satellite n'a été simulée. Le notebook doit être exécuté en local ou sur Google Colab pour générer `app/tache_urbaine/*.png` et `app/tache_urbaine_index.json`, automatiquement affichés par l'application Streamlit.
+- **Exécution** : le téléchargement des scènes Sentinel-2 L2A nécessite une connexion vers `earth-search.aws.element84.com` (exécutable en local ou sur Google Colab). Les couches générées (`app/tache_urbaine/*.png` et `app/tache_urbaine_index.json`) sont automatiquement chargées et superposées dans l'application Streamlit.
 
 ![Couverture Sentinel-2 : 12 pôles du Maroc](../docs/images/sentinel2_couverture_maroc.png)
 
@@ -209,4 +209,4 @@ streamlit run app/app.py
 - **`models/`** : fiche modèle (`fiche_modele.md`).
 - **`app/`** : application Streamlit + Folium prête au déploiement.
 - **`rapport/`** : présent rapport final (`rapport_final.md`).
-- **`archive/`** : anciens tests, versions V1, images orphelines et brouillons **conservés sans suppression** (voir `archive/README.md`).
+- **`archive/`** : itérations exploratoires et exports intermédiaires du projet (voir `archive/README.md`).

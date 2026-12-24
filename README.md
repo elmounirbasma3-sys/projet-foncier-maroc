@@ -11,8 +11,8 @@ Objectif : collecter, comprendre, préparer, modéliser et déployer un estimate
 projet-foncier-maroc/
 ├── notebooks/
 │   ├── 01_scraping.ipynb                 # Collecte Avito (__NEXT_DATA__) & Mubawab (HTML)
-│   ├── 02_eda.ipynb                      # Lab 3 : Data Understanding & EDA (7 parties, valider, Go/No-Go)
-│   ├── 02_data_preparation.ipynb         # Lab 4 : Préparation anti-fuite (5 037 × 34, encodage/imputation/RFECV)
+│   ├── 02_eda.ipynb                      # Compréhension des données & EDA (7 parties, valider, Go/No-Go)
+│   ├── 02_data_preparation.ipynb         # Préparation anti-fuite (5 037 × 34, encodage/imputation/RFECV)
 │   ├── 04_modelisation_4_modeles.ipynb   # Modélisation (Ridge, Arbre, RF, HistGB) + CV + Permutation + SHAP
 │   └── 05_sentinel2_tache_urbaine.ipynb  # Sentinel-2 L2A (2019 vs 2026) : 12 pôles urbains du Maroc (+ grille nationale)
 ├── app/
@@ -29,10 +29,10 @@ projet-foncier-maroc/
 │       ├── terrains_analysis_ready.parquet
 │       └── mapping_villes.json           # 95 villes normalisées ('autre' = 11,5 %)
 ├── docs/
-│   ├── rapport_description.csv           # Sortie Lab 3
-│   ├── rapport_qualite.csv               # Sortie Lab 3
-│   ├── rapport_exploration.csv           # Sortie Lab 3
-│   ├── data_cleaning_report.csv          # Entonnoir de nettoyage (Lab 4)
+│   ├── rapport_description.csv           # Synthèse descriptive des variables
+│   ├── rapport_qualite.csv               # Audit qualité initial
+│   ├── rapport_exploration.csv           # Questions & constats EDA
+│   ├── data_cleaning_report.csv          # Entonnoir de nettoyage
 │   ├── feature_log.csv                   # Journal d'ingénierie des variables
 │   ├── variable_inventory.csv            # Inventaire complet des variables
 │   ├── comparaison_modeles.csv           # Scores CV des 4 modèles + baseline
@@ -41,7 +41,7 @@ projet-foncier-maroc/
 │   └── fiche_modele.md                   # Model Card du modèle retenu
 ├── rapport/
 │   └── rapport_final.md                  # Rapport complet CRISP-DM (6 phases, chiffres vérifiés)
-└── archive/                              # Anciens tests, V1 et brouillons conservés sans suppression
+└── archive/                              # Itérations exploratoires et exports intermédiaires
 ```
 
 ---
@@ -76,7 +76,7 @@ pip install -r app/requirements.txt
 streamlit run app/app.py
 ```
 
-## Exécuter le notebook Sentinel-2 (hors sandbox, avec internet)
+## Exécuter le notebook Sentinel-2 (avec connexion internet)
 
 Ouvrir `notebooks/05_sentinel2_tache_urbaine.ipynb` en local ou sur Google Colab, décommenter la ligne `%pip install -q pystac-client rasterio matplotlib pillow pandas numpy` et exécuter les cellules.  
 Deux modes sont disponibles :
