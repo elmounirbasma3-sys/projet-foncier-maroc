@@ -1,0 +1,13 @@
+﻿zone,file,bounds,bati_2019_km2,bati_2026_km2,extension_km2,croissance_pct
+tanger,tache_urbaine/tanger.png,"[[35.68, -5.95], [35.84, -5.68]]",74.4,154.62,92.65,107.8
+tetouan,tache_urbaine/tetouan.png,"[[35.5, -5.48], [35.66, -5.24]]",121.44,85.32,11.11,-29.7
+oujda,tache_urbaine/oujda.png,"[[34.6, -2.02], [34.76, -1.78]]",355.1,357.97,16.73,0.8
+fes,tache_urbaine/fes.png,"[[33.95, -5.12], [34.12, -4.86]]",347.42,77.03,4.32,-77.8
+meknes,tache_urbaine/meknes.png,"[[33.81, -5.67], [33.97, -5.42]]",216.05,215.42,41.04,-0.3
+rabat_sale_temara,tache_urbaine/rabat_sale_temara.png,"[[33.86, -6.98], [34.12, -6.7]]",154.51,305.55,186.8,97.7
+grand_casablanca,tache_urbaine/grand_casablanca.png,"[[33.42, -7.78], [33.66, -7.42]]",35.22,546.33,516.67,1451.2
+el_jadida,tache_urbaine/el_jadida.png,"[[33.16, -8.62], [33.32, -8.38]]",104.71,105.56,24.4,0.8
+beni_mellal,tache_urbaine/beni_mellal.png,"[[32.26, -6.48], [32.42, -6.22]]",152.3,151.47,34.91,-0.5
+marrakech,tache_urbaine/marrakech.png,"[[31.52, -8.16], [31.74, -7.84]]",489.85,497.29,61.12,1.5
+agadir,tache_urbaine/agadir.png,"[[30.32, -9.66], [30.52, -9.38]]",468.73,455.88,15.09,-2.7
+laayoune,tache_urbaine/laayoune.png,"[[27.05, -13.3], [27.22, -13.08]]",4.93,6.11,1.21,23.9

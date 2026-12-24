@@ -1,0 +1,206 @@
+{
+  "tanger": {
+    "file": "tache_urbaine/tanger.png",
+    "bounds": [
+      [
+        35.68,
+        -5.95
+      ],
+      [
+        35.84,
+        -5.68
+      ]
+    ],
+    "bati_2019_km2": 74.4,
+    "bati_2026_km2": 154.62,
+    "extension_km2": 92.65,
+    "croissance_pct": 107.8
+  },
+  "tetouan": {
+    "file": "tache_urbaine/tetouan.png",
+    "bounds": [
+      [
+        35.5,
+        -5.48
+      ],
+      [
+        35.66,
+        -5.24
+      ]
+    ],
+    "bati_2019_km2": 121.44,
+    "bati_2026_km2": 85.32,
+    "extension_km2": 11.11,
+    "croissance_pct": -29.7
+  },
+  "oujda": {
+    "file": "tache_urbaine/oujda.png",
+    "bounds": [
+      [
+        34.6,
+        -2.02
+      ],
+      [
+        34.76,
+        -1.78
+      ]
+    ],
+    "bati_2019_km2": 355.1,
+    "bati_2026_km2": 357.97,
+    "extension_km2": 16.73,
+    "croissance_pct": 0.8
+  },
+  "fes": {
+    "file": "tache_urbaine/fes.png",
+    "bounds": [
+      [
+        33.95,
+        -5.12
+      ],
+      [
+        34.12,
+        -4.86
+      ]
+    ],
+    "bati_2019_km2": 347.42,
+    "bati_2026_km2": 77.03,
+    "extension_km2": 4.32,
+    "croissance_pct": -77.8
+  },
+  "meknes": {
+    "file": "tache_urbaine/meknes.png",
+    "bounds": [
+      [
+        33.81,
+        -5.67
+      ],
+      [
+        33.97,
+        -5.42
+      ]
+    ],
+    "bati_2019_km2": 216.05,
+    "bati_2026_km2": 215.42,
+    "extension_km2": 41.04,
+    "croissance_pct": -0.3
+  },
+  "rabat_sale_temara": {
+    "file": "tache_urbaine/rabat_sale_temara.png",
+    "bounds": [
+      [
+        33.86,
+        -6.98
+      ],
+      [
+        34.12,
+        -6.7
+      ]
+    ],
+    "bati_2019_km2": 154.51,
+    "bati_2026_km2": 305.55,
+    "extension_km2": 186.8,
+    "croissance_pct": 97.7
+  },
+  "grand_casablanca": {
+    "file": "tache_urbaine/grand_casablanca.png",
+    "bounds": [
+      [
+        33.42,
+        -7.78
+      ],
+      [
+        33.66,
+        -7.42
+      ]
+    ],
+    "bati_2019_km2": 35.22,
+    "bati_2026_km2": 546.33,
+    "extension_km2": 516.67,
+    "croissance_pct": 1451.2
+  },
+  "el_jadida": {
+    "file": "tache_urbaine/el_jadida.png",
+    "bounds": [
+      [
+        33.16,
+        -8.62
+      ],
+      [
+        33.32,
+        -8.38
+      ]
+    ],
+    "bati_2019_km2": 104.71,
+    "bati_2026_km2": 105.56,
+    "extension_km2": 24.4,
+    "croissance_pct": 0.8
+  },
+  "beni_mellal": {
+    "file": "tache_urbaine/beni_mellal.png",
+    "bounds": [
+      [
+        32.26,
+        -6.48
+      ],
+      [
+        32.42,
+        -6.22
+      ]
+    ],
+    "bati_2019_km2": 152.3,
+    "bati_2026_km2": 151.47,
+    "extension_km2": 34.91,
+    "croissance_pct": -0.5
+  },
+  "marrakech": {
+    "file": "tache_urbaine/marrakech.png",
+    "bounds": [
+      [
+        31.52,
+        -8.16
+      ],
+      [
+        31.74,
+        -7.84
+      ]
+    ],
+    "bati_2019_km2": 489.85,
+    "bati_2026_km2": 497.29,
+    "extension_km2": 61.12,
+    "croissance_pct": 1.5
+  },
+  "agadir": {
+    "file": "tache_urbaine/agadir.png",
+    "bounds": [
+      [
+        30.32,
+        -9.66
+      ],
+      [
+        30.52,
+        -9.38
+      ]
+    ],
+    "bati_2019_km2": 468.73,
+    "bati_2026_km2": 455.88,
+    "extension_km2": 15.09,
+    "croissance_pct": -2.7
+  },
+  "laayoune": {
+    "file": "tache_urbaine/laayoune.png",
+    "bounds": [
+      [
+        27.05,
+        -13.3
+      ],
+      [
+        27.22,
+        -13.08
+      ]
+    ],
+    "bati_2019_km2": 4.93,
+    "bati_2026_km2": 6.11,
+    "extension_km2": 1.21,
+    "croissance_pct": 23.9
+  }
+}
