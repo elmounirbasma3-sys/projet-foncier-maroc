@@ -1,8 +1,12 @@
 ﻿etape,action,lignes_avant,lignes_apres,lignes_perdues,justification
-SELECT,Colonnes pertinentes,11259,11259,0,15 colonnes liées à la question
-CLEAN,Drop prix manquant (MNAR),11259,8147,3112,prix 'sur demande' dépend de la valeur
-CLEAN,Drop surface manquante (post-regex),8147,7589,558,MCAR résiduel
-CLEAN,Quartier → 'non_precise' + flag,7589,7589,0,MAR; was_missing conservé
-CLEAN,Doublons exacts,7589,7589,0,même annonce en pagination
-CLEAN,Doublons inter-sources,7589,6904,685,même terrain cross-posté
-CLEAN,Exclusion hors scope,6904,5576,1328,seuils métier validés vs marché (inclut rural 20-50 et prestige jusqu'à 80k)
+SELECT,Colonnes pertinentes,11259,11259,0,15 colonnes liées à la problématique
+CLEAN,Filtrage type_terrain (terrains seuls),11259,10040,1219,"exclusion Villas, Maisons, Appartements, Vélos, Voitures, etc."
+CLEAN,Exclusion annonces recherche/location,10040,10022,18,hors vente de terrain
+CLEAN,Drop prix_total manquant (MNAR),10022,7088,2934,prix 'sur demande' : jamais d'imputation de la cible
+CLEAN,Drop superficie_m2 manquante (post-regex),7088,6951,137,surface introuvable même après regex stricte
+CLEAN,"Doublons exacts (source, id)",6951,6951,0,pagination
+CLEAN,Doublons inter-sources,6951,6360,591,même terrain cross-posté
+CLEAN,Exclusion hors domaine métier,6360,5037,1323,"prix_total∈[20k,100M], surface∈[50,100k m²], prix_m2∈[20,80k MAD/m²]"
+CLEAN,Quartier -> 'non_precise' + flag,5037,5037,0,MAR ; was_missing conservé
+CLEAN,Zoning -> 'Inconnu' + flag,5037,5037,0,MAR structurel (Mubawab) ; conservé car très discriminant
+CLEAN,type_vendeur -> 'Inconnu',5037,5037,0,MAR structurel (Mubawab)

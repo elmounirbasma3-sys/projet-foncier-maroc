@@ -1,11 +1,14 @@
 ﻿feature,formule,raison
-geo_fallback,1 si géocodage dégradé,2091 annonces marquées
-distance_centre_km,construct,feature engineering
-ville_ref,construct,feature engineering
-vocation,construct,feature engineering
-desc_length,construct,feature engineering
-kw_route,construct,feature engineering
-kw_viabilise,construct,feature engineering
-kw_vue,construct,feature engineering
-kw_lot,construct,feature engineering
-superficie_bin,construct,feature engineering
+geo_fallback,1 si centroïde/absent,Évite d'inventer distance_centre_km=0
+distance_centre_km,"geodesic(pt, grande ville)",Uniquement si geo_fallback=0
+vocation,seuils 5 km / 15 km,Ordinale : urbain < periurbain < rural (+ inconnu)
+pente_pct,cache Open-Meteo (SRTM),Variable topographique du Sujet 10
+titre_foncier,regex stricte ANCFCC,Séparé de melkia (droit coutumier)
+melkia,regex melkia/mulkia/adoul,Distinction juridique marocaine
+statut_juridique,Titre foncier / Melkia / Non precise,Synthèse catégorielle
+desc_length,len(titre + description),Richesse de l'annonce
+kw_route,regex  route/goudron/facade,Accessibilité
+kw_viabilise,regex  eau/electricite/viabilise,Corrigé (sans faux positifs 'beau/nouveau')
+kw_vue,regex  vue/mer/montagne/degage,Corrigé (sans faux positifs 'ferme/commerce')
+kw_lot,regex  lotissement/lot/parcelle,Terrain loti
+superficie_bin,pd.cut experts,Ordinale : <200 à >20k m²

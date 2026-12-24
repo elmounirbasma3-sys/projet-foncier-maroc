@@ -1,0 +1,6 @@
+﻿question,preuve,constat,suite
+Quel est le prix typique et la forme de la cible ?,"Médiane = 2,667 MAD/m², moyenne = 5,111 MAD/m² (skew = 3.28)",Distribution très asymétrique à droite,Utiliser log1p(prix_m2) comme cible et la médiane pour décrire
+La relation superficie → prix_m² est-elle linéaire ?,Pearson = -0.27 vs Spearman = -0.63 (Immeuble : -0.08),Relation décroissante monotone et non linéaire,"Privilégier des modèles non linéaires (forêt aléatoire, boosting) et/ou log(superficie)"
+Le zoning est-il discriminant pour le prix_m² ?,"Agricole ≈ 112 vs Immeuble ≈ 7,399 MAD/m²",Écart massif entre vocations foncières,Ne PAS supprimer zoning : conserver avec catégorie 'Inconnu'
+Les données sont-elles propres et homogènes ?,"1219 non-terrains, 60 suspicions ha/m², 1040 'Autre secteur'",Bruit important issu du scraping Avito/Mubawab,Nettoyer strictement dans 02_data_preparation.ipynb
+L'échelle spatiale modifie-t-elle la corrélation ?,Spearman annonce = -0.63 vs ville (≥30) = -0.61,Corrélation stable entre échelles mais très variable selon le zoning (effet de groupe),"Modéliser au niveau annonce et enrichir avec des variables locales (distance, route, pente)"

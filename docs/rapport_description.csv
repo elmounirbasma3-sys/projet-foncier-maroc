@@ -1,0 +1,16 @@
+﻿jeu,colonne,dtype,n_uniques,pct_manquants,exemple,unite,signification
+terrains_maroc_complet,source,str,2,0.0,avito,—,Plateforme d'origine (avito / mubawab)
+terrains_maroc_complet,id_annonce,str,11257,0.0,58951378.0,—,Identifiant unique sur la plateforme
+terrains_maroc_complet,url,str,11259,0.0,https://www.avito.ma/fr/oulfa/terrains_et_fermes/T,—,Lien vers l'annonce en ligne
+terrains_maroc_complet,titre,str,10434,0.0,Terrain en vente Oulfa Clinique Cheikh Zaid,—,Titre de l'annonce
+terrains_maroc_complet,description,str,11057,0.0,Je propose à la vente un terrain idéalement situé ,—,Texte descriptif libre
+terrains_maroc_complet,prix_total,float64,1668,27.6,3200000.0,MAD,Prix total demandé (en dirhams)
+terrains_maroc_complet,superficie_m2,float64,2356,9.0,3065.0,m²,Surface déclarée du bien (en m²)
+terrains_maroc_complet,ville,str,478,0.0,Casablanca,—,Ville brute extraite de l'annonce
+terrains_maroc_complet,quartier,str,993,25.1,Oulfa,—,Quartier ou secteur brut ('Autre secteur' = code caché)
+terrains_maroc_complet,type_terrain,str,36,0.0,Terrains et fermes,—,Catégorie plateforme (contient aussi non-terrains Avito)
+terrains_maroc_complet,zoning,str,6,63.3,Immeuble,—,"Zonage Avito (Villa, Agricole, Immeuble… ; vide Mubawab)"
+terrains_maroc_complet,titre_foncier,bool,2,0.0,True,booléen,Indicateur mot-clé (à séparer de melkia)
+terrains_maroc_complet,type_vendeur,str,2,40.6,STORE,—,PRIVATE ou STORE (Avito uniquement)
+terrains_maroc_complet,date_annonce,str,69,40.6,il y a 1 heure,texte relatif,Âge relatif de publication (Avito uniquement)
+terrains_maroc_complet,date_scraping,str,11259,0.0,2026-12-20T14:56:16.942636,ISO-8601,Horodatage de la collecte

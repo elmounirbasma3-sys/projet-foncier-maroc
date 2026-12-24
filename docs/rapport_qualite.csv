@@ -1,0 +1,14 @@
+﻿variable,manquant_%,invalides,aberrantes,statut,decision
+id_annonce,0.0,2,0,Attention,Reconstruire les 2 ID depuis l'URL et lire en str
+type_terrain,0.0,1219,0,Problème,Filtrer pour ne garder que Terrain et Terrains et fermes
+titre,0.0,32,0,Attention,Exclure les annonces 'recherche / à louer'
+prix_total,27.6,0,0,Problème,MNAR/MAR : supprimer les lignes sans prix (cible)
+superficie_m2,9.0,66,0,Problème,"Recoder 0 en NaN, corriger regex ha/m², supprimer résiduel"
+prix_m2 (dérivée),33.2,0,867,Attention,"Filtrer seuils métier [20, 80 000] MAD/m² + log1p"
+ville,0.0,0,0,Attention,Normaliser (accents/casse) et enrichir mapping_villes.json
+quartier,25.1,1040,0,Attention,Recoder 'Autre secteur' en 'non_precise' + flag quartier_missing
+zoning,63.3,0,0,Attention,Conserver ! Créer la catégorie 'Inconnu' (MAR structurel Mubawab)
+titre_foncier,0.0,77,0,Attention,Séparer titre_foncier (ANCFCC) de melkia/mulkia
+type_vendeur,40.6,0,0,Attention,Créer 'Inconnu' (structurel Mubawab)
+date_annonce,40.6,0,0,Problème,Texte relatif Avito uniquement : exclure des features modèle
+geocode_cache.json,46.7,1,0,Attention,Ré-encoder en UTF-8 et compléter centroïdes des villes manquantes
